@@ -1,0 +1,1253 @@
+[
+  {
+    "entry": "married",
+    "minLevel": "A1",
+    "maxLevel": "A1",
+    "priority": 1
+  },
+  {
+    "entry": "single",
+    "forms": [],
+    "minLevel": "A1",
+    "maxLevel": "A1",
+    "priority": 1
+  },
+  {
+    "entry": "clothing",
+    "minLevel": "A1",
+    "maxLevel": "A1",
+    "priority": 1
+  },
+  {
+    "entry": "kite",
+    "minLevel": "A1",
+    "maxLevel": "A1",
+    "priority": 1
+  },
+  {
+    "entry": "won",
+    "minLevel": "A1",
+    "maxLevel": "A1",
+    "priority": 1
+  },
+  {
+    "entry": "toast",
+    "minLevel": "A1",
+    "maxLevel": "A1",
+    "priority": 1
+  },
+  {
+    "entry": "cereal",
+    "minLevel": "A1",
+    "maxLevel": "A1",
+    "priority": 1
+  },
+  {
+    "entry": "hometown",
+    "minLevel": "A1",
+    "maxLevel": "A1",
+    "priority": 1
+  },
+  {
+    "entry": "ocean",
+    "minLevel": "A1",
+    "maxLevel": "A1",
+    "priority": 1
+  },
+  {
+    "entry": "typical",
+    "minLevel": "A1",
+    "maxLevel": "A1",
+    "priority": 1
+  },
+  {
+    "entry": "journey",
+    "minLevel": "A1",
+    "maxLevel": "A1",
+    "priority": 1
+  },
+  {
+    "entry": "pass",
+    "minLevel": "A1",
+    "maxLevel": "A1",
+    "priority": 1
+  },
+  {
+    "entry": "hammer",
+    "minLevel": "A1",
+    "maxLevel": "A1",
+    "priority": 1
+  },
+  {
+    "entry": "blocked",
+    "minLevel": "A1",
+    "maxLevel": "A1",
+    "priority": 1
+  },
+  {
+    "entry": "spanner",
+    "minLevel": "A1",
+    "maxLevel": "A1",
+    "priority": 1
+  },
+  {
+    "entry": "present",
+    "minLevel": "A1",
+    "maxLevel": "A1",
+    "priority": 1
+  },
+  {
+    "entry": "cupboard",
+    "minLevel": "A2",
+    "maxLevel": "A2",
+    "priority": 1
+  },
+  {
+    "entry": "beehive",
+    "minLevel": "A2",
+    "maxLevel": "A2",
+    "priority": 1
+  },
+  {
+    "entry": "annoyed",
+    "minLevel": "A2",
+    "maxLevel": "A2",
+    "priority": 1
+  },
+  {
+    "entry": "yawn",
+    "forms": [
+      "yawning"
+    ],
+    "minLevel": "A2",
+    "maxLevel": "A2",
+    "priority": 1
+  },
+  {
+    "entry": "roof",
+    "minLevel": "A2",
+    "maxLevel": "A2",
+    "priority": 1
+  },
+  {
+    "entry": "medicine",
+    "minLevel": "A2",
+    "maxLevel": "A2",
+    "priority": 1
+  },
+  {
+    "entry": "softly",
+    "minLevel": "A2",
+    "maxLevel": "A2",
+    "priority": 1
+  },
+  {
+    "entry": "blind",
+    "minLevel": "A2",
+    "maxLevel": "A2",
+    "priority": 1
+  },
+  {
+    "entry": "trust",
+    "minLevel": "A2",
+    "maxLevel": "A2",
+    "priority": 1
+  },
+  {
+    "entry": "digital",
+    "minLevel": "A2",
+    "maxLevel": "A2",
+    "priority": 1
+  },
+  {
+    "entry": "lovely",
+    "minLevel": "A2",
+    "maxLevel": "A2",
+    "priority": 1
+  },
+  {
+    "entry": "available",
+    "minLevel": "A2",
+    "maxLevel": "A2",
+    "priority": 1
+  },
+  {
+    "entry": "whether",
+    "minLevel": "A2",
+    "maxLevel": "A2",
+    "priority": 1
+  },
+  {
+    "entry": "carry-on",
+    "minLevel": "A2",
+    "maxLevel": "A2",
+    "priority": 1
+  },
+  {
+    "entry": "duckling",
+    "minLevel": "A2",
+    "maxLevel": "A2",
+    "priority": 1
+  },
+  {
+    "entry": "clumsy",
+    "minLevel": "A2",
+    "maxLevel": "A2",
+    "priority": 1
+  },
+  {
+    "entry": "lonely",
+    "minLevel": "A2",
+    "maxLevel": "A2",
+    "priority": 1
+  },
+  {
+    "entry": "comfort",
+    "minLevel": "A2",
+    "maxLevel": "A2",
+    "priority": 1
+  },
+  {
+    "entry": "tease",
+    "minLevel": "A2",
+    "maxLevel": "A2",
+    "priority": 1
+  },
+  {
+    "entry": "palace",
+    "minLevel": "A2",
+    "maxLevel": "A2",
+    "priority": 1
+  },
+  {
+    "entry": "tailor",
+    "minLevel": "A2",
+    "maxLevel": "A2",
+    "priority": 1
+  },
+  {
+    "entry": "fancy",
+    "forms": [
+      "fanciest"
+    ],
+    "minLevel": "A2",
+    "maxLevel": "A2",
+    "priority": 1
+  },
+  {
+    "entry": "dishonest",
+    "minLevel": "A2",
+    "maxLevel": "A2",
+    "priority": 1
+  },
+  {
+    "entry": "earn",
+    "forms": [
+      "earned"
+    ],
+    "minLevel": "A2",
+    "maxLevel": "A2",
+    "priority": 1
+  },
+  {
+    "entry": "fool",
+    "forms": [
+      "fooling"
+    ],
+    "minLevel": "A2",
+    "maxLevel": "A2",
+    "priority": 1
+  },
+  {
+    "entry": "emperor",
+    "minLevel": "A2",
+    "maxLevel": "A2",
+    "priority": 1
+  },
+  {
+    "entry": "suitcase",
+    "forms": [
+      "suitcases"
+    ],
+    "minLevel": "A2",
+    "maxLevel": "A2",
+    "priority": 1
+  },
+  {
+    "entry": "intelligent",
+    "minLevel": "A2",
+    "maxLevel": "A2",
+    "priority": 1
+  },
+  {
+    "entry": "weird",
+    "minLevel": "A2",
+    "maxLevel": "A2",
+    "priority": 1
+  },
+  {
+    "entry": "chimney",
+    "minLevel": "A2",
+    "maxLevel": "A2",
+    "priority": 1
+  },
+  {
+    "entry": "downstairs",
+    "minLevel": "A2",
+    "maxLevel": "A2",
+    "priority": 1
+  },
+  {
+    "entry": "sporty",
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "bandy",
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "skeleton",
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "luge",
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "specialised",
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "host",
+    "forms": [
+      "hosted"
+    ],
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "controversy",
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "browse",
+    "forms": [
+      "browsing"
+    ],
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "variety",
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "prejudice",
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "former",
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "awkward",
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "portable",
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "launch",
+    "forms": [
+      "launched"
+    ],
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "revolutionise",
+    "forms": [
+      "revolutionised"
+    ],
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "nostalgic",
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "cassette",
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "soundtrack",
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "worldwide",
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "purchase",
+    "forms": [
+      "purchases"
+    ],
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "regret",
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "sleep-deprived",
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "insomniac",
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "tempting",
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "temptation",
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "drizzle",
+    "forms": [
+      "drizzling"
+    ],
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "ironically",
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "geoengineering",
+    "forms": [
+      "geo-engineering"
+    ],
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "controversial",
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "manipulate",
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "disappoint",
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "pledge",
+    "forms": [
+      "pledging"
+    ],
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "landfill",
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "discard",
+    "forms": [
+      "discarded"
+    ],
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "fibre",
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "automation",
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "driverless",
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "prototype",
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "intervention",
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "far-fetched",
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "sci-fi",
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "algorithm",
+    "forms": [
+      "algorithms"
+    ],
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "equation",
+    "forms": [
+      "equations"
+    ],
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "murderer",
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "bibliotherapy",
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "prescription",
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "remedy",
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "tackle",
+    "forms": [
+      "tackling"
+    ],
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "dementia",
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "scheme",
+    "forms": [
+      "scheme's"
+    ],
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "best-selling",
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "trendy",
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "commodity",
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "speculate",
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "vulnerable",
+    "minLevel": "B1",
+    "maxLevel": "B1",
+    "priority": 1
+  },
+  {
+    "entry": "setup",
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "four-dimensional",
+    "forms": [],
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "inevitably",
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "precisely",
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "intuition",
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "systematically",
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "enumerate",
+    "forms": [
+      "enumerated"
+    ],
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "deceptively",
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "isosceles",
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "assumption",
+    "forms": [
+      "assumptions"
+    ],
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "vertex",
+    "forms": [
+      "vertices"
+    ],
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "subtle",
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "intersect",
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "likewise",
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "resilient",
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "discrepancy",
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "redundancy",
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "warp",
+    "forms": [
+      "warps"
+    ],
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "diverge",
+    "forms": [
+      "diverging"
+    ],
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "surreal",
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "standpoint",
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "prism",
+    "forms": [
+      "prisms"
+    ],
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "arguably",
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "iconic",
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "baffling",
+    "forms": [
+      "bafflingly"
+    ],
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "discrete",
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "self-respecting",
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "enthusiast",
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "crest",
+    "forms": [
+      "crests"
+    ],
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "vacuum",
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "meander",
+    "forms": [
+      "meandering"
+    ],
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "radius",
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "drastic",
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "simultaneously",
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "susceptible",
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "infectious",
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "internship",
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "fast-forward",
+    "forms": [],
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "admittedly",
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "storyboard",
+    "forms": [
+      "storyboarding"
+    ],
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "collaborative",
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "collaborator",
+    "forms": [
+      "collaborators"
+    ],
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "confession",
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "moderate",
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "psychologist",
+    "minLevel": "B2",
+    "maxLevel": "B2",
+    "priority": 1
+  },
+  {
+    "entry": "aesthetic",
+    "forms": [
+      "aesthetics"
+    ],
+    "minLevel": "C1",
+    "maxLevel": "C1",
+    "priority": 1
+  },
+  {
+    "entry": "hone",
+    "forms": [
+      "honing"
+    ],
+    "minLevel": "C1",
+    "maxLevel": "C1",
+    "priority": 1
+  },
+  {
+    "entry": "feature-length",
+    "forms": [],
+    "minLevel": "C1",
+    "maxLevel": "C1",
+    "priority": 1
+  },
+  {
+    "entry": "unravel",
+    "forms": [
+      "unraveled"
+    ],
+    "minLevel": "C1",
+    "maxLevel": "C1",
+    "priority": 1
+  },
+  {
+    "entry": "cassette",
+    "forms": [
+      "cassettes"
+    ],
+    "minLevel": "C1",
+    "maxLevel": "C1",
+    "priority": 1
+  },
+  {
+    "entry": "disguise",
+    "forms": [
+      "disguised"
+    ],
+    "minLevel": "C1",
+    "maxLevel": "C1",
+    "priority": 1
+  },
+  {
+    "entry": "tedious",
+    "minLevel": "C1",
+    "maxLevel": "C1",
+    "priority": 1
+  },
+  {
+    "entry": "microclimate",
+    "forms": [
+      "microclimates"
+    ],
+    "minLevel": "C1",
+    "maxLevel": "C1",
+    "priority": 1
+  },
+  {
+    "entry": "subsequently",
+    "minLevel": "C1",
+    "maxLevel": "C1",
+    "priority": 1
+  },
+  {
+    "entry": "affluence",
+    "minLevel": "C1",
+    "maxLevel": "C1",
+    "priority": 1
+  },
+  {
+    "entry": "spatial",
+    "minLevel": "C1",
+    "maxLevel": "C1",
+    "priority": 1
+  },
+  {
+    "entry": "interrelationship",
+    "forms": [
+      "interrelationships"
+    ],
+    "minLevel": "C1",
+    "maxLevel": "C1",
+    "priority": 1
+  },
+  {
+    "entry": "externality",
+    "minLevel": "C1",
+    "maxLevel": "C1",
+    "priority": 1
+  },
+  {
+    "entry": "align",
+    "minLevel": "C1",
+    "maxLevel": "C1",
+    "priority": 1
+  },
+  {
+    "entry": "incentive",
+    "forms": [
+      "incentives"
+    ],
+    "minLevel": "C1",
+    "maxLevel": "C1",
+    "priority": 1
+  },
+  {
+    "entry": "impose",
+    "minLevel": "C1",
+    "maxLevel": "C1",
+    "priority": 1
+  },
+  {
+    "entry": "immunize",
+    "forms": [
+      "immunized"
+    ],
+    "minLevel": "C1",
+    "maxLevel": "C1",
+    "priority": 1
+  },
+  {
+    "entry": "irrigation",
+    "minLevel": "C1",
+    "maxLevel": "C1",
+    "priority": 1
+  },
+  {
+    "entry": "neuter",
+    "minLevel": "C1",
+    "maxLevel": "C1",
+    "priority": 1
+  },
+  {
+    "entry": "likelihood",
+    "minLevel": "C1",
+    "maxLevel": "C1",
+    "priority": 1
+  },
+  {
+    "entry": "nominative",
+    "minLevel": "C1",
+    "maxLevel": "C1",
+    "priority": 1
+  },
+  {
+    "entry": "accusative",
+    "minLevel": "C1",
+    "maxLevel": "C1",
+    "priority": 1
+  },
+  {
+    "entry": "taxation",
+    "minLevel": "C1",
+    "maxLevel": "C1",
+    "priority": 1
+  },
+  {
+    "entry": "idealize",
+    "forms": [
+      "idealized"
+    ],
+    "minLevel": "C1",
+    "maxLevel": "C1",
+    "priority": 1
+  },
+  {
+    "entry": "obtuse",
+    "minLevel": "C1",
+    "maxLevel": "C1",
+    "priority": 1
+  },
+  {
+    "entry": "exponential",
+    "minLevel": "C1",
+    "maxLevel": "C1",
+    "priority": 1
+  },
+  {
+    "entry": "normalize",
+    "forms": [
+      "normalized"
+    ],
+    "minLevel": "C1",
+    "maxLevel": "C1",
+    "priority": 1
+  },
+  {
+    "entry": "exponent",
+    "minLevel": "C1",
+    "maxLevel": "C1",
+    "priority": 1
+  },
+  {
+    "entry": "professor-speak",
+    "forms": [],
+    "minLevel": "C1",
+    "maxLevel": "C1",
+    "priority": 1
+  },
+  {
+    "entry": "identity",
+    "forms": [
+      "identities"
+    ],
+    "minLevel": "C1",
+    "maxLevel": "C1",
+    "priority": 1
+  },
+  {
+    "entry": "credibility",
+    "minLevel": "C1",
+    "maxLevel": "C1",
+    "priority": 1
+  },
+  {
+    "entry": "convey",
+    "minLevel": "C1",
+    "maxLevel": "C1",
+    "priority": 1
+  },
+  {
+    "entry": "walker",
+    "forms": [
+      "walkers"
+    ],
+    "minLevel": "C1",
+    "maxLevel": "C1",
+    "priority": 1
+  },
+  {
+    "entry": "viable",
+    "minLevel": "C1",
+    "maxLevel": "C1",
+    "priority": 1
+  },
+  {
+    "entry": "ergonomic",
+    "minLevel": "C1",
+    "maxLevel": "C1",
+    "priority": 1
+  },
+  {
+    "entry": "footprint",
+    "minLevel": "C1",
+    "maxLevel": "C1",
+    "priority": 1
+  },
+  {
+    "entry": "janky",
+    "minLevel": "C1",
+    "maxLevel": "C1",
+    "priority": 1
+  },
+  {
+    "entry": "footage",
+    "minLevel": "C1",
+    "maxLevel": "C1",
+    "priority": 1
+  },
+  {
+    "entry": "storyboard",
+    "forms": [
+      "storyboards",
+      "storyboarding"
+    ],
+    "minLevel": "C1",
+    "maxLevel": "C1",
+    "priority": 1
+  }
+]

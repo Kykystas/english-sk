@@ -1,0 +1,1521 @@
+[
+  {
+    "entry": "abate",
+    "forms": [
+      "abated"
+    ],
+    "priority": 4
+  },
+  {
+    "entry": "accidentally",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "agenda",
+    "priority": 4
+  },
+  {
+    "entry": "ain't",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "alienist",
+    "priority": 4
+  },
+  {
+    "entry": "ambush",
+    "forms": [
+      "ambushed"
+    ],
+    "priority": 2
+  },
+  {
+    "entry": "amen",
+    "maxLevel": "A2",
+    "priority": 2
+  },
+  {
+    "entry": "apprenticeship",
+    "priority": 2
+  },
+  {
+    "entry": "aquarium",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "arbitration",
+    "priority": 4
+  },
+  {
+    "entry": "attachment",
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "autograph",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "awfully",
+    "maxLevel": "A2",
+    "priority": 2
+  },
+  {
+    "entry": "ay",
+    "priority": 4
+  },
+  {
+    "entry": "babysitter",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "baloney",
+    "priority": 4
+  },
+  {
+    "entry": "banish",
+    "priority": 4
+  },
+  {
+    "entry": "barely",
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "beckon",
+    "forms": [
+      "beckoned"
+    ],
+    "priority": 2
+  },
+  {
+    "entry": "bestie",
+    "maxLevel": "A2",
+    "priority": 2
+  },
+  {
+    "entry": "bless",
+    "forms": [
+      "blesseth"
+    ],
+    "priority": 4
+  },
+  {
+    "entry": "bombard",
+    "priority": 4
+  },
+  {
+    "entry": "bounty",
+    "priority": 4
+  },
+  {
+    "entry": "braces",
+    "maxLevel": "A2",
+    "priority": 2
+  },
+  {
+    "entry": "bric-a-brac",
+    "priority": 4
+  },
+  {
+    "entry": "bucket",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "bud",
+    "forms": [
+      "buds"
+    ],
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "butt",
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "butterwort",
+    "priority": 4
+  },
+  {
+    "entry": "cabbage",
+    "maxLevel": "A2",
+    "priority": 2
+  },
+  {
+    "entry": "calibre",
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "camper",
+    "forms": [
+      "campers"
+    ],
+    "maxLevel": "A2",
+    "priority": 2
+  },
+  {
+    "entry": "captive",
+    "forms": [
+      "captives"
+    ],
+    "priority": 4
+  },
+  {
+    "entry": "carcass",
+    "forms": [
+      "carcasses"
+    ],
+    "priority": 4
+  },
+  {
+    "entry": "cellar",
+    "priority": 2
+  },
+  {
+    "entry": "chamber",
+    "priority": 4
+  },
+  {
+    "entry": "charming",
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "chase",
+    "forms": [
+      "chasing"
+    ],
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "chastisement",
+    "priority": 4
+  },
+  {
+    "entry": "claw",
+    "forms": [
+      "claws"
+    ],
+    "priority": 2
+  },
+  {
+    "entry": "co-worker",
+    "forms": [
+      "co-workers"
+    ],
+    "maxLevel": "A2",
+    "priority": 2
+  },
+  {
+    "entry": "cockroach",
+    "forms": [
+      "cockroaches"
+    ],
+    "priority": 4
+  },
+  {
+    "entry": "companion",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "compulsion",
+    "priority": 4
+  },
+  {
+    "entry": "concierge",
+    "priority": 4
+  },
+  {
+    "entry": "condemn",
+    "forms": [
+      "condemned"
+    ],
+    "priority": 4
+  },
+  {
+    "entry": "confess",
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "confession",
+    "priority": 4
+  },
+  {
+    "entry": "conscious",
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "consummation",
+    "priority": 4
+  },
+  {
+    "entry": "contaminate",
+    "priority": 4
+  },
+  {
+    "entry": "conversely",
+    "priority": 4
+  },
+  {
+    "entry": "corduroy",
+    "priority": 4
+  },
+  {
+    "entry": "corrupt",
+    "priority": 4
+  },
+  {
+    "entry": "corruption",
+    "priority": 4
+  },
+  {
+    "entry": "counsel",
+    "priority": 4
+  },
+  {
+    "entry": "cranberry",
+    "priority": 2
+  },
+  {
+    "entry": "crass",
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "creepy",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "cur",
+    "forms": [
+      "curs"
+    ],
+    "priority": 4
+  },
+  {
+    "entry": "curious",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "curly",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "damning",
+    "priority": 4
+  },
+  {
+    "entry": "darling",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "dear",
+    "forms": [
+      "dearer"
+    ],
+    "priority": 4
+  },
+  {
+    "entry": "defective",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "delegate",
+    "forms": [
+      "delegates"
+    ],
+    "priority": 4
+  },
+  {
+    "entry": "delegation",
+    "priority": 4
+  },
+  {
+    "entry": "demo",
+    "forms": [
+      "demos"
+    ],
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "descend",
+    "forms": [
+      "descended"
+    ],
+    "priority": 4
+  },
+  {
+    "entry": "desert",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "devotion",
+    "priority": 4
+  },
+  {
+    "entry": "devour",
+    "forms": [
+      "devoured"
+    ],
+    "priority": 4
+  },
+  {
+    "entry": "devoutly",
+    "priority": 4
+  },
+  {
+    "entry": "didst",
+    "priority": 4
+  },
+  {
+    "entry": "digitize",
+    "forms": [
+      "digitized"
+    ],
+    "priority": 4
+  },
+  {
+    "entry": "diner",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "dinghy",
+    "priority": 4
+  },
+  {
+    "entry": "disclosure",
+    "priority": 4
+  },
+  {
+    "entry": "discount",
+    "forms": [
+      "discounted"
+    ],
+    "priority": 4
+  },
+  {
+    "entry": "discrepancy",
+    "forms": [
+      "discrepancies"
+    ],
+    "priority": 4
+  },
+  {
+    "entry": "disrupt",
+    "priority": 2
+  },
+  {
+    "entry": "distinguished",
+    "priority": 4
+  },
+  {
+    "entry": "divest",
+    "priority": 4
+  },
+  {
+    "entry": "dorm",
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "dose",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "doth",
+    "priority": 4
+  },
+  {
+    "entry": "double-column",
+    "forms": [],
+    "priority": 4
+  },
+  {
+    "entry": "double-cross",
+    "forms": [
+      "double-crossed"
+    ],
+    "priority": 4
+  },
+  {
+    "entry": "drop",
+    "forms": [
+      "droppeth"
+    ],
+    "priority": 4
+  },
+  {
+    "entry": "dump",
+    "forms": [
+      "dumping"
+    ],
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "elder",
+    "priority": 2
+  },
+  {
+    "entry": "encouragement",
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "entity",
+    "forms": [
+      "entities"
+    ],
+    "priority": 4
+  },
+  {
+    "entry": "excel",
+    "priority": 2
+  },
+  {
+    "entry": "expertise",
+    "priority": 4
+  },
+  {
+    "entry": "explore",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "explosion",
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "fan",
+    "forms": [],
+    "priority": 4
+  },
+  {
+    "entry": "fang",
+    "forms": [
+      "fangs"
+    ],
+    "priority": 2
+  },
+  {
+    "entry": "feast",
+    "priority": 2
+  },
+  {
+    "entry": "feeble",
+    "priority": 4
+  },
+  {
+    "entry": "fella",
+    "forms": [
+      "fellas"
+    ],
+    "priority": 4
+  },
+  {
+    "entry": "fen",
+    "forms": [
+      "fens"
+    ],
+    "priority": 4
+  },
+  {
+    "entry": "fiddlesticks",
+    "priority": 2
+  },
+  {
+    "entry": "flesh",
+    "priority": 4
+  },
+  {
+    "entry": "fluffy",
+    "maxLevel": "A2",
+    "priority": 2
+  },
+  {
+    "entry": "foe",
+    "forms": [
+      "foes"
+    ],
+    "priority": 4
+  },
+  {
+    "entry": "folks",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "folly",
+    "priority": 2
+  },
+  {
+    "entry": "fond",
+    "forms": [
+      "fondest"
+    ],
+    "priority": 2
+  },
+  {
+    "entry": "forecast",
+    "maxLevel": "A2",
+    "priority": 2
+  },
+  {
+    "entry": "forefather",
+    "forms": [
+      "forefathers"
+    ],
+    "priority": 2
+  },
+  {
+    "entry": "foremost",
+    "priority": 4
+  },
+  {
+    "entry": "fracture",
+    "forms": [
+      "fractured"
+    ],
+    "priority": 4
+  },
+  {
+    "entry": "freakish",
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "full-grown",
+    "forms": [],
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "fumigate",
+    "forms": [
+      "fumigated"
+    ],
+    "priority": 2
+  },
+  {
+    "entry": "gaslight",
+    "forms": [
+      "gaslighting"
+    ],
+    "priority": 4
+  },
+  {
+    "entry": "gasoline",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "gatekeeper",
+    "forms": [
+      "gatekeepers"
+    ],
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "geezer",
+    "priority": 2
+  },
+  {
+    "entry": "gnome",
+    "priority": 2
+  },
+  {
+    "entry": "goof",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "goofy",
+    "priority": 4
+  },
+  {
+    "entry": "grab",
+    "forms": [
+      "grabbing"
+    ],
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "graduation",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "greasy",
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "grisly",
+    "priority": 4
+  },
+  {
+    "entry": "grown-up",
+    "forms": [
+      "grown-ups"
+    ],
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "guardrail",
+    "forms": [],
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "guillotine",
+    "priority": 4
+  },
+  {
+    "entry": "habitat",
+    "priority": 2
+  },
+  {
+    "entry": "hangman",
+    "forms": [
+      "hangman's"
+    ],
+    "priority": 4
+  },
+  {
+    "entry": "harvest",
+    "priority": 4
+  },
+  {
+    "entry": "healthcare",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "heartache",
+    "priority": 4
+  },
+  {
+    "entry": "heckfire",
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "hereby",
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "hermit",
+    "priority": 2
+  },
+  {
+    "entry": "hideous",
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "hippie",
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "hippogriff",
+    "priority": 4
+  },
+  {
+    "entry": "holler",
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "homesick",
+    "maxLevel": "A2",
+    "priority": 2
+  },
+  {
+    "entry": "hoot",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "horsey",
+    "maxLevel": "A2",
+    "priority": 2
+  },
+  {
+    "entry": "hug",
+    "forms": [
+      "hugs"
+    ],
+    "maxLevel": "A2",
+    "priority": 2
+  },
+  {
+    "entry": "hunch",
+    "priority": 4
+  },
+  {
+    "entry": "icky",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "ides",
+    "priority": 4
+  },
+  {
+    "entry": "immature",
+    "priority": 2
+  },
+  {
+    "entry": "impolite",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "improv",
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "impugn",
+    "priority": 4
+  },
+  {
+    "entry": "incoherent",
+    "priority": 4
+  },
+  {
+    "entry": "infestation",
+    "priority": 2
+  },
+  {
+    "entry": "ingredient",
+    "forms": [
+      "ingredients"
+    ],
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "insatiable",
+    "priority": 2
+  },
+  {
+    "entry": "insult",
+    "forms": [
+      "insulted"
+    ],
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "irrefutably",
+    "priority": 2
+  },
+  {
+    "entry": "jerk",
+    "forms": [
+      "jerks"
+    ],
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "joyride",
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "lecture",
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "lest",
+    "priority": 4
+  },
+  {
+    "entry": "lieutenant",
+    "priority": 4
+  },
+  {
+    "entry": "linger",
+    "forms": [
+      "lingered"
+    ],
+    "priority": 2
+  },
+  {
+    "entry": "lodge",
+    "forms": [
+      "lodged"
+    ],
+    "priority": 4
+  },
+  {
+    "entry": "lone",
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "lounge",
+    "maxLevel": "A2",
+    "priority": 2
+  },
+  {
+    "entry": "lovelorn",
+    "priority": 4
+  },
+  {
+    "entry": "ludicrous",
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "maiden",
+    "forms": [
+      "maidens"
+    ],
+    "priority": 2
+  },
+  {
+    "entry": "mailroom",
+    "maxLevel": "A2",
+    "priority": 2
+  },
+  {
+    "entry": "maniac",
+    "priority": 2
+  },
+  {
+    "entry": "mannerly",
+    "priority": 4
+  },
+  {
+    "entry": "mart",
+    "priority": 4
+  },
+  {
+    "entry": "marvelous",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "masterpiece",
+    "forms": [
+      "masterpieces"
+    ],
+    "priority": 4
+  },
+  {
+    "entry": "menace",
+    "priority": 4
+  },
+  {
+    "entry": "menorah",
+    "priority": 2
+  },
+  {
+    "entry": "merciful",
+    "priority": 4
+  },
+  {
+    "entry": "merit",
+    "priority": 4
+  },
+  {
+    "entry": "militia",
+    "priority": 4
+  },
+  {
+    "entry": "molasses",
+    "priority": 4
+  },
+  {
+    "entry": "morgue",
+    "forms": [
+      "morgues"
+    ],
+    "priority": 4
+  },
+  {
+    "entry": "moss",
+    "priority": 2
+  },
+  {
+    "entry": "muffin",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "mumble",
+    "forms": [
+      "mumbled"
+    ],
+    "priority": 2
+  },
+  {
+    "entry": "mutation",
+    "forms": [
+      "mutations"
+    ],
+    "priority": 2
+  },
+  {
+    "entry": "neuter",
+    "forms": [
+      "neutering"
+    ],
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "night-light",
+    "forms": [],
+    "priority": 2
+  },
+  {
+    "entry": "noble",
+    "forms": [
+      "nobler"
+    ],
+    "priority": 4
+  },
+  {
+    "entry": "non-payment",
+    "priority": 2
+  },
+  {
+    "entry": "nonfiction",
+    "priority": 4
+  },
+  {
+    "entry": "nonsense",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "packing",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "pal",
+    "maxLevel": "A2",
+    "priority": 2
+  },
+  {
+    "entry": "palmer",
+    "forms": [
+      "palmers"
+    ],
+    "priority": 4
+  },
+  {
+    "entry": "patella",
+    "priority": 4
+  },
+  {
+    "entry": "patrol",
+    "priority": 2
+  },
+  {
+    "entry": "payroll",
+    "priority": 4
+  },
+  {
+    "entry": "peppermint",
+    "priority": 2
+  },
+  {
+    "entry": "perchance",
+    "priority": 4
+  },
+  {
+    "entry": "pest",
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "phenomenon",
+    "forms": [
+      "phenomena"
+    ],
+    "priority": 4
+  },
+  {
+    "entry": "pilgrim",
+    "forms": [
+      "pilgrims"
+    ],
+    "priority": 4
+  },
+  {
+    "entry": "plantation",
+    "priority": 2
+  },
+  {
+    "entry": "playhouse",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "plume",
+    "forms": [
+      "plumes"
+    ],
+    "priority": 4
+  },
+  {
+    "entry": "practically",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "probe",
+    "priority": 2
+  },
+  {
+    "entry": "pronoun",
+    "forms": [
+      "pronouns"
+    ],
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "proposal",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "psycho",
+    "priority": 2
+  },
+  {
+    "entry": "pump",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "purge",
+    "forms": [
+      "purged"
+    ],
+    "priority": 4
+  },
+  {
+    "entry": "pushover",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "quest",
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "racket",
+    "priority": 2
+  },
+  {
+    "entry": "radiation",
+    "priority": 2
+  },
+  {
+    "entry": "raft",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "ration",
+    "priority": 2
+  },
+  {
+    "entry": "reek",
+    "priority": 4
+  },
+  {
+    "entry": "refold",
+    "priority": 4
+  },
+  {
+    "entry": "reprieve",
+    "priority": 4
+  },
+  {
+    "entry": "repulse",
+    "forms": [
+      "repulsed"
+    ],
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "reserve",
+    "forms": [
+      "reserved"
+    ],
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "reset",
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "retro",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "rip",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "roommate",
+    "forms": [
+      "roommates"
+    ],
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "saint",
+    "forms": [
+      "saints"
+    ],
+    "priority": 4
+  },
+  {
+    "entry": "sane",
+    "priority": 4
+  },
+  {
+    "entry": "sanitarium",
+    "priority": 4
+  },
+  {
+    "entry": "satisfied",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "scheme",
+    "priority": 4
+  },
+  {
+    "entry": "scholar",
+    "forms": [
+      "scholars"
+    ],
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "sculpture",
+    "priority": 2
+  },
+  {
+    "entry": "second-rate",
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "sexist",
+    "priority": 2
+  },
+  {
+    "entry": "shadow",
+    "forms": [
+      "shadows"
+    ],
+    "maxLevel": "A2",
+    "priority": 2
+  },
+  {
+    "entry": "shag",
+    "forms": [
+      "shagged"
+    ],
+    "priority": 2
+  },
+  {
+    "entry": "shall",
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "sloth",
+    "forms": [
+      "sloths"
+    ],
+    "priority": 4
+  },
+  {
+    "entry": "soak",
+    "forms": [
+      "soaked"
+    ],
+    "priority": 2
+  },
+  {
+    "entry": "spoil",
+    "forms": [
+      "spoiling",
+      "spoiled"
+    ],
+    "priority": 2
+  },
+  {
+    "entry": "sprite",
+    "forms": [
+      "sprites"
+    ],
+    "priority": 2
+  },
+  {
+    "entry": "stare",
+    "forms": [
+      "staring"
+    ],
+    "maxLevel": "A2",
+    "priority": 2
+  },
+  {
+    "entry": "steering",
+    "priority": 2
+  },
+  {
+    "entry": "sting",
+    "forms": [
+      "stings"
+    ],
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "strained",
+    "priority": 4
+  },
+  {
+    "entry": "stunt",
+    "priority": 4
+  },
+  {
+    "entry": "sulfur",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "sunset",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "sway",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "teacup",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "temperature",
+    "maxLevel": "A2",
+    "priority": 2
+  },
+  {
+    "entry": "tender",
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "thine",
+    "priority": 4
+  },
+  {
+    "entry": "thou",
+    "priority": 4
+  },
+  {
+    "entry": "tibia",
+    "priority": 4
+  },
+  {
+    "entry": "time-out",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "tin",
+    "maxLevel": "A2",
+    "priority": 2
+  },
+  {
+    "entry": "trespass",
+    "priority": 4
+  },
+  {
+    "entry": "twerp",
+    "maxLevel": "B1",
+    "priority": 2
+  },
+  {
+    "entry": "two-bit",
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "unburied",
+    "priority": 4
+  },
+  {
+    "entry": "uncanny",
+    "priority": 4
+  },
+  {
+    "entry": "undeserving",
+    "forms": [
+      "undeservers"
+    ],
+    "priority": 4
+  },
+  {
+    "entry": "unhand",
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "unicorn",
+    "priority": 4
+  },
+  {
+    "entry": "unorthodox",
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "unplug",
+    "priority": 2
+  },
+  {
+    "entry": "upright",
+    "priority": 4
+  },
+  {
+    "entry": "uprising",
+    "priority": 4
+  },
+  {
+    "entry": "urge",
+    "forms": [
+      "urged"
+    ],
+    "priority": 4
+  },
+  {
+    "entry": "veil",
+    "priority": 2
+  },
+  {
+    "entry": "vibrating",
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "viewer-submitted",
+    "priority": 2
+  },
+  {
+    "entry": "villain",
+    "priority": 4
+  },
+  {
+    "entry": "visionary",
+    "forms": [
+      "visionaries"
+    ],
+    "priority": 2
+  },
+  {
+    "entry": "wastebasket",
+    "priority": 4
+  },
+  {
+    "entry": "webcast",
+    "priority": 2
+  },
+  {
+    "entry": "weird",
+    "forms": [
+      "weirdly"
+    ],
+    "maxLevel": "A2",
+    "priority": 2
+  },
+  {
+    "entry": "weirdness",
+    "priority": 2
+  },
+  {
+    "entry": "whale",
+    "priority": 2
+  },
+  {
+    "entry": "whatsoever",
+    "priority": 4
+  },
+  {
+    "entry": "whoa",
+    "maxLevel": "A2",
+    "priority": 2
+  },
+  {
+    "entry": "wield",
+    "priority": 4
+  },
+  {
+    "entry": "wimpy",
+    "forms": [
+      "wimpier"
+    ],
+    "maxLevel": "B2",
+    "priority": 2
+  },
+  {
+    "entry": "yeti",
+    "priority": 2
+  }
+]

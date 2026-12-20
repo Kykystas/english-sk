@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "videos": [
+    {
+      "id": "elephants-dream-escape",
+      "title": "Elephants Dream · Escaping the Machine",
+      "level": "A2",
+      "category": "popular",
+      "film": "Elephants Dream",
+      "scene": "Escaping the Machine",
+      "description": "После падения герои проверяют, всё ли в порядке, и ищут безопасный путь. Младшего героя зовут Emo.",
+      "mediaUrl": "/media/elephants-dream-blender.webm",
+      "duration": 658.094,
+      "source": "https://orange.blender.org/press/",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+      "attribution": "Elephants Dream (2006), Blender Foundation и Netherlands Media Art Institute. Фильм CC BY 2.5. Субтитры Wikimedia Commons: лицензия на странице источников.",
+      "licenseSource": "https://orange.blender.org/press/",
+      "captionSource": "https://commons.wikimedia.org/wiki/TimedText:Elephants_Dream_(2006).webm.en.srt",
+      "captionLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "segments": [
+        {
+          "start": 15,
+          "end": 21.98,
+          "text": "At the left we can see… At the right we can see the head-snarlers."
+        },
+        {
+          "start": 21.98,
+          "end": 25.77,
+          "text": "Everything is safe. Perfectly safe. Emo?"
+        },
+        {
+          "start": 26.12,
+          "end": 30.104,
+          "text": "Emo? Watch out!"
+        },
+        {
+          "start": 46.56,
+          "end": 49.57,
+          "text": "Are you hurt?"
+        },
+        {
+          "start": 51.53,
+          "end": 54.55,
+          "text": "I don't think so. You?"
+        },
+        {
+          "start": 55.52,
+          "end": 58.97,
+          "text": "I'm okay. Get up, Emo!"
+        },
+        {
+          "start": 58.97,
+          "end": 63.229,
+          "text": "It's not safe here. Let's go."
+        },
+        {
+          "start": 63.229,
+          "end": 68.84,
+          "text": "What's next? You'll see! You'll see!"
+        },
+        {
+          "start": 76.03,
+          "end": 79.05,
+          "text": "Emo! This way."
+        },
+        {
+          "start": 94.23,
+          "end": 97.25,
+          "text": "Follow me!"
+        }
+      ],
+      "bundleSha256": "e494c39afad715ca9d6ddc18b06bad6876218a155309ed0a6c3c1a99a409b2a0",
+      "originalMediaUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Elephants_Dream_(2006).webm",
+      "transcriptLicense": "CC BY-SA 4.0",
+      "transcriptRightsSource": "https://commons.wikimedia.org/wiki/TimedText:Elephants_Dream_(2006).webm.en.srt"
+    },
+    {
+      "id": "cinema-sprite-fright-forest",
+      "title": "Sprite Fright: An invitation in the woods",
+      "level": "B2",
+      "category": "popular",
+      "mediaUrl": "/media/sprite-fright-blender.webm",
+      "duration": 629.859,
+      "source": "https://studio.blender.org/projects/sprite-fright/pages/about/",
+      "license": "CC BY 1.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/1.0/",
+      "attribution": "(CC) Blender Foundation | studio.blender.org. Sprite Fright (2021). Фильм CC BY 1.0; лицензия субтитров на странице источников.",
+      "licenseSource": "https://studio.blender.org/projects/sprite-fright/pages/about/",
+      "captionSource": "https://commons.wikimedia.org/wiki/TimedText:Sprite_Fright_-_Blender_Open_Movie-full_movie.webm.en.srt",
+      "captionLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "segments": [
+        {
+          "start": 188.292,
+          "end": 192.5,
+          "text": "I wonder what they taste like. We really shouldn’t disrupt their habitat."
+        },
+        {
+          "start": 192.5,
+          "end": 197.5,
+          "text": "Right. Sure, sure. Greetings."
+        },
+        {
+          "start": 197.5,
+          "end": 201.208,
+          "text": "Welcome, friends. I’ll be right down."
+        },
+        {
+          "start": 206.25,
+          "end": 210.667,
+          "text": "Could I interest you in some peppermint tea? What are you guys?"
+        },
+        {
+          "start": 210.667,
+          "end": 214.417,
+          "text": "We are sprites. We sprite balance to the forest."
+        },
+        {
+          "start": 214.417,
+          "end": 223.917,
+          "text": "We take care of the animals, plants, birds, moss… Guys? Guys, I…"
+        },
+        {
+          "start": 226.583,
+          "end": 231.4,
+          "text": "Hey, uh, little mushroom geezer, you cool with us camping here for the night?"
+        },
+        {
+          "start": 231.4,
+          "end": 237.52,
+          "text": "Absolutely. A friend of the forest is a friend of the sprites."
+        },
+        {
+          "start": 237.708,
+          "end": 241.375,
+          "text": "Maybe it was just ketchup… or something… like…"
+        },
+        {
+          "start": 241.375,
+          "end": 249.125,
+          "text": "Red paint? Yeah, maybe they were just painting their little hats or... something..."
+        }
+      ],
+      "bundleSha256": "1068d3b8a023df6fe684277e48c357834e844e6fcdb3666ca27cd6631103fc02",
+      "originalMediaUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sprite_Fright_-_Blender_Open_Movie-full_movie.webm",
+      "transcriptLicense": "CC BY-SA 4.0",
+      "transcriptRightsSource": "https://commons.wikimedia.org/wiki/TimedText:Sprite_Fright_-_Blender_Open_Movie-full_movie.webm.en.srt"
+    }
+  ]
+}

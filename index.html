@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>English SK · Диктант по видео</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='20' fill='%23aab6ff'/%3E%3Cpath d='M13 25v15m9-23v30m10-37v44m10-35v26m9-20v15' stroke='%23111619' stroke-width='5'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./public-import.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <div class="page">
+    <header class="top">
+      <a class="brand" href="#main" aria-label="English SK, к тренировке">English SK</a>
+      <div class="catalog-tools"><div class="levels" id="levels" role="group" aria-label="Уровни английского"></div>
+        <button id="add-video" type="button" class="secondary add-video" aria-label="Добавить своё видео" title="Добавить своё видео"><svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M8 3.5v9M3.5 8h9"/></svg><span class="add-caption">Добавить своё видео</span></button></div>
+
+    </header>
+    <main id="main">
+      <div class="desk">
+        <section class="exercise" aria-label="Тренировка">
+          <div class="clip-head">
+            <h1 id="clip-title">Открываем библиотеку…</h1>
+            <p id="onscreen-note" class="onscreen-note" hidden>В этом видео встречается текст на экране. Его нельзя убрать кнопкой субтитров.</p>
+          </div>
+          <div class="body-grid">
+            <div class="media">
+              <div class="toolbar">
+              <div class="transport" role="group" aria-label="Управление видео">
+                <button type="button" id="play" disabled>▶ Слушать</button>
+                <button type="button" id="repeat" disabled aria-label="Повторить фрагмент с начала" title="Повторить с начала (Alt+R)"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.6 6.7a6.1 6.1 0 1 1-.2 6.3M3.3 2.8v4.6H8" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>Повторить</button>
+                <label class="seek-strip" id="seek-strip" title="Перемотка внутри фрагмента. Стрелки: 0,25 с; Shift + стрелки: 1 с">
+                  <span class="sr">Позиция во фрагменте</span>
+                  <span class="seek-graphic" aria-hidden="true"><svg viewBox="0 0 300 24" preserveAspectRatio="none" focusable="false"><path id="seek-line" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/></svg><svg class="seek-played" viewBox="0 0 300 24" preserveAspectRatio="none" focusable="false"><use href="#seek-line"/></svg><i class="seek-marker"></i></span>
+                  <input type="range" id="clip-seek" min="0" max="1" step=".01" value="0" disabled aria-label="Перемотка внутри фрагмента">
+                </label>
+                <span id="time" title="Позиция / длительность фрагмента" aria-hidden="true">0,0 / 0,0</span>
+              </div>
+              </div>
+              <div class="video-stage">
+                <div class="video-dials" role="group" aria-label="Настройки видео">
+                  <div class="video-dial video-dial--rate">
+                    <label for="clip-rate" title="Скорость воспроизведения">
+                      <svg class="video-dial-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17.5a8.6 8.6 0 1 1 16 0M5.5 10.5l1.5.8m5-4v1.6m5 2.4 1.5-.8m-6.5 3.8 3.4-3.8"/><circle cx="12" cy="14.3" r="1.4" fill="currentColor" stroke="none"/></svg>
+                      <span class="video-dial-name">Скорость</span>
+                    </label>
+                    <div class="video-dial-rail">
+                      <input type="range" id="clip-rate" min="0" max="2" step="1" value="2" aria-valuetext="1×" disabled>
+                      <span id="rate-ticks" class="video-dial-ticks" aria-hidden="true"><i></i><i></i><i></i></span>
+                    </div>
+                    <span class="video-dial-value" id="clip-rate-value" aria-hidden="true">1×</span>
+                  </div>
+                  <div class="video-dial video-dial--volume">
+                    <label for="clip-volume" title="Громкость видео">
+                      <svg class="video-dial-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z"/><path class="video-dial-waves" d="M15.5 8.5a5 5 0 0 1 0 7m2.8-9.5a8.6 8.6 0 0 1 0 12"/><path class="video-dial-muted" d="m16.5 9.5 5 5m0-5-5 5"/></svg>
+                      <span class="video-dial-name">Звук видео</span>
+                    </label>
+                    <div class="video-dial-rail"><input type="range" id="clip-volume" min="0" max="100" step="1" value="100" aria-valuetext="100%" disabled></div>
+                    <span class="video-dial-value" id="clip-volume-value" aria-hidden="true">100%</span>
+                  </div>
+                </div>
+                <div class="frame"><div id="player"></div></div>
+              </div>
+              <div class="media-notes"><p class="status" id="player-status" role="status"></p><button type="button" class="secondary" id="retry" hidden>Перезагрузить плеер</button><a id="open-source" class="source" target="_blank" rel="noopener" hidden>Открыть на YouTube ↗</a><span id="source-credit" class="source-credit" hidden></span></div>
+              <p class="status" id="local-session-warning" role="status" hidden>Не удалось сохранить файл в браузере. Это упражнение доступно до обновления страницы.</p>
+            </div>
+            <div class="writing">
+              <div class="writing-title"><label for="answer">Твоя запись</label><span id="counter">0 слов</span></div>
+              <div class="input-shell"><div id="marked" aria-hidden="true"></div><textarea id="answer" aria-describedby="hint-desc" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" lang="en" maxlength="1600" placeholder="Напиши, что услышал…" disabled></textarea><p class="next-key-hint" id="next-key-hint" hidden><kbd>Enter</kbd> — следующий фрагмент</p></div>
+              <div class="hint-toggle"><label><input id="hints" type="checkbox" checked> Подчёркивать ошибки</label></div>
+              <span class="sr" id="hint-desc">Наведи курсор на подчёркнутое слово, коснись его или нажми Alt и стрелку вниз, чтобы посмотреть подсказку. Enter проверяет, Shift и Enter переносят строку.</span>
+              <div id="suggest" aria-live="polite" hidden></div>
+              <div class="actions"><button id="check" title="Часть засчитывается при совпадении более 30% слов. Проверяется порядок слов, без учёта регистра и знаков препинания." class="primary" type="button" disabled>Проверить <span aria-hidden="true">↵</span></button><button id="step-prev" type="button" class="secondary step-back" title="Предыдущий фрагмент" aria-label="Предыдущий фрагмент" disabled>←</button><button id="step-next" type="button" class="secondary step-forward" disabled>Следующий фрагмент <span aria-hidden="true">→</span></button></div>
+              <div class="sequence-meta" id="fragment-position" hidden><label class="jump-part" title="Перейти к другой части"><span aria-hidden="true">Фрагмент <span id="part-count"></span> ⌄</span><select id="jump-part" aria-label="Перейти к фрагменту"></select></label><div id="parts" role="group" aria-label="Выбрать часть видео" class="part-strip"></div><progress id="scene-progress" class="sr" max="1" value="0" aria-label="Пройдено частей текущего видео"></progress></div>
+              <div id="result" aria-live="polite"></div>
+            </div>
+          </div>
+        </section>
+        <details class="library" id="library">
+          <summary id="library-toggle"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg><span>Фрагменты</span><svg class="drawer-chevron" aria-hidden="true" width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><path d="m3 6 5 5 5-5"/></svg></summary>
+          <aside class="library-panel" aria-label="Библиотека фрагментов">
+          <div class="section-title"><h2>Фрагменты</h2><span class="count" id="lib-count">…</span></div>
+          <div id="categories" class="categories" role="group" aria-label="Раздел библиотеки"></div>
+          <label class="sr" for="mobile-clips">Выбрать фрагмент</label><select id="mobile-clips"></select>
+          <div id="cliplist" class="cliplist" aria-label="Выбрать фрагмент"></div>
+          <div class="progress-label"><span>Пройдено частей в разделе</span><b id="progress">0 / 0</b></div><progress id="progress-bar" value="0" max="1">0</progress>
+          </aside>
+        </details>
+      </div>
+    </main>
+    <footer class="page-footer">
+      <div class="site-credit" lang="en">
+        <pre id="site-credit-art" class="site-credit-art" aria-hidden="true" hidden>           :+*####*+=:
+         +%@@@@@@@@@@@%+
+        @@@@@@@@@@@@@@@@*
+       ;@@@@@@@@@@@@@@@@@=
+       #@@%%%@@@@@*+#%@@@@;
+       =;;+++===;:*%%%@@@@:
+       :=+%++=;...=#%%#@@#
+        :  %##+...=+==*@@+:          :==;.
+          +@#.....;++++@@@@@@@%%%%%=;#+:
+:::;;:;*%@@@@%;...==++#@@@@@@@@@@@=+#:
++***@@@@@@@@@@@%+::;#%@@@@@@@@@@@+;#
+   ;+*%@@@@@@@@@@#*=***#@%@%@@@@#:%
+     =*=%@@@@@#+*=;=:+*%%**;+%@#.+%:
+      :%=+%@@@+++=:;+;=*%#**@@@:.%=====;
+     =+.+#::#@@+*+**++==*#*#@@+::@@@@*:#+.
+  ;++=;==*;:=**+==++=+++=====+**#@@@@@%==
+  *%@@@@@@@%=+;;;;+#*+*+*+**;;;=+#@@@@@=#
+  .@@@@@@@%#;:..:;==*@@%#*=;;;:;::*@@@@%=*</pre>
+        <p>Made by <button type="button" class="site-credit-toggle" id="site-credit-toggle" aria-expanded="false" aria-controls="site-credit-art">Stanislav Kosolapov</button></p>
+        <a href="./credits.html">Источники и лицензии</a>
+      </div>
+      <div class="sound-corner"><button type="button" class="soundbtn" id="sound" aria-label="Звук клавиш" aria-pressed="true" title="Выключить звук клавиш"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z"/><g id="sound-waves"><path d="M15.5 8.5a5 5 0 0 1 0 7m2.8-9.5a8.6 8.6 0 0 1 0 12"/></g><g id="sound-off" hidden><path d="m16.5 9.5 5 5m0-5-5 5"/></g></svg></button></div>
+    </footer>
+  </div>
+<dialog id="import-dialog" aria-labelledby="import-title">
+    <form id="import-form" class="import-form">
+      <div class="import-heading"><h2 id="import-title">Своё видео</h2><button id="import-close" type="button" class="close-import" aria-label="Закрыть">×</button></div>
+      <div class="import-fields">
+        <div class="import-field">
+          <label for="import-url">Ссылка на видео</label>
+          <input id="import-url" name="url" required type="url" inputmode="url" autocomplete="off" placeholder="https://youtu.be/ID?t=90" maxlength="2048">
+        </div>
+        <div class="import-field">
+          <label for="import-end">Конец отрывка <span>необязательно</span></label>
+          <input id="import-end" name="end" type="text" autocomplete="off" placeholder="Например, 2:45">
+        </div>
+      </div>
+      <div id="import-name-field" class="import-field" hidden>
+        <label for="import-name">Название упражнения <span>необязательно</span></label>
+        <input id="import-name" name="title" type="text" maxlength="200" autocomplete="off" aria-describedby="import-name-status">
+        <span id="import-name-status" aria-live="polite"></span>
+      </div>
+      <p class="public-import-note">Субтитры и прогресс остаются в этом браузере. English SK не показывает рекламу. При загрузке ролика или названия YouTube получает обычные данные соединения и может показать свою рекламу.</p>
+      <p id="import-status" role="status" aria-live="polite"></p>
+      <div class="import-manual" id="import-manual">
+        <label for="import-transcript">Расшифровка с таймкодами</label>
+        <textarea id="import-transcript" rows="4" spellcheck="false" placeholder="0:12&#10;Hello!&#10;0:16&#10;How are you?"></textarea>
+        <label for="import-subtitle">Или файл субтитров (.srt, .vtt, .sbv)</label>
+        <input id="import-subtitle" name="subtitle" type="file" accept=".srt,.vtt,.sbv" aria-describedby="public-caption-help">
+        <p id="public-caption-help" class="public-import-note">Для ролика вне каталога добавь собственные субтитры или вставь английскую расшифровку из меню «Показать расшифровку» на YouTube. Для последней строки без конечного таймкода укажи конец отрывка.</p>
+        <a id="open-youtube-transcript" class="source" target="_blank" rel="noopener noreferrer" hidden>Открыть ролик на YouTube ↗</a>
+      </div>
+      <button id="import-submit" type="submit" class="primary">Добавить для тренировки</button>
+    </form>
+  </dialog>
+</body></html>
