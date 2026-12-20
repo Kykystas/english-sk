@@ -612,8 +612,8 @@ progress::-moz-progress-bar { background:var(--ink) }
 }
 
 .page-footer { display:flex; align-items:flex-end; justify-content:space-between; gap:12px; margin-block-start:auto; margin-inline-start:calc(max(10px,env(safe-area-inset-left)) - var(--page-gutter)); padding-block-start:18px; }
-.site-credit { display:flex; flex-direction:column; align-items:flex-start; gap:4px; min-width:0; color:var(--muted); font:500 12px/1.35 var(--sans); }
-.site-credit-art { margin:0; color:var(--muted); font:400 5.5px/.98 var(--mono); white-space:pre; }
+.site-credit { position:relative; display:flex; flex-direction:column; align-items:flex-start; gap:4px; min-width:0; color:var(--muted); font:500 12px/1.35 var(--sans); }
+.site-credit-art { position:absolute; inset-inline-start:0; inset-block-end:calc(100% + 4px); z-index:2; pointer-events:none; margin:0; color:var(--muted); font:400 5.5px/.98 var(--mono); white-space:pre; }
 @media (max-width:980px) {
   .page-footer .sound-corner { margin-top:0; padding-top:0; }
 }
