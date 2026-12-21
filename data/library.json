@@ -6,18 +6,16 @@
       "title": "Elephants Dream · Escaping the Machine",
       "level": "A2",
       "category": "popular",
-      "film": "Elephants Dream",
-      "scene": "Escaping the Machine",
-      "description": "После падения герои проверяют, всё ли в порядке, и ищут безопасный путь. Младшего героя зовут Emo.",
-      "mediaUrl": "/media/elephants-dream-blender.webm",
-      "duration": 658.094,
       "source": "https://orange.blender.org/press/",
+      "rightsMode": "bundled",
       "license": "CC BY 2.5",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
-      "attribution": "Elephants Dream (2006), Blender Foundation и Netherlands Media Art Institute. Фильм CC BY 2.5. Субтитры Wikimedia Commons: лицензия на странице источников.",
-      "licenseSource": "https://orange.blender.org/press/",
-      "captionSource": "https://commons.wikimedia.org/wiki/TimedText:Elephants_Dream_(2006).webm.en.srt",
-      "captionLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Elephants Dream (2006), Blender Foundation and Netherlands Media Art Institute, www.elephantsdream.org.",
+      "captionAttribution": "Wikimedia Commons contributors; selected and regrouped for listening exercises.",
+      "mediaRightsSource": "https://orange.blender.org/press/",
+      "transcriptRightsSource": "https://commons.wikimedia.org/wiki/TimedText:Elephants_Dream_(2006).webm.en.srt",
+      "transcriptLicense": "CC BY-SA 4.0",
+      "transcriptLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "segments": [
         {
           "start": 15,
@@ -70,25 +68,25 @@
           "text": "Follow me!"
         }
       ],
-      "bundleSha256": "e494c39afad715ca9d6ddc18b06bad6876218a155309ed0a6c3c1a99a409b2a0",
-      "originalMediaUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Elephants_Dream_(2006).webm",
-      "transcriptLicense": "CC BY-SA 4.0",
-      "transcriptRightsSource": "https://commons.wikimedia.org/wiki/TimedText:Elephants_Dream_(2006).webm.en.srt"
+      "mediaUrl": "/media/elephants-dream-blender.webm",
+      "duration": 658.094,
+      "bundleSha256": "e494c39afad715ca9d6ddc18b06bad6876218a155309ed0a6c3c1a99a409b2a0"
     },
     {
       "id": "cinema-sprite-fright-forest",
       "title": "Sprite Fright: An invitation in the woods",
       "level": "B2",
       "category": "popular",
-      "mediaUrl": "/media/sprite-fright-blender.webm",
-      "duration": 629.859,
       "source": "https://studio.blender.org/projects/sprite-fright/pages/about/",
+      "rightsMode": "bundled",
       "license": "CC BY 1.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/1.0/",
-      "attribution": "(CC) Blender Foundation | studio.blender.org. Sprite Fright (2021). Фильм CC BY 1.0; лицензия субтитров на странице источников.",
-      "licenseSource": "https://studio.blender.org/projects/sprite-fright/pages/about/",
-      "captionSource": "https://commons.wikimedia.org/wiki/TimedText:Sprite_Fright_-_Blender_Open_Movie-full_movie.webm.en.srt",
-      "captionLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "(CC) Blender Foundation | studio.blender.org. Sprite Fright (2021), directed by Matthew Luhn and Hjalti Hjalmarsson.",
+      "captionAttribution": "Wikimedia Commons contributors; selected and regrouped for listening exercises.",
+      "mediaRightsSource": "https://studio.blender.org/projects/sprite-fright/pages/about/",
+      "transcriptRightsSource": "https://commons.wikimedia.org/wiki/TimedText:Sprite_Fright_-_Blender_Open_Movie-full_movie.webm.en.srt",
+      "transcriptLicense": "CC BY-SA 4.0",
+      "transcriptLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "segments": [
         {
           "start": 188.292,
@@ -141,10 +139,3263 @@
           "text": "Red paint? Yeah, maybe they were just painting their little hats or... something..."
         }
       ],
-      "bundleSha256": "1068d3b8a023df6fe684277e48c357834e844e6fcdb3666ca27cd6631103fc02",
-      "originalMediaUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sprite_Fright_-_Blender_Open_Movie-full_movie.webm",
+      "mediaUrl": "/media/sprite-fright-blender.webm",
+      "duration": 629.859,
+      "bundleSha256": "1068d3b8a023df6fe684277e48c357834e844e6fcdb3666ca27cd6631103fc02"
+    },
+    {
+      "id": "cinema-anna-a1-2",
+      "title": "Let's Learn English · The New Neighbor",
+      "level": "A1",
+      "category": "cinema",
+      "source": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-2-hello/3113733.html",
+      "rightsMode": "bundled",
+      "license": "VOA Learning English reuse permission (public domain; attribution requested)",
+      "licenseUrl": "https://learningenglish.voanews.com/p/6861.html",
+      "attribution": "Voice of America Learning English. Let's Learn English, Level 1, Lesson 2. Original English dialogue. Reframed locally to remove open captions. Educational listening excerpt: cropped, shortened and re-encoded; original English audio retained. Credit: learningenglish.voanews.com.",
+      "captionAttribution": "See the linked transcript source and its contribution history.",
+      "mediaRightsSource": "https://learningenglish.voanews.com/p/6861.html",
+      "transcriptRightsSource": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-2-hello/3113733.html",
+      "transcriptLicense": "VOA Learning English reuse permission (public domain; attribution requested)",
+      "transcriptLicenseUrl": "https://learningenglish.voanews.com/p/6861.html",
+      "segments": [
+        {
+          "start": 0.426666667,
+          "end": 6.426666667,
+          "text": "Hey, Pete! Who's your friend? She is Anna. She is new to D.C.",
+          "originalStart": 2.36,
+          "originalEnd": 8.36
+        },
+        {
+          "start": 6.426666667,
+          "end": 10.666666667,
+          "text": "Where are you from? I am from a small town.",
+          "originalStart": 8.36,
+          "originalEnd": 12.6
+        },
+        {
+          "start": 10.666666667,
+          "end": 16.186666667,
+          "text": "Well, welcome to D.C. Thank you. I am Jonathan. I am in apartment B4.",
+          "originalStart": 12.6,
+          "originalEnd": 18.12
+        },
+        {
+          "start": 16.186666667,
+          "end": 21.626666667,
+          "text": "I am in apartment C2. Marsha is my roommate.",
+          "originalStart": 18.12,
+          "originalEnd": 23.56
+        },
+        {
+          "start": 21.626666667,
+          "end": 24.946666667,
+          "text": "I know Marsha. She is nice.",
+          "originalStart": 23.56,
+          "originalEnd": 26.88
+        },
+        {
+          "start": 24.946666667,
+          "end": 31.586666667,
+          "text": "And I am in apartment D7. I have to go now. Oh!",
+          "originalStart": 26.88,
+          "originalEnd": 33.52
+        },
+        {
+          "start": 31.586666667,
+          "end": 34.666666667,
+          "text": "Remember to call Marsha at work. Tell her you're here.",
+          "originalStart": 33.52,
+          "originalEnd": 36.6
+        },
+        {
+          "start": 34.666666667,
+          "end": 37.786666667,
+          "text": "Right, thanks, Pete. Nice to meet you!",
+          "originalStart": 36.6,
+          "originalEnd": 39.72
+        },
+        {
+          "start": 37.786666667,
+          "end": 40.906666667,
+          "text": "You too. Bye. Bye.",
+          "originalStart": 39.72,
+          "originalEnd": 42.84
+        },
+        {
+          "start": 40.906666667,
+          "end": 45.666666667,
+          "text": "Apartment C2, here I come!",
+          "originalStart": 42.84,
+          "originalEnd": 47.6
+        }
+      ],
+      "mediaUrl": "/media/compact-5e9b339a90a1-voa-anna-a1-02.mp4",
+      "duration": 46.066667,
+      "bundleSha256": "9ff48add666306851631c06efe2a1e7ac5c604d9ec81b9a5f0b9fa34443e806a"
+    },
+    {
+      "id": "cinema-anna-a1-3",
+      "title": "Let's Learn English · The Wrong Number",
+      "level": "A1",
+      "category": "cinema",
+      "source": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-3-i-am-here/3126527.html",
+      "rightsMode": "bundled",
+      "license": "VOA Learning English reuse permission (public domain; attribution requested)",
+      "licenseUrl": "https://learningenglish.voanews.com/p/6861.html",
+      "attribution": "Voice of America Learning English. Let's Learn English, Level 1, Lesson 3. Original English dialogue. Reframed locally to remove open captions. Educational listening excerpt: cropped, shortened and re-encoded; original English audio retained. Credit: learningenglish.voanews.com.",
+      "captionAttribution": "See the linked transcript source and its contribution history.",
+      "mediaRightsSource": "https://learningenglish.voanews.com/p/6861.html",
+      "transcriptRightsSource": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-3-i-am-here/3126527.html",
+      "transcriptLicense": "VOA Learning English reuse permission (public domain; attribution requested)",
+      "transcriptLicenseUrl": "https://learningenglish.voanews.com/p/6861.html",
+      "segments": [
+        {
+          "start": 0.4,
+          "end": 5.48,
+          "text": "I am in my new apartment! Great!",
+          "originalStart": 1,
+          "originalEnd": 6.08
+        },
+        {
+          "start": 5.48,
+          "end": 10,
+          "text": "I live with Marsha. We're roommates.",
+          "originalStart": 6.08,
+          "originalEnd": 10.6
+        },
+        {
+          "start": 10,
+          "end": 13.8,
+          "text": "I want to cook dinner.",
+          "originalStart": 10.6,
+          "originalEnd": 14.4
+        },
+        {
+          "start": 14.6,
+          "end": 22.24,
+          "text": "Oh! Is there a supermarket near here?",
+          "originalStart": 16.2,
+          "originalEnd": 23.84
+        },
+        {
+          "start": 22.24,
+          "end": 30.4,
+          "text": "Marsha knows. Marsha's work number is 555-8986.",
+          "originalStart": 23.84,
+          "originalEnd": 32
+        },
+        {
+          "start": 31.2,
+          "end": 38.68,
+          "text": "Hello. Hello. Is this Marsha? It is Anna.",
+          "originalStart": 34,
+          "originalEnd": 41.48
+        },
+        {
+          "start": 38.68,
+          "end": 41.84,
+          "text": "I am sorry. You have the wrong number.",
+          "originalStart": 41.48,
+          "originalEnd": 44.64
+        },
+        {
+          "start": 41.84,
+          "end": 45.96,
+          "text": "Oh. Is this 555-8986?",
+          "originalStart": 44.64,
+          "originalEnd": 48.76
+        },
+        {
+          "start": 45.96,
+          "end": 50.96,
+          "text": "No. This is 555-8689.",
+          "originalStart": 48.76,
+          "originalEnd": 53.76
+        },
+        {
+          "start": 50.96,
+          "end": 55.2,
+          "text": "Oh, excuse me! Okay. Bye.",
+          "originalStart": 53.76,
+          "originalEnd": 58
+        }
+      ],
+      "mediaUrl": "/media/compact-3c778c96c5ba-voa-anna-a1-03.mp4",
+      "duration": 55.6,
+      "bundleSha256": "85495c55c046b45d1aabe3a4aadb5c56ddee9b16d0c2f17f368f47efd12b1f09"
+    },
+    {
+      "id": "cinema-anna-a1-4",
+      "title": "Let's Learn English · What's in Anna's Bag?",
+      "level": "A1",
+      "category": "cinema",
+      "source": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-4/3168920.html",
+      "rightsMode": "bundled",
+      "license": "VOA Learning English reuse permission (public domain; attribution requested)",
+      "licenseUrl": "https://learningenglish.voanews.com/p/6861.html",
+      "attribution": "Voice of America Learning English. Let's Learn English, Level 1, Lesson 4. Original English dialogue. Reframed locally to remove open captions. Educational listening excerpt: cropped, shortened and re-encoded; original English audio retained. Credit: learningenglish.voanews.com.",
+      "captionAttribution": "See the linked transcript source and its contribution history.",
+      "mediaRightsSource": "https://learningenglish.voanews.com/p/6861.html",
+      "transcriptRightsSource": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-4/3168920.html",
+      "transcriptLicense": "VOA Learning English reuse permission (public domain; attribution requested)",
+      "transcriptLicenseUrl": "https://learningenglish.voanews.com/p/6861.html",
+      "segments": [
+        {
+          "start": 0.4,
+          "end": 7.72,
+          "text": "Pete, hi! Hi, we are here! Hi, Anna! Hi, Marsha! Hi!",
+          "originalStart": 1.2,
+          "originalEnd": 8.52
+        },
+        {
+          "start": 7.72,
+          "end": 12.84,
+          "text": "How are you two? I am great! You know, Pete, I am new to D.C.",
+          "originalStart": 8.52,
+          "originalEnd": 13.64
+        },
+        {
+          "start": 12.84,
+          "end": 16.24,
+          "text": "The city is big.",
+          "originalStart": 13.64,
+          "originalEnd": 17.04
+        },
+        {
+          "start": 16.24,
+          "end": 21.52,
+          "text": "Yeah. But you learn a little more every day. How's the new apartment?",
+          "originalStart": 17.04,
+          "originalEnd": 22.32
+        },
+        {
+          "start": 21.52,
+          "end": 25.6,
+          "text": "The new apartment is great! Let's get coffee!",
+          "originalStart": 22.32,
+          "originalEnd": 26.4
+        },
+        {
+          "start": 25.6,
+          "end": 29.04,
+          "text": "Anna, do you have a pen?",
+          "originalStart": 26.4,
+          "originalEnd": 29.84
+        },
+        {
+          "start": 29.04,
+          "end": 34.04,
+          "text": "Yes. I have a pen in my bag. I have a...",
+          "originalStart": 29.84,
+          "originalEnd": 34.84
+        },
+        {
+          "start": 34.866666667,
+          "end": 44.106666667,
+          "text": "It is not a pen. It is a book. It is a big book.",
+          "originalStart": 38,
+          "originalEnd": 47.24
+        },
+        {
+          "start": 44.106666667,
+          "end": 49.306666667,
+          "text": "Yes. Yes, it is, Pete. I know I have a pen, though.",
+          "originalStart": 47.24,
+          "originalEnd": 52.44
+        },
+        {
+          "start": 50.14,
+          "end": 56.46,
+          "text": "It is not a pen, Anna. A toy?",
+          "originalStart": 63.84,
+          "originalEnd": 70.16
+        }
+      ],
+      "mediaUrl": "/media/compact-f5be00e9bf7d-voa-anna-a1-04.mp4",
+      "duration": 56.866667,
+      "bundleSha256": "9e668fc0d1c3d8d6b48e68b9cc20470bf3252df7a85c81fd61dcc7526c20b36a"
+    },
+    {
+      "id": "cinema-anna-a1-5",
+      "title": "Let's Learn English · A Tour of the House",
+      "level": "A1",
+      "category": "cinema",
+      "source": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-5-where-are-you/3168971.html",
+      "rightsMode": "bundled",
+      "license": "VOA Learning English reuse permission (public domain; attribution requested)",
+      "licenseUrl": "https://learningenglish.voanews.com/p/6861.html",
+      "attribution": "Voice of America Learning English. Let's Learn English, Level 1, Lesson 5. Original English dialogue. Reframed locally to remove open captions. Educational listening excerpt: cropped, shortened and re-encoded; original English audio retained. Credit: learningenglish.voanews.com.",
+      "captionAttribution": "See the linked transcript source and its contribution history.",
+      "mediaRightsSource": "https://learningenglish.voanews.com/p/6861.html",
+      "transcriptRightsSource": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-5-where-are-you/3168971.html",
+      "transcriptLicense": "VOA Learning English reuse permission (public domain; attribution requested)",
+      "transcriptLicenseUrl": "https://learningenglish.voanews.com/p/6861.html",
+      "segments": [
+        {
+          "start": 0.42,
+          "end": 6.62,
+          "text": "Hello, everyone! Today my friend Marsha is at her friend's house.",
+          "originalStart": 1.32,
+          "originalEnd": 7.52
+        },
+        {
+          "start": 6.62,
+          "end": 13.9,
+          "text": "She says it is beautiful. I want to see this house! Here we are!",
+          "originalStart": 7.52,
+          "originalEnd": 14.8
+        },
+        {
+          "start": 14.7,
+          "end": 19.7,
+          "text": "Marsha, I am in the kitchen!",
+          "originalStart": 18.6,
+          "originalEnd": 23.6
+        },
+        {
+          "start": 20.62,
+          "end": 25.1,
+          "text": "It is a beautiful kitchen!",
+          "originalStart": 24.52,
+          "originalEnd": 29
+        },
+        {
+          "start": 25.1,
+          "end": 31.42,
+          "text": "It is beautiful. We cook in the kitchen.",
+          "originalStart": 29,
+          "originalEnd": 35.32
+        },
+        {
+          "start": 32.233333333,
+          "end": 35.673333333,
+          "text": "I eat in the kitchen.",
+          "originalStart": 36.6,
+          "originalEnd": 40.04
+        },
+        {
+          "start": 35.673333333,
+          "end": 39.273333333,
+          "text": "We relax in the living room.",
+          "originalStart": 40.04,
+          "originalEnd": 43.64
+        },
+        {
+          "start": 39.273333333,
+          "end": 44.433333333,
+          "text": "I relax in the living room.",
+          "originalStart": 43.64,
+          "originalEnd": 48.8
+        },
+        {
+          "start": 44.433333333,
+          "end": 48.713333333,
+          "text": "Marsha, let's go upstairs!",
+          "originalStart": 48.8,
+          "originalEnd": 53.08
+        },
+        {
+          "start": 49.533333333,
+          "end": 57.933333333,
+          "text": "Anna? Where are you? Marsha, I am in the bathroom! I wash in the bathroom.",
+          "originalStart": 58.8,
+          "originalEnd": 67.2
+        }
+      ],
+      "mediaUrl": "/media/compact-ae6531cf3101-voa-anna-a1-05.mp4",
+      "duration": 58.333333,
+      "bundleSha256": "2681b53a4a38f028f869778c4c86350d6471570df484a19002de8defe2fd57f5"
+    },
+    {
+      "id": "cinema-anna-a1-6",
+      "title": "Let's Learn English · Looking for the Gym",
+      "level": "A1",
+      "category": "cinema",
+      "source": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-6-where-is-the-gym/3225958.html",
+      "rightsMode": "bundled",
+      "license": "VOA Learning English reuse permission (public domain; attribution requested)",
+      "licenseUrl": "https://learningenglish.voanews.com/p/6861.html",
+      "attribution": "Voice of America Learning English. Let's Learn English, Level 1, Lesson 6. Original English dialogue. Reframed locally to remove open captions. Educational listening excerpt: cropped, shortened and re-encoded; original English audio retained. Credit: learningenglish.voanews.com.",
+      "captionAttribution": "See the linked transcript source and its contribution history.",
+      "mediaRightsSource": "https://learningenglish.voanews.com/p/6861.html",
+      "transcriptRightsSource": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-6-where-is-the-gym/3225958.html",
+      "transcriptLicense": "VOA Learning English reuse permission (public domain; attribution requested)",
+      "transcriptLicenseUrl": "https://learningenglish.voanews.com/p/6861.html",
+      "segments": [
+        {
+          "start": 0.42,
+          "end": 6.26,
+          "text": "Hi there! I'm Anna and I live in Washington, D.C.",
+          "originalStart": 1.32,
+          "originalEnd": 7.16
+        },
+        {
+          "start": 6.26,
+          "end": 11.46,
+          "text": "Every day I learn more about this great city.",
+          "originalStart": 7.16,
+          "originalEnd": 12.36
+        },
+        {
+          "start": 11.46,
+          "end": 15.18,
+          "text": "People in Washington like to work out!",
+          "originalStart": 12.36,
+          "originalEnd": 16.08
+        },
+        {
+          "start": 15.18,
+          "end": 20.02,
+          "text": "Oh, hi, Pete. How's it going?",
+          "originalStart": 16.08,
+          "originalEnd": 20.92
+        },
+        {
+          "start": 20.02,
+          "end": 25.5,
+          "text": "Hi, Anna. It's going great. How's it going with you?",
+          "originalStart": 20.92,
+          "originalEnd": 26.4
+        },
+        {
+          "start": 25.5,
+          "end": 32.26,
+          "text": "Things are awesome! Pete, I want to work out. Where is the gym?",
+          "originalStart": 26.4,
+          "originalEnd": 33.16
+        },
+        {
+          "start": 32.26,
+          "end": 35.7,
+          "text": "The gym is across from the lounge.",
+          "originalStart": 33.16,
+          "originalEnd": 36.6
+        },
+        {
+          "start": 35.7,
+          "end": 39.58,
+          "text": "It's next to the mailroom. Go that way.",
+          "originalStart": 36.6,
+          "originalEnd": 40.48
+        },
+        {
+          "start": 39.58,
+          "end": 46.7,
+          "text": "Thanks, Pete! No, Anna! Not that way! Go that way!",
+          "originalStart": 40.48,
+          "originalEnd": 47.6
+        },
+        {
+          "start": 47.52,
+          "end": 57.08,
+          "text": "Oh, Pete. This is not the gym. That's right, Anna. This is the mailroom.",
+          "originalStart": 73.92,
+          "originalEnd": 83.48
+        }
+      ],
+      "mediaUrl": "/media/compact-fd8d10d962ef-voa-anna-a1-06.mp4",
+      "duration": 57.5,
+      "bundleSha256": "ba6187e5193b653c0d0f6fa2dc45610a3b733fbf71e6b9c852271ede0fee3ca2"
+    },
+    {
+      "id": "cinema-anna-a1-7",
+      "title": "Let's Learn English · First Day at Work",
+      "level": "A1",
+      "category": "cinema",
+      "source": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-7-what-are-you-doing/3240468.html",
+      "rightsMode": "bundled",
+      "license": "VOA Learning English reuse permission (public domain; attribution requested)",
+      "licenseUrl": "https://learningenglish.voanews.com/p/6861.html",
+      "attribution": "Voice of America Learning English. Let's Learn English, Level 1, Lesson 7. Original English dialogue. Reframed locally to remove open captions. Educational listening excerpt: cropped, shortened and re-encoded; original English audio retained. Credit: learningenglish.voanews.com.",
+      "captionAttribution": "See the linked transcript source and its contribution history.",
+      "mediaRightsSource": "https://learningenglish.voanews.com/p/6861.html",
+      "transcriptRightsSource": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-7-what-are-you-doing/3240468.html",
+      "transcriptLicense": "VOA Learning English reuse permission (public domain; attribution requested)",
+      "transcriptLicenseUrl": "https://learningenglish.voanews.com/p/6861.html",
+      "segments": [
+        {
+          "start": 0.426666667,
+          "end": 6.106666667,
+          "text": "Hello, everyone! Today I start my new job.",
+          "originalStart": 1.76,
+          "originalEnd": 7.44
+        },
+        {
+          "start": 6.106666667,
+          "end": 10.546666667,
+          "text": "Awesome! I meet my new boss and my co-workers.",
+          "originalStart": 7.44,
+          "originalEnd": 11.88
+        },
+        {
+          "start": 10.546666667,
+          "end": 15.266666667,
+          "text": "I am excited, but nervous.",
+          "originalStart": 11.88,
+          "originalEnd": 16.6
+        },
+        {
+          "start": 15.786666667,
+          "end": 19.586666667,
+          "text": "Here I go!",
+          "originalStart": 17.12,
+          "originalEnd": 20.92
+        },
+        {
+          "start": 20.4,
+          "end": 24.2,
+          "text": "Come in.",
+          "originalStart": 31,
+          "originalEnd": 34.8
+        },
+        {
+          "start": 25,
+          "end": 30.8,
+          "text": "Well, Anna, welcome. Thank you.",
+          "originalStart": 36,
+          "originalEnd": 41.8
+        },
+        {
+          "start": 31,
+          "end": 36.52,
+          "text": "I am your boss, Caty Weaver. But please call me Caty.",
+          "originalStart": 42,
+          "originalEnd": 47.52
+        },
+        {
+          "start": 36.52,
+          "end": 41.92,
+          "text": "Thank you, Ms. Weaver. Just Caty. Sure thing, Ms. Weaver.",
+          "originalStart": 47.52,
+          "originalEnd": 52.92
+        },
+        {
+          "start": 41.92,
+          "end": 47.92,
+          "text": "Okay then. Are you excited? Yes, I am excited!",
+          "originalStart": 52.92,
+          "originalEnd": 58.92
+        },
+        {
+          "start": 47.92,
+          "end": 54,
+          "text": "So sorry, but I am busy. Please meet your co-workers.",
+          "originalStart": 58.92,
+          "originalEnd": 65
+        }
+      ],
+      "mediaUrl": "/media/compact-3dbfe4b081fb-voa-anna-a1-07.mp4",
+      "duration": 54.4,
+      "bundleSha256": "0230a33e4f89f6ab750ff388da2b037d6b5411960838353662f0d75c2e680512"
+    },
+    {
+      "id": "cinema-anna-a1-9",
+      "title": "Let's Learn English · Anna Asks About the Weather",
+      "level": "A1",
+      "category": "cinema",
+      "source": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-9-is-it-cold/3261789.html",
+      "rightsMode": "bundled",
+      "license": "VOA Learning English reuse permission (public domain; attribution requested)",
+      "licenseUrl": "https://learningenglish.voanews.com/p/6861.html",
+      "attribution": "Voice of America Learning English. Let's Learn English, Level 1, Lesson 9. Original English dialogue. Reframed locally to remove open captions. Educational listening excerpt: cropped, shortened and re-encoded; original English audio retained. Credit: learningenglish.voanews.com.",
+      "captionAttribution": "See the linked transcript source and its contribution history.",
+      "mediaRightsSource": "https://learningenglish.voanews.com/p/6861.html",
+      "transcriptRightsSource": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-9-is-it-cold/3261789.html",
+      "transcriptLicense": "VOA Learning English reuse permission (public domain; attribution requested)",
+      "transcriptLicenseUrl": "https://learningenglish.voanews.com/p/6861.html",
+      "segments": [
+        {
+          "start": 0.426666667,
+          "end": 8.826666667,
+          "text": "Oh, hi, everyone! Here in Washington, D.C., the weather changes often.",
+          "originalStart": 1.36,
+          "originalEnd": 9.76
+        },
+        {
+          "start": 8.826666667,
+          "end": 16.346666667,
+          "text": "One day is cold and windy. But the next day is warm and sunny!",
+          "originalStart": 9.76,
+          "originalEnd": 17.28
+        },
+        {
+          "start": 16.346666667,
+          "end": 21.466666667,
+          "text": "So, every day I check the forecast.",
+          "originalStart": 17.28,
+          "originalEnd": 22.4
+        },
+        {
+          "start": 21.466666667,
+          "end": 25.306666667,
+          "text": "Hello, phone! What is today's temperature?",
+          "originalStart": 22.4,
+          "originalEnd": 26.24
+        },
+        {
+          "start": 25.306666667,
+          "end": 29.426666667,
+          "text": "Today it is eighteen degrees. Eighteen degrees! That is cold!",
+          "originalStart": 26.24,
+          "originalEnd": 30.36
+        },
+        {
+          "start": 29.426666667,
+          "end": 34.386666667,
+          "text": "Eighteen degrees Celsius. Oh, Celsius.",
+          "originalStart": 30.36,
+          "originalEnd": 35.32
+        },
+        {
+          "start": 34.386666667,
+          "end": 38.706666667,
+          "text": "That is sixty-five degrees Fahrenheit. That's warm.",
+          "originalStart": 35.32,
+          "originalEnd": 39.64
+        },
+        {
+          "start": 38.706666667,
+          "end": 42.026666667,
+          "text": "Yes, Anna. It is warm.",
+          "originalStart": 39.64,
+          "originalEnd": 42.96
+        },
+        {
+          "start": 42.026666667,
+          "end": 46.026666667,
+          "text": "Excuse me, phone. Is it windy today?",
+          "originalStart": 42.96,
+          "originalEnd": 46.96
+        },
+        {
+          "start": 46.026666667,
+          "end": 49.386666667,
+          "text": "No, it is not windy today.",
+          "originalStart": 46.96,
+          "originalEnd": 50.32
+        }
+      ],
+      "mediaUrl": "/media/compact-8d80b787e083-voa-anna-a1-09.mp4",
+      "duration": 49.8,
+      "bundleSha256": "9598b667fed11fdcb38b5de51e24f54532829dbfe9e97da6cc848322d8ac74bc"
+    },
+    {
+      "id": "cinema-anna-a1-12",
+      "title": "Let's Learn English · The Family Album",
+      "level": "A1",
+      "category": "cinema",
+      "source": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-12-meet-my-family/3301733.html",
+      "rightsMode": "bundled",
+      "license": "VOA Learning English reuse permission (public domain; attribution requested)",
+      "licenseUrl": "https://learningenglish.voanews.com/p/6861.html",
+      "attribution": "Voice of America Learning English. Let's Learn English, Level 1, Lesson 12. Original English dialogue. Reframed locally to remove open captions. Educational listening excerpt: cropped, shortened and re-encoded; original English audio retained. Credit: learningenglish.voanews.com.",
+      "captionAttribution": "See the linked transcript source and its contribution history.",
+      "mediaRightsSource": "https://learningenglish.voanews.com/p/6861.html",
+      "transcriptRightsSource": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-12-meet-my-family/3301733.html",
+      "transcriptLicense": "VOA Learning English reuse permission (public domain; attribution requested)",
+      "transcriptLicenseUrl": "https://learningenglish.voanews.com/p/6861.html",
+      "segments": [
+        {
+          "start": 0.4,
+          "end": 7.52,
+          "text": "Hello! Washington, D.C. has many beautiful parks.",
+          "originalStart": 1.2,
+          "originalEnd": 8.32
+        },
+        {
+          "start": 7.8,
+          "end": 15.2,
+          "text": "In fact, this park reminds me of my home very far away.",
+          "originalStart": 8.6,
+          "originalEnd": 16
+        },
+        {
+          "start": 16.006666667,
+          "end": 20.566666667,
+          "text": "Anna, here's your coffee. Thanks, Marsha.",
+          "originalStart": 19.24,
+          "originalEnd": 23.8
+        },
+        {
+          "start": 20.566666667,
+          "end": 28.686666667,
+          "text": "What's wrong? I'm thinking about my family. I'm feeling homesick.",
+          "originalStart": 23.8,
+          "originalEnd": 31.92
+        },
+        {
+          "start": 29.046666667,
+          "end": 35.006666667,
+          "text": "Do you want to talk about it? Sure! I have some photos.",
+          "originalStart": 32.28,
+          "originalEnd": 38.24
+        },
+        {
+          "start": 35.486666667,
+          "end": 41.486666667,
+          "text": "Yes. Yes, you do! Photos really help.",
+          "originalStart": 38.72,
+          "originalEnd": 44.72
+        },
+        {
+          "start": 42.286666667,
+          "end": 47.086666667,
+          "text": "This is my mother and this is my father.",
+          "originalStart": 45.52,
+          "originalEnd": 50.32
+        },
+        {
+          "start": 47.086666667,
+          "end": 50.606666667,
+          "text": "They are rodeo clowns.",
+          "originalStart": 50.32,
+          "originalEnd": 53.84
+        },
+        {
+          "start": 50.606666667,
+          "end": 55.166666667,
+          "text": "What do rodeo clowns do?",
+          "originalStart": 53.84,
+          "originalEnd": 58.4
+        },
+        {
+          "start": 55.166666667,
+          "end": 59.286666667,
+          "text": "They make jokes at a rodeo. People laugh.",
+          "originalStart": 58.4,
+          "originalEnd": 62.52
+        }
+      ],
+      "mediaUrl": "/media/compact-ba572d76b9b6-voa-anna-a1-12.mp4",
+      "duration": 59.7,
+      "bundleSha256": "2dbbe71c21bfb6b543e9598f60608c6a84d140771f0f2072407f157492ff8e53"
+    },
+    {
+      "id": "cinema-sintel-demo",
+      "title": "Sintel: A search for a dragon",
+      "level": "B1",
+      "category": "cinema",
+      "source": "https://durian.blender.org/wp-content/content/download.html",
+      "rightsMode": "bundled",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "attribution": "Sintel © Blender Foundation | durian.blender.org. Film excerpt shortened and re-encoded. English subtitles from the publisher; selected, regrouped and formatted for dictation.",
+      "captionAttribution": "See the linked transcript source and its contribution history.",
+      "mediaRightsSource": "https://durian.blender.org/sharing/",
+      "transcriptRightsSource": "https://durian.blender.org/wp-content/content/subtitles/sintel_en.srt",
+      "transcriptLicense": "CC BY 3.0",
+      "transcriptLicenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "segments": [
+        {
+          "start": 0.416666667,
+          "end": 3.666666667,
+          "text": "This blade has a dark past.",
+          "originalStart": 107.25,
+          "originalEnd": 110.5
+        },
+        {
+          "start": 4.466666667,
+          "end": 8.466666667,
+          "text": "It has shed much innocent blood.",
+          "originalStart": 111.8,
+          "originalEnd": 115.8
+        },
+        {
+          "start": 9.266666667,
+          "end": 12.716666667,
+          "text": "You're a fool for traveling alone, so completely unprepared.",
+          "originalStart": 118,
+          "originalEnd": 121.45
+        },
+        {
+          "start": 13.016666667,
+          "end": 16.066666667,
+          "text": "You're lucky your blood's still flowing.",
+          "originalStart": 121.75,
+          "originalEnd": 124.8
+        },
+        {
+          "start": 16.866666667,
+          "end": 21.266666667,
+          "text": "What brings you to the land of the gatekeepers?",
+          "originalStart": 129.4,
+          "originalEnd": 133.8
+        },
+        {
+          "start": 22.406666667,
+          "end": 25.416666667,
+          "text": "I'm searching for someone.",
+          "originalStart": 134.94,
+          "originalEnd": 137.95
+        },
+        {
+          "start": 25.466666667,
+          "end": 29.666666667,
+          "text": "Someone very dear? A kindred spirit?",
+          "originalStart": 138,
+          "originalEnd": 142.2
+        },
+        {
+          "start": 30.466666667,
+          "end": 33.586666667,
+          "text": "A dragon.",
+          "originalStart": 143.4,
+          "originalEnd": 146.52
+        },
+        {
+          "start": 34.416666667,
+          "end": 37.446666667,
+          "text": "A dangerous quest for a lone hunter.",
+          "originalStart": 148.85,
+          "originalEnd": 151.88
+        },
+        {
+          "start": 38.516666667,
+          "end": 41.546666667,
+          "text": "I've been alone for as long as I can remember.",
+          "originalStart": 152.95,
+          "originalEnd": 155.98
+        }
+      ],
+      "mediaUrl": "/media/compact-ba4a43111c08-sintel-blender.mp4",
+      "duration": 41.966667,
+      "bundleSha256": "e1d2decb9fca5b01b04d0f9d13a15f4ac6b75659f2ac81a5a1376980fece3ff8"
+    },
+    {
+      "id": "cinema-tears-before-the-rehearsal",
+      "title": "Tears of Steel: Before the rehearsal",
+      "level": "B1",
+      "category": "cinema",
+      "source": "https://mango.blender.org/about/",
+      "rightsMode": "bundled",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "attribution": "(CC) Blender Foundation | mango.blender.org. Film excerpt shortened and re-encoded; English captions from the publisher, selected and adapted for dictation.",
+      "captionAttribution": "See the linked transcript source and its contribution history.",
+      "mediaRightsSource": "https://mango.blender.org/about/",
+      "transcriptRightsSource": "https://download.blender.org/demo/movies/ToS/subtitles/TOS-en.srt",
+      "transcriptLicense": "CC BY 3.0",
+      "transcriptLicenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "segments": [
+        {
+          "start": 0.4,
+          "end": 5.62,
+          "text": "Are you ready? Of course you're ready, you're a rockstar.",
+          "originalStart": 191,
+          "originalEnd": 196.22
+        },
+        {
+          "start": 6.34,
+          "end": 12.48,
+          "text": "How's it looking, Barley? We should have about ten minutes... Well that's perfect.",
+          "originalStart": 196.94,
+          "originalEnd": 203.08
+        },
+        {
+          "start": 12.6,
+          "end": 15.9,
+          "text": "We're on in one! All systems go! Yeah you, go!",
+          "originalStart": 203.2,
+          "originalEnd": 206.5
+        },
+        {
+          "start": 16.7,
+          "end": 20.7,
+          "text": "Go! Move your asses! Go go go!",
+          "originalStart": 208,
+          "originalEnd": 212
+        },
+        {
+          "start": 21.7,
+          "end": 25.7,
+          "text": "I love it! Come on, go!",
+          "originalStart": 213,
+          "originalEnd": 217
+        },
+        {
+          "start": 26.5,
+          "end": 30.5,
+          "text": "That's nice. Nothing to worry about. Thom.",
+          "originalStart": 223,
+          "originalEnd": 227
+        },
+        {
+          "start": 31.3,
+          "end": 34.8,
+          "text": "There she is. Now.",
+          "originalStart": 231,
+          "originalEnd": 234.5
+        },
+        {
+          "start": 35.3,
+          "end": 38.8,
+          "text": "You love her. She is your passion!",
+          "originalStart": 235,
+          "originalEnd": 238.5
+        },
+        {
+          "start": 39.6,
+          "end": 44.1,
+          "text": "Be tender to her. Be honest! Eh, be tender.",
+          "originalStart": 240,
+          "originalEnd": 244.5
+        },
+        {
+          "start": 44.58,
+          "end": 47.6,
+          "text": "Remind her what love is.",
+          "originalStart": 244.98,
+          "originalEnd": 248
+        }
+      ],
+      "mediaUrl": "/media/compact-a8ad682e29ff-tears-of-steel-blender.mp4",
+      "duration": 48,
+      "bundleSha256": "f3e9184d25634e9d130c3f700940c5332a6ad743a5a5ea6a4e03819df79e38c1"
+    },
+    {
+      "id": "elephants-dream-argument",
+      "title": "Elephants Dream · Emo Stops Believing Proog",
+      "level": "B1",
+      "category": "cinema",
+      "source": "https://commons.wikimedia.org/wiki/File:Elephants_Dream_(2006).webm",
+      "rightsMode": "bundled",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+      "attribution": "© 2006 Blender Foundation / Netherlands Media Art Institute / www.elephantsdream.org. English captions: Wikimedia Commons contributors; selected and grouped for listening practice. Film excerpt shortened and re-encoded; caption changes: cue selection, grouping and punctuation.",
+      "captionAttribution": "See the linked transcript source and its contribution history.",
+      "mediaRightsSource": "https://orange.blender.org/press/",
+      "transcriptRightsSource": "https://commons.wikimedia.org/wiki/TimedText:Elephants_Dream_(2006).webm.en.srt",
       "transcriptLicense": "CC BY-SA 4.0",
-      "transcriptRightsSource": "https://commons.wikimedia.org/wiki/TimedText:Sprite_Fright_-_Blender_Open_Movie-full_movie.webm.en.srt"
+      "transcriptLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "segments": [
+        {
+          "start": 46.126666667,
+          "end": 49.606666667,
+          "text": "Why can't you see the beauty of this place?",
+          "originalStart": 435.36,
+          "originalEnd": 438.84
+        },
+        {
+          "start": 49.606666667,
+          "end": 54.686666667,
+          "text": "The way it works. How, how perfect it is.",
+          "originalStart": 438.84,
+          "originalEnd": 443.92
+        },
+        {
+          "start": 54.686666667,
+          "end": 60.736666667,
+          "text": "No, Proog, I don't see. I don't see because there's nothing there.",
+          "originalStart": 443.92,
+          "originalEnd": 449.97
+        },
+        {
+          "start": 61.816666667,
+          "end": 66.006666667,
+          "text": "And why should I trust my life to something that isn't there?",
+          "originalStart": 451.05,
+          "originalEnd": 455.24
+        },
+        {
+          "start": 66.006666667,
+          "end": 69.686666667,
+          "text": "Well, can you tell me that? Emo... Answer me!",
+          "originalStart": 455.24,
+          "originalEnd": 458.92
+        },
+        {
+          "start": 70.503333333,
+          "end": 76.443333333,
+          "text": "Proog, you're a sick man! Stay away from me!",
+          "originalStart": 462.97,
+          "originalEnd": 468.91
+        },
+        {
+          "start": 77.288,
+          "end": 82.079,
+          "text": "No! Emo! It’s a trap! Hah, “it’s a trap!”",
+          "originalStart": 472.188,
+          "originalEnd": 476.979
+        },
+        {
+          "start": 82.079,
+          "end": 86.329,
+          "text": "At the left side you can see the Hanging Gardens of Babylon!",
+          "originalStart": 476.979,
+          "originalEnd": 481.229
+        },
+        {
+          "start": 87.06,
+          "end": 92.02,
+          "text": "How’s that for a trap? No, Emo.",
+          "originalStart": 481.96,
+          "originalEnd": 486.92
+        },
+        {
+          "start": 92.833333333,
+          "end": 96.473333333,
+          "text": "At the right side you can see—well guess what…",
+          "originalStart": 489,
+          "originalEnd": 492.64
+        }
+      ],
+      "mediaUrl": "/media/compact-3a470cb8de25-elephants-dream-blender.mp4",
+      "duration": 96.9,
+      "bundleSha256": "1a27917beee01f7189f147a0afde95b4d4ce48e1b8f5654f71cc4735fb169617"
+    },
+    {
+      "id": "vtViG3o2mgg",
+      "title": "Hitchcock: the illusion of a single take",
+      "level": "C1",
+      "category": "misc",
+      "source": "https://www.youtube.com/watch?v=vtViG3o2mgg",
+      "rightsMode": "youtube",
+      "license": "YouTube embed",
+      "licenseUrl": "https://www.youtube.com/t/terms",
+      "attribution": "MIT OpenCourseWare, 9. Alfred Hitchcock. Course instruction or production: David Thorburn. https://ocw.mit.edu/courses/21l-011-the-film-experience-fall-2013/ Selected portions of the original English transcript segmented and punctuated for noncommercial dictation; CC BY-NC-SA 4.0.",
+      "captionAttribution": "See the linked transcript source and its contribution history.",
+      "nonCommercialOnly": true,
+      "mediaRightsSource": "https://www.youtube.com/watch?v=vtViG3o2mgg",
+      "transcriptRightsSource": "https://ocw.mit.edu/courses/21l-011-the-film-experience-fall-2013/3d8f6fc95899588fbe0d2b1a786c1708_vtViG3o2mgg.vtt",
+      "transcriptLicense": "CC BY-NC-SA 4.0",
+      "transcriptLicenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "segments": [
+        {
+          "start": 1758.14,
+          "end": 1770.94,
+          "text": "The film Rope, well titled in a way. It's a murder mystery, but Hitchcock set it up in a way, it's actually, such that, it creates the illusion that the entire film-- I don't remember how long it is."
+        },
+        {
+          "start": 1770.94,
+          "end": 1776.64,
+          "text": "Let's say it's a standard feature length film. Let's say it's 89 minutes long. It's a standard feature length film."
+        },
+        {
+          "start": 1776.64,
+          "end": 1783.54,
+          "text": "It feels as if it's all unraveled in a single take, as if there are no cuts, no edits in the movie."
+        },
+        {
+          "start": 1783.54,
+          "end": 1788.6,
+          "text": "Now, it's not exactly true, because the film was not capable, technically, of doing that."
+        },
+        {
+          "start": 1788.6,
+          "end": 1794.6,
+          "text": "What Hitchcock did was, he had cassettes of film that would last, say, 10 minutes."
+        },
+        {
+          "start": 1794.6,
+          "end": 1801.09,
+          "text": "So he would make 10-minute long takes, but then he'd have to change the cassette, put in a new one, but he disguised the takes."
+        },
+        {
+          "start": 1801.09,
+          "end": 1802.36,
+          "text": "He disguised the cuts."
+        },
+        {
+          "start": 1802.36,
+          "end": 1809.14,
+          "text": "And in fact, it's an unbelievably tedious film, because when you're watching it, you feel you can't look away."
+        },
+        {
+          "start": 1809.14,
+          "end": 1814.86,
+          "text": "One of the things that you discover when you're watching this film is that cuts are actually a relaxation."
+        },
+        {
+          "start": 1814.86,
+          "end": 1818.64,
+          "text": "They let you relax. They break the rhythm in some way."
+        }
+      ],
+      "youtubeTranscriptReuse": true,
+      "videoId": "vtViG3o2mgg"
+    },
+    {
+      "id": "3jtSEeDiYvE",
+      "title": "Who is responsible for greenhouse gas emissions?",
+      "level": "C1",
+      "category": "misc",
+      "source": "https://www.youtube.com/watch?v=3jtSEeDiYvE",
+      "rightsMode": "youtube",
+      "license": "YouTube embed",
+      "licenseUrl": "https://www.youtube.com/t/terms",
+      "attribution": "MIT OpenCourseWare, Lecture 2: Cities and Decarbonization. Course instruction or production: David Hsu. https://ocw.mit.edu/courses/11-165j-urban-energy-systems-and-policy-fall-2022/ Selected portions of the original English transcript segmented and punctuated for noncommercial dictation; CC BY-NC-SA 4.0.",
+      "captionAttribution": "See the linked transcript source and its contribution history.",
+      "nonCommercialOnly": true,
+      "mediaRightsSource": "https://www.youtube.com/watch?v=3jtSEeDiYvE",
+      "transcriptRightsSource": "https://ocw.mit.edu/courses/11-165j-urban-energy-systems-and-policy-fall-2022/1j-DWg-M3NcSO9rqQ_YuurG2l-OZE0cuy_transcript.webvtt",
+      "transcriptLicense": "CC BY-NC-SA 4.0",
+      "transcriptLicenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "segments": [
+        {
+          "start": 2031.21,
+          "end": 2036.8,
+          "text": "Finally, some interesting questions that are not always accounted for-- cities clearly shape local microclimates."
+        },
+        {
+          "start": 2036.8,
+          "end": 2042.862,
+          "text": "Do we count that as part of climate change, because that actually changes how people subsequently use energy in cities?"
+        },
+        {
+          "start": 2042.862,
+          "end": 2048.63,
+          "text": "And there's this kind of fundamental question-- how do you measure affluence? Do you measure in terms of wealth or income?"
+        },
+        {
+          "start": 2048.63,
+          "end": 2056.699,
+          "text": "I suspect if we measured these in different ways, you'd find different places responsible for different levels of greenhouse gas emissions."
+        },
+        {
+          "start": 2066.96,
+          "end": 2069.79,
+          "text": "The left-hand panel shows absolute emissions."
+        },
+        {
+          "start": 2069.79,
+          "end": 2086.4,
+          "text": "You can see the absolute emissions in this country basically almost identically mimics the spatial or urban spatial structure of the country, where all the red areas and the left coast are high concentrations of absolute emissions."
+        },
+        {
+          "start": 2086.4,
+          "end": 2092.088,
+          "text": "Of course, if you measure on a per-capita basis, you might say, OK, out West, people are relatively inefficient."
+        },
+        {
+          "start": 2092.088,
+          "end": 2097.06,
+          "text": "But we should also highlight the fact that there's these interrelationships between these two areas."
+        },
+        {
+          "start": 2097.06,
+          "end": 2102.51,
+          "text": "Places out here in the West is a high concentration of fossil fuel production/generation."
+        },
+        {
+          "start": 2102.51,
+          "end": 2106.38,
+          "text": "But where is that energy going? That energy is going to cities."
+        }
+      ],
+      "youtubeTranscriptReuse": true,
+      "videoId": "3jtSEeDiYvE"
+    },
+    {
+      "id": "U1g_-FzqUXc",
+      "title": "What economists call an externality",
+      "level": "C1",
+      "category": "misc",
+      "source": "https://www.youtube.com/watch?v=U1g_-FzqUXc",
+      "rightsMode": "youtube",
+      "license": "YouTube embed",
+      "licenseUrl": "https://www.youtube.com/t/terms",
+      "attribution": "MIT OpenCourseWare, 3. Social Experiments: Why and How?. Course instruction or production: Esther Duflo and Abhijit Banerjee. https://ocw.mit.edu/courses/14-73-the-challenge-of-world-poverty-spring-2011/ Selected portions of the original English transcript segmented and punctuated for noncommercial dictation; CC BY-NC-SA 4.0.",
+      "captionAttribution": "See the linked transcript source and its contribution history.",
+      "nonCommercialOnly": true,
+      "mediaRightsSource": "https://www.youtube.com/watch?v=U1g_-FzqUXc",
+      "transcriptRightsSource": "https://ocw.mit.edu/courses/14-73-the-challenge-of-world-poverty-spring-2011/578dc4062f735fd5b60481e8f71660db_U1g_-FzqUXc.vtt",
+      "transcriptLicense": "CC BY-NC-SA 4.0",
+      "transcriptLicenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "segments": [
+        {
+          "start": 405.58,
+          "end": 406.65,
+          "text": "So that's the case for bed nets."
+        },
+        {
+          "start": 406.65,
+          "end": 416.57,
+          "text": "So now, if we were traditional economists, we would make a traditional economic argument, which is to say, there is an externality."
+        },
+        {
+          "start": 416.57,
+          "end": 428.33,
+          "text": "Whenever there is an externality, we want to try to do use prices or taxes to align the private incentive with the public incentive."
+        },
+        {
+          "start": 428.33,
+          "end": 443.785,
+          "text": "That's why, for example, we would like to have a congestion charge in London, or we have a congestion charge in London to make it expensive to drive your car in London, in the center of London, because when you drive your car in the center of London, that's a pain for everybody else."
+        },
+        {
+          "start": 449.84,
+          "end": 463.11,
+          "text": "That could be one of the reasons why we have taxes on cigarettes, that smokers impose an externality on the rest of the people, here both because of secondhand smoking, and because they get sick a lot."
+        },
+        {
+          "start": 463.11,
+          "end": 470.75,
+          "text": "So you would think that society has a right to impose a tax on them to try and discourage them from smoking."
+        },
+        {
+          "start": 470.75,
+          "end": 479.26,
+          "text": "So by using prices and taxes is where you can try and align the private incentive to the social benefit."
+        },
+        {
+          "start": 479.61,
+          "end": 491.5,
+          "text": "Can you do community incentives, like you tell the community if everyone uses their bed nets as bed nets, you'll give the community a certain number of fishing nets so that people will encourage or force other people to use bed nets?"
+        },
+        {
+          "start": 492.15,
+          "end": 498.11,
+          "text": "So one way is the prices, but another way could be to have community incentives."
+        },
+        {
+          "start": 500.19,
+          "end": 521.14,
+          "text": "Indonesia has a program where they are trying to give community incentive so if, say 90% percent of the community is immunized, and x percent to the community is in school, then they get some amount of money to build a road, or an irrigation project, or something like that."
+        }
+      ],
+      "youtubeTranscriptReuse": true,
+      "videoId": "U1g_-FzqUXc"
+    },
+    {
+      "id": "boVi_FBYD_c",
+      "title": "Old English: a missing clue to the plural",
+      "level": "C1",
+      "category": "misc",
+      "source": "https://www.youtube.com/watch?v=boVi_FBYD_c",
+      "rightsMode": "youtube",
+      "license": "YouTube embed",
+      "licenseUrl": "https://www.youtube.com/t/terms",
+      "attribution": "MIT OpenCourseWare, Lecture 4: Nouns. Course instruction or production: Arthur Bahr. https://ocw.mit.edu/courses/21l-601j-old-english-and-beowulf-spring-2023/ Selected portions of the original English transcript segmented and punctuated for noncommercial dictation; CC BY-NC-SA 4.0.",
+      "captionAttribution": "See the linked transcript source and its contribution history.",
+      "nonCommercialOnly": true,
+      "mediaRightsSource": "https://www.youtube.com/watch?v=boVi_FBYD_c",
+      "transcriptRightsSource": "https://ocw.mit.edu/courses/21l-601j-old-english-and-beowulf-spring-2023/1_FIAaFxrJj4CfaWRd1n3R1TIJSzUaFZl_transcript.webvtt",
+      "transcriptLicense": "CC BY-NC-SA 4.0",
+      "transcriptLicenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "segments": [
+        {
+          "start": 173.51,
+          "end": 184.01,
+          "text": "Now, one thing to note is that neuter plural nouns very often look the same as neuter singular nouns."
+        },
+        {
+          "start": 191.93,
+          "end": 194.6,
+          "text": "How will you be able to tell a plural if you see it?"
+        },
+        {
+          "start": 212.57,
+          "end": 219.95,
+          "text": "Again, this is why the pronouns are so important because pronouns generally give you more information than nouns."
+        },
+        {
+          "start": 219.95,
+          "end": 227.57,
+          "text": "So you're often going to have to be using the pronouns as your guide, all right?"
+        },
+        {
+          "start": 227.57,
+          "end": 235.32,
+          "text": "Or, Baker, goes on, \"The context will make it clear whether the noun is singular, or plural; or 3) It won't matter.\""
+        },
+        {
+          "start": 242.19,
+          "end": 248.94,
+          "text": "If you stay alert to the likelihood that some plural nouns will lack endings, you won't get into trouble."
+        },
+        {
+          "start": 248.94,
+          "end": 260.91,
+          "text": "Also, because the masculine strong-- and indeed, the neuter strong noun-- look the same in the nominative and the accusative, you'll need to be flexible."
+        },
+        {
+          "start": 260.91,
+          "end": 268.44,
+          "text": "You'll need to keep your mind flexible in terms of whether a given noun is accusative or nominative."
+        },
+        {
+          "start": 268.44,
+          "end": 272.25,
+          "text": "And again, the pronoun is often going to help you."
+        },
+        {
+          "start": 283.32,
+          "end": 286.5,
+          "text": "All right, so that's strong nouns."
+        }
+      ],
+      "youtubeTranscriptReuse": true,
+      "videoId": "boVi_FBYD_c"
+    },
+    {
+      "id": "VHyCh1mDneE",
+      "title": "Why storyboards are a team effort",
+      "level": "B2",
+      "category": "misc",
+      "source": "https://www.youtube.com/watch?v=VHyCh1mDneE",
+      "rightsMode": "youtube",
+      "license": "YouTube embed",
+      "licenseUrl": "https://www.youtube.com/t/terms",
+      "attribution": "MIT OpenCourseWare, Day 4: Storyteller’s Toolkit Pt. II: Visual Storytelling; Part 2: Storyboarding. Course instruction or production: Elizabeth Choe, Jaime Goldstein, Chris Boebel, George Zaidan, Joshua Gunn, Ceri Riley and Natalie Kuldell. https://ocw.mit.edu/courses/20-219-becoming-the-next-bill-nye-writing-and-hosting-the-educational-show-january-iap-2015/ Selected portions of the original English transcript segmented and punctuated for noncommercial dictation; CC BY-NC-SA 4.0.",
+      "captionAttribution": "See the linked transcript source and its contribution history.",
+      "nonCommercialOnly": true,
+      "mediaRightsSource": "https://www.youtube.com/watch?v=VHyCh1mDneE",
+      "transcriptRightsSource": "https://ocw.mit.edu/courses/20-219-becoming-the-next-bill-nye-writing-and-hosting-the-educational-show-january-iap-2015/911af3107a675048b4d287adb754d129_VHyCh1mDneE.vtt",
+      "transcriptLicense": "CC BY-NC-SA 4.0",
+      "transcriptLicenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "segments": [
+        {
+          "start": 1372.61,
+          "end": 1382.9,
+          "text": "So I think one thing I wanted to really stress is that, for us-- and I think, for most people, as you saw on the Pixar video-- storyboarding is a collaborative process."
+        },
+        {
+          "start": 1387.44,
+          "end": 1393.95,
+          "text": "This kind of art is something that comes out of a lot of different minds working together creatively."
+        },
+        {
+          "start": 1393.95,
+          "end": 1403.68,
+          "text": "And so the story-- one reason to make the storyboard really easy to understand is that somebody else is going to have to use it and work on it."
+        },
+        {
+          "start": 1403.68,
+          "end": 1406.16,
+          "text": "It's not just what's inside your head."
+        },
+        {
+          "start": 1406.16,
+          "end": 1410.12,
+          "text": "This is a part of a process that collaborators are all working on."
+        },
+        {
+          "start": 1410.12,
+          "end": 1413.15,
+          "text": "So it has to communicate very effectively."
+        },
+        {
+          "start": 1413.15,
+          "end": 1423.09,
+          "text": "And I haven't mentioned this formally yet, but obviously, if you're going to be hosting your video, you can't simultaneously be shooting it as well."
+        },
+        {
+          "start": 1423.09,
+          "end": 1431.43,
+          "text": "So the way that's going to work is we'll partner you guys up, or we'll figure something out to where basically, you'll be shooting someone else's video."
+        },
+        {
+          "start": 1431.43,
+          "end": 1434.31,
+          "text": "And someone else will be shooting yours."
+        },
+        {
+          "start": 1447.48,
+          "end": 1450.93,
+          "text": "So I agree completely. It's a very collaborative and necessary thing."
+        }
+      ],
+      "youtubeTranscriptReuse": true,
+      "videoId": "VHyCh1mDneE"
+    },
+    {
+      "id": "8r_cJIHv3A0",
+      "title": "Winning back credibility in a design review",
+      "level": "C1",
+      "category": "misc",
+      "source": "https://www.youtube.com/watch?v=8r_cJIHv3A0",
+      "rightsMode": "youtube",
+      "license": "YouTube embed",
+      "licenseUrl": "https://www.youtube.com/t/terms",
+      "attribution": "MIT OpenCourseWare, Strategic Communication. Course instruction or production: MIT Teaching and Learning Laboratory. https://ocw.mit.edu/courses/res-tll-004-stem-concept-videos-fall-2013/ Selected portions of the original English transcript segmented and punctuated for noncommercial dictation; CC BY-NC-SA 4.0.",
+      "captionAttribution": "See the linked transcript source and its contribution history.",
+      "nonCommercialOnly": true,
+      "mediaRightsSource": "https://www.youtube.com/watch?v=8r_cJIHv3A0",
+      "transcriptRightsSource": "https://ocw.mit.edu/courses/res-tll-004-stem-concept-videos-fall-2013/9f44173fee3d5b499e77531217fc8538_8r_cJIHv3A0.vtt",
+      "transcriptLicense": "CC BY-NC-SA 4.0",
+      "transcriptLicenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "segments": [
+        {
+          "start": 384.62,
+          "end": 395.44,
+          "text": "And we actually had a bad one for our fifth presentation because the aesthetics of our product. And because we were pretty late in putting it all together."
+        },
+        {
+          "start": 400.84,
+          "end": 408.84,
+          "text": "So we had to re-establish credibility with our final design with our mentors and staff and we tried to convey that in our presentation."
+        },
+        {
+          "start": 408.96,
+          "end": 423.88,
+          "text": "We tested walker prime with two users in a rehabilitation facility and we had a video with one of the users showing how he was able to use our product pretty easily climbing up the stairs, climbing down the stairs and transitioning it from a walker to a cane."
+        },
+        {
+          "start": 425.22,
+          "end": 431.38,
+          "text": "This was important because one, it showed that in reality this is a viable product."
+        },
+        {
+          "start": 457.68,
+          "end": 463.46,
+          "text": "For Walker Prime we wanted to focus on three things. Stability, simplicity, and ergonomic."
+        },
+        {
+          "start": 464.42,
+          "end": 475.74,
+          "text": "This is an interesting design challenge because for each of the modes there were different requirements For Walker mode we used similar dimensions to those of other walkers on the market."
+        },
+        {
+          "start": 476.2,
+          "end": 481.82,
+          "text": "We had to be able to make sure that you could adjust the height and still have a stable walker."
+        },
+        {
+          "start": 482.52,
+          "end": 487.36,
+          "text": "The legs extend from hip height and are angled outward to create lateral stability."
+        },
+        {
+          "start": 488.78,
+          "end": 498.16,
+          "text": "In Cane mode we wanted to make sure that you maintain the same handle height in both modes which also motivated many of our other design decisions."
+        },
+        {
+          "start": 499.32,
+          "end": 511.24,
+          "text": "We also looked at other canes on the market and consulted physical therapist to determine what an appropriate cane footprint would be so that it would also fit on a stair."
+        }
+      ],
+      "youtubeTranscriptReuse": true,
+      "videoId": "8r_cJIHv3A0"
+    },
+    {
+      "id": "ZqF-7bjnzCU",
+      "title": "What a physicist means by straightforward",
+      "level": "C1",
+      "category": "misc",
+      "source": "https://www.youtube.com/watch?v=ZqF-7bjnzCU",
+      "rightsMode": "youtube",
+      "license": "YouTube embed",
+      "licenseUrl": "https://www.youtube.com/t/terms",
+      "attribution": "MIT OpenCourseWare, 22. Black holes I. Course instruction or production: Scott Hughes. https://ocw.mit.edu/courses/8-962-general-relativity-spring-2020/ Selected portions of the original English transcript segmented and punctuated for noncommercial dictation; CC BY-NC-SA 4.0.",
+      "captionAttribution": "See the linked transcript source and its contribution history.",
+      "nonCommercialOnly": true,
+      "mediaRightsSource": "https://www.youtube.com/watch?v=ZqF-7bjnzCU",
+      "transcriptRightsSource": "https://ocw.mit.edu/courses/8-962-general-relativity-spring-2020/490f5567c99d5b2a97924a3b2c7554f0_ZqF-7bjnzCU.vtt",
+      "transcriptLicense": "CC BY-NC-SA 4.0",
+      "transcriptLicenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "segments": [
+        {
+          "start": 2582.88,
+          "end": 2591.613,
+          "text": "So just bear with me as I go through this-- a very useful, but unquestionably somewhat obtuse coordinate transformation."
+        },
+        {
+          "start": 2600.5,
+          "end": 2604.58,
+          "text": "What I'm going to do is I'm going to define a coordinate v-prime."
+        },
+        {
+          "start": 2612.49,
+          "end": 2625.01,
+          "text": "This is given by taking the exponential of the in-going coordinate time V, normalized for GM."
+        },
+        {
+          "start": 2625.01,
+          "end": 2635.09,
+          "text": "U prime will be the exponent of U, a time that works well for the outgoing coordinate system divided by 4GM."
+        },
+        {
+          "start": 2663.5,
+          "end": 2671.895,
+          "text": "It's then simple to show, where simple is professor speak for \"a student can probably do it in an hour or so.\""
+        },
+        {
+          "start": 2671.895,
+          "end": 2681.66,
+          "text": "It's sort of tedious, but straightforward, just hooking together lots of definitions and slogging through a couple of identities."
+        },
+        {
+          "start": 2690.16,
+          "end": 2703.885,
+          "text": "It's simple to show that capital T relates to Schwarzschild time T and Schwarzschild radius r like so. There's two branches."
+        },
+        {
+          "start": 2742.79,
+          "end": 2757.49,
+          "text": "OK, so this is how one relates capital T and capital R to Schwarzschild t and Schwarzschild r in the region r greater than or equal to 2GM."
+        },
+        {
+          "start": 2811.768,
+          "end": 2816.81,
+          "text": "So if you're looking at this and kind of going, \"what the hell are you talking about here,\" that's fine."
+        },
+        {
+          "start": 2831.46,
+          "end": 2833.56,
+          "text": "And then I'll describe what this is good for."
+        }
+      ],
+      "youtubeTranscriptReuse": true,
+      "videoId": "ZqF-7bjnzCU"
+    },
+    {
+      "id": "3HnHQXWIFd4",
+      "title": "From a rough cut to an animation",
+      "level": "C1",
+      "category": "misc",
+      "source": "https://www.youtube.com/watch?v=3HnHQXWIFd4",
+      "rightsMode": "youtube",
+      "license": "YouTube embed",
+      "licenseUrl": "https://www.youtube.com/t/terms",
+      "attribution": "MIT OpenCourseWare, Day 4: Storyteller’s Toolkit Pt. II: Visual Storytelling; Part 1: Animation. Course instruction or production: Elizabeth Choe, Jaime Goldstein, Chris Boebel, George Zaidan, Joshua Gunn, Ceri Riley and Natalie Kuldell. https://ocw.mit.edu/courses/20-219-becoming-the-next-bill-nye-writing-and-hosting-the-educational-show-january-iap-2015/ Selected portions of the original English transcript segmented and punctuated for noncommercial dictation; CC BY-NC-SA 4.0.",
+      "captionAttribution": "See the linked transcript source and its contribution history.",
+      "nonCommercialOnly": true,
+      "mediaRightsSource": "https://www.youtube.com/watch?v=3HnHQXWIFd4",
+      "transcriptRightsSource": "https://ocw.mit.edu/courses/20-219-becoming-the-next-bill-nye-writing-and-hosting-the-educational-show-january-iap-2015/8d41d24749ae515688ed9608a6593a14_3HnHQXWIFd4.vtt",
+      "transcriptLicense": "CC BY-NC-SA 4.0",
+      "transcriptLicenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "segments": [
+        {
+          "start": 1078.34,
+          "end": 1084.54,
+          "text": "So we decided to do an animation to explain all of that instead."
+        },
+        {
+          "start": 1084.54,
+          "end": 1089.55,
+          "text": "So what we did was we had shot everything without the animations."
+        },
+        {
+          "start": 1089.55,
+          "end": 1093.88,
+          "text": "And our storyboarding process is incredibly janky."
+        },
+        {
+          "start": 1093.88,
+          "end": 1096.22,
+          "text": "But it essentially works."
+        },
+        {
+          "start": 1096.22,
+          "end": 1101.45,
+          "text": "And hopefully after today your storyboards will be a lot better than the one we used."
+        },
+        {
+          "start": 1101.45,
+          "end": 1105.21,
+          "text": "But what I literally did was I got the rough cut of the video."
+        },
+        {
+          "start": 1105.21,
+          "end": 1106.42,
+          "text": "And I got all of the footage."
+        },
+        {
+          "start": 1106.42,
+          "end": 1111.62,
+          "text": "And I specifically was looking at this portion of the video where this animation would need to go."
+        },
+        {
+          "start": 1111.62,
+          "end": 1117.29,
+          "text": "And I took screenshots of the video at various time points where I knew the information needed to go."
+        },
+        {
+          "start": 1117.29,
+          "end": 1123.88,
+          "text": "So this is setting the line in context of the section that he was delivering."
+        }
+      ],
+      "youtubeTranscriptReuse": true,
+      "videoId": "3HnHQXWIFd4"
+    },
+    {
+      "id": "QkHh6Y2vrHg",
+      "title": "Ancient China: a system idealized centuries later",
+      "level": "C1",
+      "category": "misc",
+      "source": "https://www.youtube.com/watch?v=QkHh6Y2vrHg",
+      "rightsMode": "youtube",
+      "license": "YouTube embed",
+      "licenseUrl": "https://www.youtube.com/t/terms",
+      "attribution": "MIT OpenCourseWare, Lecture 3: The Western Zhou. Course instruction or production: Tristan G. Brown. https://ocw.mit.edu/courses/21h-151-dynastic-china-fall-2024/ Selected portions of the original English transcript segmented and punctuated for noncommercial dictation; CC BY-NC-SA 4.0.",
+      "captionAttribution": "See the linked transcript source and its contribution history.",
+      "nonCommercialOnly": true,
+      "mediaRightsSource": "https://www.youtube.com/watch?v=QkHh6Y2vrHg",
+      "transcriptRightsSource": "https://ocw.mit.edu/courses/21h-151-dynastic-china-fall-2024/mit21h_151f24_lec03_1080p_captions.vtt",
+      "transcriptLicense": "CC BY-NC-SA 4.0",
+      "transcriptLicenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "segments": [
+        {
+          "start": 4464.91,
+          "end": 4482.23,
+          "text": "The other thing I would just say is that there's a thing that you will see in the early Zhou that's kind of often linked to this fengjian enfiefed structure called the well-field system. In theory, this is how it worked."
+        },
+        {
+          "start": 4482.23,
+          "end": 4491.25,
+          "text": "Farmers would basically tend to eight plots of land around one common plot."
+        },
+        {
+          "start": 4491.25,
+          "end": 4493.35,
+          "text": "And that common plot would be tended together."
+        },
+        {
+          "start": 4493.35,
+          "end": 4495.79,
+          "text": "And that would be sent up as taxation."
+        },
+        {
+          "start": 4495.79,
+          "end": 4507.36,
+          "text": "We don't know exactly if this well-field system was actually implemented and used, but we know that the Confucians in later centuries idealized it."
+        },
+        {
+          "start": 4507.36,
+          "end": 4512.18,
+          "text": "They thought it existed. They thought it was like an ideal order, where everybody has its place."
+        },
+        {
+          "start": 4513.48,
+          "end": 4517.29,
+          "text": "Whether it existed or not, it's up for debate."
+        },
+        {
+          "start": 4519.04,
+          "end": 4521.7,
+          "text": "By the way, you might say, why is that well-field?"
+        },
+        {
+          "start": 4521.7,
+          "end": 4526.44,
+          "text": "Because think of the Chinese character for well, it looks like this."
+        },
+        {
+          "start": 4526.44,
+          "end": 4528.96,
+          "text": "That's why it's called well-field system."
+        }
+      ],
+      "youtubeTranscriptReuse": true,
+      "videoId": "QkHh6Y2vrHg"
+    },
+    {
+      "id": "kD3CswjYb2E",
+      "title": "When the thread of a conversation disappears",
+      "level": "C1",
+      "category": "misc",
+      "source": "https://www.youtube.com/watch?v=kD3CswjYb2E",
+      "rightsMode": "youtube",
+      "license": "YouTube embed",
+      "licenseUrl": "https://www.youtube.com/t/terms",
+      "attribution": "MIT OpenCourseWare, Lec 11 | MIT 9.00SC Introduction to Psychology, Spring 2011. Course instruction or production: John Gabrieli. https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/ Selected portions of the original English transcript segmented and punctuated for noncommercial dictation; CC BY-NC-SA 4.0.",
+      "captionAttribution": "See the linked transcript source and its contribution history.",
+      "nonCommercialOnly": true,
+      "mediaRightsSource": "https://www.youtube.com/watch?v=kD3CswjYb2E",
+      "transcriptRightsSource": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/e64b84da7b4d557096bcd7c32145ea33_kD3CswjYb2E.vtt",
+      "transcriptLicense": "CC BY-NC-SA 4.0",
+      "transcriptLicenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "segments": [
+        {
+          "start": 1667.61,
+          "end": 1674.62,
+          "text": "So it was kind of amazing how short his short-term memory was. Without this part of the brain, it's just a few seconds."
+        },
+        {
+          "start": 1674.62,
+          "end": 1678.24,
+          "text": "His conversations were OK, but I would call them pretty shallow."
+        },
+        {
+          "start": 1680.05,
+          "end": 1686.9,
+          "text": "You know, when you talk with somebody and you're on the phone, and they're doing something else, and you can tell-- for him it was a little bit like that."
+        },
+        {
+          "start": 1688.195,
+          "end": 1690.17,
+          "text": "He would smile. He would chat with you."
+        },
+        {
+          "start": 1690.17,
+          "end": 1695.75,
+          "text": "But if what you were talking about depended on remembering something from three sentences ago in any detail, gone."
+        },
+        {
+          "start": 1695.75,
+          "end": 1699.96,
+          "text": "Just seconds, unless he's practicing and practicing and practicing without doing anything else."
+        },
+        {
+          "start": 1700.19,
+          "end": 1703.49,
+          "text": "So he did have the capability to learn procedurally."
+        },
+        {
+          "start": 1704.55,
+          "end": 1710.87,
+          "text": "So the question is, did he ever learn-- he had other kinds of learning that were amazingly completely normal in him. Procedural memory, you're absolutely right."
+        },
+        {
+          "start": 1719.094,
+          "end": 1721.87,
+          "text": "Was he able to remember that he couldn't remember things?"
+        },
+        {
+          "start": 1724.99,
+          "end": 1726.48,
+          "text": "Yes, he knew he had a bad memory."
+        }
+      ],
+      "youtubeTranscriptReuse": true,
+      "videoId": "kD3CswjYb2E"
+    },
+    {
+      "id": "popular-c1-romeo-and-juliet-first-kiss",
+      "title": "Romeo + Juliet · At the Masquerade",
+      "level": "C1",
+      "category": "popular",
+      "source": "https://www.youtube.com/watch?v=yClVlc_niac",
+      "rightsMode": "youtube",
+      "license": "YouTube embed",
+      "licenseUrl": "https://www.youtube.com/t/terms",
+      "attribution": "Dictation text: William Shakespeare, Romeo and Juliet, Act I, Scene V (public domain). Official film clip: © Twentieth Century Fox, courtesy of Movieclips; YouTube embed only, no video reproduction rights asserted. Dialogue excerpts segmented and punctuated for dictation.",
+      "captionAttribution": "See the linked transcript source and its contribution history.",
+      "mediaRightsSource": "https://www.youtube.com/watch?v=yClVlc_niac",
+      "transcriptRightsSource": "https://www.gutenberg.org/cache/epub/1513/pg1513.txt",
+      "transcriptLicense": "Public domain",
+      "transcriptLicenseUrl": "https://www.gutenberg.org/ebooks/1513",
+      "segments": [
+        {
+          "start": 0,
+          "end": 3.98,
+          "text": "For saints have hands that pilgrims' hands do touch."
+        },
+        {
+          "start": 3.99,
+          "end": 7.88,
+          "text": "And palm to palm is holy palmers' kiss."
+        },
+        {
+          "start": 7.89,
+          "end": 11.4,
+          "text": "Have not saints lips, and holy palmers too?"
+        },
+        {
+          "start": 11.7,
+          "end": 15.46,
+          "text": "Ay, pilgrim, lips that they must use in prayer."
+        },
+        {
+          "start": 16.895,
+          "end": 21.97,
+          "text": "Dear saint, let lips do what hands do. They pray; grant thou, lest faith turn to despair."
+        },
+        {
+          "start": 21.98,
+          "end": 26.26,
+          "text": "Saints do not move, though grant for prayers' sake."
+        },
+        {
+          "start": 26.5,
+          "end": 29.88,
+          "text": "Then move not while my prayer's effect I take."
+        },
+        {
+          "start": 46.65,
+          "end": 49.88,
+          "text": "Thus from my lips, by thine, my sin is purged."
+        },
+        {
+          "start": 49.92,
+          "end": 53.87,
+          "text": "Then have my lips the sin that they have took. Sin from my lips?"
+        },
+        {
+          "start": 53.9,
+          "end": 57.55,
+          "text": "O trespass sweetly urged! Give me my sin again."
+        }
+      ],
+      "youtubeTranscriptReuse": true,
+      "videoId": "yClVlc_niac"
+    },
+    {
+      "id": "popular-c1-coriolanus-banished",
+      "title": "Coriolanus · I Banish You",
+      "level": "C1",
+      "category": "popular",
+      "source": "https://www.youtube.com/watch?v=zQ-vzYNOjJs",
+      "rightsMode": "youtube",
+      "license": "YouTube embed",
+      "licenseUrl": "https://www.youtube.com/t/terms",
+      "attribution": "Dictation text: William Shakespeare, Coriolanus, Act III, Scene III, Cambridge Edition (public domain). Tom Hiddleston in the Donmar Warehouse production directed by Josie Rourke, filmed for National Theatre Live in 2014; video via National Theatre official YouTube player only. Dialogue excerpts segmented and punctuated for dictation.",
+      "captionAttribution": "See the linked transcript source and its contribution history.",
+      "mediaRightsSource": "https://www.youtube.com/watch?v=zQ-vzYNOjJs",
+      "transcriptRightsSource": "https://shakespeare.mit.edu/coriolanus/full.html",
+      "transcriptLicense": "Public domain",
+      "transcriptLicenseUrl": "https://www.gutenberg.org/ebooks/49007",
+      "segments": [
+        {
+          "start": 0,
+          "end": 4.62,
+          "text": "You common cry of curs!"
+        },
+        {
+          "start": 4.67,
+          "end": 9.03,
+          "text": "Whose breath I hate as reek o’ the rotten fens,"
+        },
+        {
+          "start": 9.07,
+          "end": 15.92,
+          "text": "Whose loves I prize as the dead carcasses of unburied men that do corrupt my air."
+        },
+        {
+          "start": 15.99,
+          "end": 21.32,
+          "text": "I banish you!"
+        },
+        {
+          "start": 21.34,
+          "end": 25.24,
+          "text": "And here remain with your uncertainty!"
+        },
+        {
+          "start": 25.6,
+          "end": 29.42,
+          "text": "Let every feeble rumour shake your hearts!"
+        },
+        {
+          "start": 29.45,
+          "end": 35.1,
+          "text": "Your enemies, with nodding of their plumes, fan you into despair!"
+        },
+        {
+          "start": 35.16,
+          "end": 39.43,
+          "text": "Have the power still to banish your defenders;"
+        },
+        {
+          "start": 39.44,
+          "end": 46.62,
+          "text": "Till at length your ignorance, which finds not till it feels, making not reservation of yourselves, still your own foes,"
+        },
+        {
+          "start": 46.65,
+          "end": 53.35,
+          "text": "Deliver you as most abated captives to some nation that won you without blows!"
+        }
+      ],
+      "youtubeTranscriptReuse": true,
+      "videoId": "zQ-vzYNOjJs"
+    },
+    {
+      "id": "popular-c1-macbeth-after-the-murder",
+      "title": "Macbeth · The Night After the Deed",
+      "level": "C1",
+      "category": "popular",
+      "source": "https://www.youtube.com/watch?v=vuyygZ1MQ_M",
+      "rightsMode": "youtube",
+      "license": "YouTube embed",
+      "licenseUrl": "https://www.youtube.com/t/terms",
+      "attribution": "Dictation text: William Shakespeare, Macbeth, Act II, Scene II (public domain). Patrick Stewart and Kate Fleetwood in Rupert Goold’s Macbeth (2010); video via official PBS Great Performances embed only. Dialogue excerpts segmented and punctuated for dictation.",
+      "captionAttribution": "See the linked transcript source and its contribution history.",
+      "mediaRightsSource": "https://www.youtube.com/watch?v=vuyygZ1MQ_M",
+      "transcriptRightsSource": "https://www.gutenberg.org/cache/epub/1533/pg1533.txt",
+      "transcriptLicense": "Public domain",
+      "transcriptLicenseUrl": "https://www.gutenberg.org/ebooks/1533",
+      "segments": [
+        {
+          "start": 3.33,
+          "end": 10.93,
+          "text": "My husband! I’ve done the deed. Didst thou not hear a noise?"
+        },
+        {
+          "start": 10.94,
+          "end": 13.96,
+          "text": "I heard the owl scream and the crickets cry. Did not you speak?"
+        },
+        {
+          "start": 13.96,
+          "end": 17.04,
+          "text": "When? Now. As I descended?"
+        },
+        {
+          "start": 19.1,
+          "end": 22.72,
+          "text": "Who lies i’ th’ second chamber? Donalbain."
+        },
+        {
+          "start": 22.75,
+          "end": 25.79,
+          "text": "This is a sorry sight."
+        },
+        {
+          "start": 25.79,
+          "end": 28.87,
+          "text": "A foolish thought, to say a sorry sight."
+        },
+        {
+          "start": 28.87,
+          "end": 35.68,
+          "text": "There’s one did laugh in’s sleep, and one cried, “Murder!” that they did wake each other. I stood and heard them."
+        },
+        {
+          "start": 35.68,
+          "end": 40.46,
+          "text": "But they did say their prayers, and addressed them again to sleep. There are two lodged together."
+        },
+        {
+          "start": 40.46,
+          "end": 44.48,
+          "text": "One cried, \"God bless us!\" and \"Amen\" the other,"
+        },
+        {
+          "start": 54.1,
+          "end": 57.97,
+          "text": "I could not say \"Amen\" when they did say \"God bless us.\""
+        }
+      ],
+      "youtubeTranscriptReuse": true,
+      "videoId": "vuyygZ1MQ_M"
+    },
+    {
+      "id": "popular-c1-hamlet-blockbuster-soliloquy",
+      "title": "Hamlet · To Be or Not to Be",
+      "level": "C1",
+      "category": "popular",
+      "source": "https://www.youtube.com/watch?v=1Up-oGfiosE",
+      "rightsMode": "youtube",
+      "license": "YouTube embed",
+      "licenseUrl": "https://www.youtube.com/t/terms",
+      "attribution": "Dictation text: William Shakespeare, Hamlet, Act III, Scene I (public domain). Ethan Hawke in Michael Almereyda’s Hamlet (2000); video via official Movieclips embed only. Dialogue excerpts segmented and punctuated for dictation.",
+      "captionAttribution": "See the linked transcript source and its contribution history.",
+      "mediaRightsSource": "https://www.youtube.com/watch?v=1Up-oGfiosE",
+      "transcriptRightsSource": "https://www.gutenberg.org/cache/epub/1524/pg1524.txt",
+      "transcriptLicense": "Public domain",
+      "transcriptLicenseUrl": "https://www.gutenberg.org/ebooks/1524",
+      "segments": [
+        {
+          "start": 0.35,
+          "end": 5.94,
+          "text": "To be, or not to be, that is the question."
+        },
+        {
+          "start": 6,
+          "end": 12.76,
+          "text": "Whether 'tis nobler in the mind to suffer the slings and arrows of outrageous fortune,"
+        },
+        {
+          "start": 12.79,
+          "end": 16.015,
+          "text": "Or to take arms against a sea of troubles,"
+        },
+        {
+          "start": 16.045,
+          "end": 19.28,
+          "text": "And by opposing end them?"
+        },
+        {
+          "start": 19.3,
+          "end": 26.83,
+          "text": "To die, to sleep, no more."
+        },
+        {
+          "start": 26.97,
+          "end": 31.23,
+          "text": "And by a sleep to say we end the heartache and the thousand natural shocks."
+        },
+        {
+          "start": 33.69,
+          "end": 38.35,
+          "text": "'Tis a consummation devoutly to be wished."
+        },
+        {
+          "start": 41.18,
+          "end": 48.15,
+          "text": "To sleep, perchance to dream."
+        },
+        {
+          "start": 50.4,
+          "end": 53.62,
+          "text": "For in that sleep of death what dreams may come,"
+        },
+        {
+          "start": 53.64,
+          "end": 57.95,
+          "text": "When we have shuffled off this mortal coil, must give us pause."
+        }
+      ],
+      "youtubeTranscriptReuse": true,
+      "videoId": "1Up-oGfiosE"
+    },
+    {
+      "id": "popular-bean-gallery-drive-ten",
+      "title": "Bean · On the Way to the Gallery",
+      "level": "B1",
+      "category": "popular",
+      "source": "https://www.youtube.com/watch?v=_L5hKg-FafU",
+      "rightsMode": "https",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "attribution": "Bean (1997), Tiger Aspect Productions / Classic Mr Bean. Selected time windows; original audio and picture. English dialogue transcribed for this exercise.",
+      "captionAttribution": "English SK timed transcription from the same licensed audio. Selected passages and punctuation adapted for dictation.",
+      "mediaRightsSource": "https://www.youtube.com/watch?v=_L5hKg-FafU",
+      "transcriptRightsSource": "https://www.youtube.com/watch?v=_L5hKg-FafU",
+      "transcriptLicense": "CC BY 3.0",
+      "transcriptLicenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "segments": [
+        {
+          "start": 445.97,
+          "end": 449.23,
+          "text": "Well, sir, an unorthodox start."
+        },
+        {
+          "start": 449.93,
+          "end": 454.95,
+          "text": "I guess I never expected things with a man of your calibre to be normal."
+        },
+        {
+          "start": 456.02,
+          "end": 460.12,
+          "text": "I gotta confess. I've never actually read anything you've written."
+        },
+        {
+          "start": 460.12,
+          "end": 463.95,
+          "text": "Tell me, Doctor, what exactly is your position at the gallery?"
+        },
+        {
+          "start": 464.45,
+          "end": 467.64,
+          "text": "I sit in the corner."
+        },
+        {
+          "start": 467.76,
+          "end": 470.89,
+          "text": "And look at the paintings."
+        },
+        {
+          "start": 470.9,
+          "end": 474.13,
+          "text": "Ah, that is brilliant!"
+        },
+        {
+          "start": 474.28,
+          "end": 478.25,
+          "text": "If only more scholars would do that, you know, just sit and look."
+        },
+        {
+          "start": 478.27,
+          "end": 483.9,
+          "text": "You know, not lecture and write and argue. Just sit and look at the paintings themselves."
+        },
+        {
+          "start": 483.92,
+          "end": 487.1,
+          "text": "Now, that is brilliant. Yeah."
+        }
+      ],
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Bean_%281997%29_%E2%80%93_Mr_Bean_travels_to_America.webm",
+      "duration": 654.421
+    },
+    {
+      "id": "popular-bean-holiday-commercial-set-ten",
+      "title": "Mr. Bean's Holiday · A Commercial Goes Wrong",
+      "level": "B1",
+      "category": "popular",
+      "source": "https://www.youtube.com/watch?v=a-VLZ0T8WMo",
+      "rightsMode": "https",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "attribution": "Mr. Bean's Holiday (2007). Tiger Aspect Productions Limited / Classic Mr Bean. Selected time windows and English dialogue transcribed from the clip; original picture and soundtrack.",
+      "captionAttribution": "English SK timed transcription from the same licensed audio. Selected passages and punctuation adapted for dictation.",
+      "mediaRightsSource": "https://www.youtube.com/watch?v=a-VLZ0T8WMo",
+      "transcriptRightsSource": "https://www.youtube.com/watch?v=a-VLZ0T8WMo",
+      "transcriptLicense": "CC BY 3.0",
+      "transcriptLicenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "segments": [
+        {
+          "start": 76.22,
+          "end": 83.31,
+          "text": "Cut! Cut! Cut! What the hell is he doing? Where did he come from?"
+        },
+        {
+          "start": 83.31,
+          "end": 86.76,
+          "text": "Some of us here are trying to make a work of art!"
+        },
+        {
+          "start": 86.95,
+          "end": 90.34,
+          "text": "Everyone, back in position!"
+        },
+        {
+          "start": 91.26,
+          "end": 95.76,
+          "text": "Get him in something different and put him in the background."
+        },
+        {
+          "start": 96.42,
+          "end": 99.86,
+          "text": "You, sweetheart. You never stop, okay?"
+        },
+        {
+          "start": 113.94,
+          "end": 117.73,
+          "text": "Well, how long does it take to reset?"
+        },
+        {
+          "start": 216.52,
+          "end": 220.19,
+          "text": "The guy with the video camera is fired."
+        },
+        {
+          "start": 267.7,
+          "end": 271.72,
+          "text": "All I want is an explosion. A little, tiny explosion."
+        },
+        {
+          "start": 278.11,
+          "end": 281.27,
+          "text": "Is it really so hard for you guys?"
+        },
+        {
+          "start": 281.27,
+          "end": 284.89,
+          "text": "I mean, all you have to do is this."
+        }
+      ],
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/7/79/Bean%27s_War_Movie%E2%95%91Mr._Bean%27s_Holiday_%28segment_of_the_film%29.webm",
+      "duration": 549.081
+    },
+    {
+      "id": "popular-hey-arnold-end-of-the-line-ten",
+      "title": "Hey Arnold! · End of the Line",
+      "level": "B1",
+      "category": "popular",
+      "source": "https://commons.wikimedia.org/wiki/File:Hey_Arnold!_First_Episodes_Top_3_Scenes_-_NickRewind.webm",
+      "rightsMode": "bundled",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "attribution": "Hey Arnold!, Nickelodeon / Nicktoons. «Hey Arnold! First Episodes Top 3 Scenes» (2019), via Wikimedia Commons. Trimmed to the bus scene; original timestamps and dialogue retained.",
+      "captionAttribution": "English SK timed transcription from the same licensed audio. Selected passages and punctuation adapted for dictation.",
+      "mediaRightsSource": "https://www.youtube.com/watch?v=tPOhMQwGzlc",
+      "transcriptRightsSource": "https://www.youtube.com/watch?v=tPOhMQwGzlc",
+      "transcriptLicense": "CC BY 3.0",
+      "transcriptLicenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "segments": [
+        {
+          "start": 4.17,
+          "end": 7.18,
+          "text": "Did you hear something just now? No."
+        },
+        {
+          "start": 7.19,
+          "end": 10.22,
+          "text": "Hey, how far does this bus go anyway?"
+        },
+        {
+          "start": 10.23,
+          "end": 15.31,
+          "text": "What difference does it make? When it gets to the end of the line, we'll just ride it back again."
+        },
+        {
+          "start": 15.32,
+          "end": 19.82,
+          "text": "The journey is the destination, man. What's that mean?"
+        },
+        {
+          "start": 19.84,
+          "end": 25.79,
+          "text": "I'm not sure. I heard it in a hippie movie. Hey, what's going on?"
+        },
+        {
+          "start": 29.82,
+          "end": 33.15,
+          "text": "Oh, man, this is the end of the line!"
+        },
+        {
+          "start": 33.53,
+          "end": 39.23,
+          "text": "You and your hippie movies. Does this mean... Yeah, we're stuck."
+        },
+        {
+          "start": 39.24,
+          "end": 43.46,
+          "text": "Downtown. As fruits! Now what?"
+        },
+        {
+          "start": 43.47,
+          "end": 46.54,
+          "text": "I know, we'll call my mom and dad."
+        },
+        {
+          "start": 46.56,
+          "end": 49.6,
+          "text": "They'll come pick us up. Good idea!"
+        }
+      ],
+      "mediaUrl": "/media/hey-arnold-end-of-the-line-cc-by.webm",
+      "videoId": "tPOhMQwGzlc",
+      "retainYouTubeProgress": true,
+      "duration": 50.021,
+      "bundleSha256": "163c1f1e72cd40bf485aaf63db6080c09ccac5e19c498d148dcb1bedc7d7fd86"
+    },
+    {
+      "id": "popular-icarly-motorcycle-return",
+      "title": "iCarly · The Motorcycle Comes Back",
+      "level": "B1",
+      "category": "popular",
+      "source": "https://www.youtube.com/watch?v=Pk-VgN0psu4",
+      "rightsMode": "bundled",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "attribution": "iCarly, iDate a Bad Boy. NickRewind (Nickelodeon), CC BY 3.0. Selected time windows; English dialogue punctuated for dictation. The original upper-title sequence is excluded; the bottom quarter containing the recap countdown was cropped without changing the horizontal composition. Original English audio retained.",
+      "captionAttribution": "English SK timed transcription from the same licensed audio. Selected passages and punctuation adapted for dictation.",
+      "mediaRightsSource": "https://commons.wikimedia.org/wiki/File:Carly_Dates_A_Bad_Boy_-_Full_Episode_in_10_Minutes_-_iCarly.webm",
+      "transcriptRightsSource": "https://commons.wikimedia.org/wiki/File:Carly_Dates_A_Bad_Boy_-_Full_Episode_in_10_Minutes_-_iCarly.webm",
+      "transcriptLicense": "CC BY 3.0",
+      "transcriptLicenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "segments": [
+        {
+          "start": 0.45,
+          "end": 5.12,
+          "text": "Got your motorcycle back. We found him in the garage on your bike."
+        },
+        {
+          "start": 5.12,
+          "end": 9.56,
+          "text": "I was bringing it back. I didn't steal it. I took it for a little joyride."
+        },
+        {
+          "start": 9.56,
+          "end": 14.59,
+          "text": "Well, what about my joy? Yeah, look what you made him do to our laundry. I'm gonna have to refold most of that."
+        },
+        {
+          "start": 14.59,
+          "end": 17.79,
+          "text": "You want to press charges, right? Yeah, he does."
+        },
+        {
+          "start": 18.68,
+          "end": 23.69,
+          "text": "Let him go. Spencer? It's your lucky day. Stay out of trouble."
+        },
+        {
+          "start": 24.23,
+          "end": 29.32,
+          "text": "Yeah, maybe. Uh, my name is Griffin."
+        },
+        {
+          "start": 29.69,
+          "end": 34.88,
+          "text": "Uh, cool robot. Thanks. Maybe it's something you'd like to steal."
+        },
+        {
+          "start": 35.78,
+          "end": 39.48,
+          "text": "Where'd you buy this? Uh, I made it."
+        },
+        {
+          "start": 39.48,
+          "end": 44.22,
+          "text": "You got talent. Well, bye. Good luck in prison."
+        },
+        {
+          "start": 45,
+          "end": 49.5,
+          "text": "Hey, can I hit your bathroom? No. Around that corner."
+        }
+      ],
+      "mediaUrl": "/media/icarly-motorcycle-cc-by.webm",
+      "duration": 50.009,
+      "bundleSha256": "4025961b648d457a6adc8044ab026d4fb31976d4b7df6383c7d45112f580a284"
+    },
+    {
+      "id": "cc-doctor-who-73-yards-b1",
+      "title": "Doctor Who · A Story About the Clifftops",
+      "level": "B1",
+      "category": "popular",
+      "source": "https://www.youtube.com/watch?v=t_s-G19D-H8",
+      "rightsMode": "bundled",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "attribution": "Doctor Who: 73 Yards, BBC / Doctor Who. Written by Russell T Davies. Cropped to remove burned-in captions and re-encoded; BBC logo and audio retained.",
+      "captionAttribution": "English SK timed transcription from the same licensed audio. Selected passages and punctuation adapted for dictation.",
+      "mediaRightsSource": "https://commons.wikimedia.org/wiki/File:Doctor_Who_73_Yards_Clip.webm",
+      "transcriptRightsSource": "https://commons.wikimedia.org/wiki/File:Doctor_Who_73_Yards_Clip.webm",
+      "transcriptLicense": "CC BY 3.0",
+      "transcriptLicenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "segments": [
+        {
+          "start": 0,
+          "end": 3.2,
+          "text": "Did you break it?",
+          "originalStart": 0,
+          "originalEnd": 3.2
+        },
+        {
+          "start": 6.1,
+          "end": 9.4,
+          "text": "No, but it was by mistake, I mean.",
+          "originalStart": 6.1,
+          "originalEnd": 9.4
+        },
+        {
+          "start": 9.4,
+          "end": 13.4,
+          "text": "It's not magic, is it? Is it not?",
+          "originalStart": 9.4,
+          "originalEnd": 13.4
+        },
+        {
+          "start": 13.4,
+          "end": 18,
+          "text": "The clifftops are a boundary between the land and sea.",
+          "originalStart": 13.4,
+          "originalEnd": 18
+        },
+        {
+          "start": 18,
+          "end": 23.2,
+          "text": "A liminal space, neither here nor there, where rules are suspended.",
+          "originalStart": 18,
+          "originalEnd": 23.2
+        },
+        {
+          "start": 24.7,
+          "end": 29.88,
+          "text": "And then there's the blood. What blood?",
+          "originalStart": 24.7,
+          "originalEnd": 29.88
+        },
+        {
+          "start": 29.88,
+          "end": 37.1,
+          "text": "Do you know why Wales has so many picturesque little castles? No.",
+          "originalStart": 29.88,
+          "originalEnd": 37.1
+        },
+        {
+          "start": 37.45,
+          "end": 43.25,
+          "text": "They were torture centres set up by the English to rule with fear.",
+          "originalStart": 37.45,
+          "originalEnd": 43.25
+        },
+        {
+          "start": 43.25,
+          "end": 46.94,
+          "text": "Steeped in blood we are. Tonnes of blood.",
+          "originalStart": 43.25,
+          "originalEnd": 46.94
+        },
+        {
+          "start": 46.94,
+          "end": 52.92,
+          "text": "This land is a powerful place. It's said that he walks through the gaps.",
+          "originalStart": 46.94,
+          "originalEnd": 52.92
+        }
+      ],
+      "mediaUrl": "/media/doctor-who-73-yards-caption-crop-qa.mp4",
+      "duration": 55.087,
+      "bundleSha256": "741d9a58ba61f928a1a44e90552aa2b517a453935776207fd725d29ca977a067"
+    },
+    {
+      "id": "cc-rugrats-grandpas-storytime-b1",
+      "title": "Rugrats · The Grandfathers Make Up",
+      "level": "B1",
+      "category": "popular",
+      "source": "https://www.youtube.com/watch?v=Ry3De1WiofE",
+      "rightsMode": "bundled",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "attribution": "Nickelodeon / NickRewind, A Rugrats Chanukah. Written by J. David Stem and David N. Weiss. Trimmed original to 63–134 seconds and re-encoded to H.264/AAC.",
+      "captionAttribution": "English SK timed transcription from the same licensed audio. Selected passages and punctuation adapted for dictation.",
+      "mediaRightsSource": "https://commons.wikimedia.org/wiki/File:A_Rugrats_Chanukah_(Condensed_Episode).webm",
+      "transcriptRightsSource": "https://commons.wikimedia.org/wiki/File:A_Rugrats_Chanukah_(Condensed_Episode).webm",
+      "transcriptLicense": "CC BY 3.0",
+      "transcriptLicenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "segments": [
+        {
+          "start": 1.23,
+          "end": 4.62,
+          "text": "That's it. You and me, old man. Right now.",
+          "originalStart": 64.23,
+          "originalEnd": 67.62
+        },
+        {
+          "start": 8.04,
+          "end": 12.87,
+          "text": "Okay, I'm lost. I had no idea Hanukkah was so interesting.",
+          "originalStart": 71.04,
+          "originalEnd": 75.87
+        },
+        {
+          "start": 15.86,
+          "end": 19.6,
+          "text": "My children this, my grandchildren that, on and on.",
+          "originalStart": 78.86,
+          "originalEnd": 82.6
+        },
+        {
+          "start": 19.6,
+          "end": 22.78,
+          "text": "You'd be proud of your children too if you had any.",
+          "originalStart": 82.6,
+          "originalEnd": 85.78
+        },
+        {
+          "start": 22.78,
+          "end": 26.06,
+          "text": "But now, you were too busy with your fancy pants business deal.",
+          "originalStart": 85.78,
+          "originalEnd": 89.06
+        },
+        {
+          "start": 26.91,
+          "end": 31.53,
+          "text": "Is that what you think? That's what you said! So sue me, I lied.",
+          "originalStart": 89.91,
+          "originalEnd": 94.53
+        },
+        {
+          "start": 35.42,
+          "end": 40,
+          "text": "All I had was my fancy pants business, Mr. Knows So Much.",
+          "originalStart": 98.42,
+          "originalEnd": 103
+        },
+        {
+          "start": 41.9,
+          "end": 45.1,
+          "text": "So now you know.",
+          "originalStart": 104.9,
+          "originalEnd": 108.1
+        },
+        {
+          "start": 45.53,
+          "end": 50.21,
+          "text": "Here. I got no one to share a tradition with anyway.",
+          "originalStart": 108.53,
+          "originalEnd": 113.21
+        },
+        {
+          "start": 66.25,
+          "end": 70.12,
+          "text": "You're the grandfather. You read it. No, no, no. He wants you.",
+          "originalStart": 129.25,
+          "originalEnd": 133.12
+        }
+      ],
+      "mediaUrl": "/media/rugrats-grandpas-storytime-qa.mp4",
+      "duration": 71.029291,
+      "bundleSha256": "a69ffff1f1e8908085be30ac5a89693b4f82061b23b2a7837add6cf8202334f9"
+    },
+    {
+      "id": "cc-avatar-zuko-sees-the-light-b1",
+      "title": "Avatar: The Last Airbender · Zuko Sees the Light",
+      "level": "B1",
+      "category": "popular",
+      "source": "https://www.youtube.com/watch?v=CJ_ZBodUuHA",
+      "rightsMode": "bundled",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "attribution": "Avatar Legends (Nickelodeon), Avatar: The Last Airbender, Book One: Water, Chapter One: The Boy in the Iceberg. Original 258–304 seconds excerpted, H.264/AAC re-encode, scene timings and punctuation added; dialogue and composition unchanged.",
+      "captionAttribution": "English SK timed transcription from the same licensed audio. Selected passages and punctuation adapted for dictation.",
+      "mediaRightsSource": "https://web.archive.org/web/20240627223215/https://www.youtube.com/watch?v=CJ_ZBodUuHA",
+      "transcriptRightsSource": "https://commons.wikimedia.org/wiki/File:First_5_Minutes_from_Avatar%27s_FIRST_Episode_-_Full_Scene_-_Avatar-_The_Last_Airbender.webm",
+      "transcriptLicense": "CC BY 3.0",
+      "transcriptLicenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "segments": [
+        {
+          "start": 1.7,
+          "end": 6.45,
+          "text": "Finally! Uncle, do you realize what this means?",
+          "originalStart": 259.7,
+          "originalEnd": 264.45
+        },
+        {
+          "start": 6.45,
+          "end": 9.45,
+          "text": "I won't get to finish my game?",
+          "originalStart": 264.45,
+          "originalEnd": 267.45
+        },
+        {
+          "start": 9.45,
+          "end": 13.5,
+          "text": "It means my search... it's about to come to an end!",
+          "originalStart": 267.45,
+          "originalEnd": 271.5
+        },
+        {
+          "start": 14.76,
+          "end": 19.46,
+          "text": "That light came from an incredibly powerful source. It has to be him!",
+          "originalStart": 272.76,
+          "originalEnd": 277.46
+        },
+        {
+          "start": 19.47,
+          "end": 22.58,
+          "text": "Or it's just the celestial lights.",
+          "originalStart": 277.47,
+          "originalEnd": 280.58
+        },
+        {
+          "start": 22.58,
+          "end": 25.79,
+          "text": "We've been down this road before, Prince Zuko.",
+          "originalStart": 280.58,
+          "originalEnd": 283.79
+        },
+        {
+          "start": 25.79,
+          "end": 29.53,
+          "text": "I don't want you to get too excited over nothing.",
+          "originalStart": 283.79,
+          "originalEnd": 287.53
+        },
+        {
+          "start": 29.91,
+          "end": 36.69,
+          "text": "Please, sit. Why don't you enjoy a cup of calming jasmine tea?",
+          "originalStart": 287.91,
+          "originalEnd": 294.69
+        },
+        {
+          "start": 36.7,
+          "end": 40.7,
+          "text": "I don't need any calming tea! I need to capture the Avatar!",
+          "originalStart": 294.7,
+          "originalEnd": 298.7
+        },
+        {
+          "start": 40.7,
+          "end": 44.38,
+          "text": "Helmsman, head a course for the light!",
+          "originalStart": 298.7,
+          "originalEnd": 302.38
+        }
+      ],
+      "mediaUrl": "/media/avatar-zuko-b1.mp4",
+      "duration": 46,
+      "bundleSha256": "ffabbb72d0414481f5a77bdec719a88765943ef755eeeaf3dd551a9ef05936ea"
+    },
+    {
+      "id": "cc-jimmy-neutron-band-argument-b1",
+      "title": "Jimmy Neutron · Why Did We Start This Band?",
+      "level": "B1",
+      "category": "popular",
+      "source": "https://www.youtube.com/watch?v=8HJwJdCe-Vg",
+      "rightsMode": "bundled",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "attribution": "Nicktoons / Nickelodeon (official NickRewind compilation), The Adventures of Jimmy Neutron, Boy Genius, friendship segment. Dialogue reference: English captions of the licensed upload. Original source 241.00–292.92 s excerpted and re-encoded to H.264/AAC; fragment boundaries and punctuation supplied. Original audio and framing retained.",
+      "captionAttribution": "English SK timed transcription from the same licensed audio. Selected passages and punctuation adapted for dictation.",
+      "mediaRightsSource": "https://commons.wikimedia.org/wiki/File:Top_5_Friendships_from_Your_Childhood!_Rugrats,_Kenan_%26_Kel,_Jimmy_Neutron_%26_More_-_NickRewind.webm",
+      "transcriptRightsSource": "https://commons.wikimedia.org/wiki/File:Top_5_Friendships_from_Your_Childhood!_Rugrats,_Kenan_%26_Kel,_Jimmy_Neutron_%26_More_-_NickRewind.webm",
+      "transcriptLicense": "CC BY 3.0",
+      "transcriptLicenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "segments": [
+        {
+          "start": 0.08,
+          "end": 4.4,
+          "text": "Oh, yeah? Yeah! Well, here's what I think about your stupid instruments.",
+          "originalStart": 241.08,
+          "originalEnd": 245.4
+        },
+        {
+          "start": 4.44,
+          "end": 8,
+          "text": "Hey! You just destroyed my instruments!",
+          "originalStart": 245.44,
+          "originalEnd": 249
+        },
+        {
+          "start": 8,
+          "end": 12.55,
+          "text": "Who needs your stupid instruments when you've got my musical genius?",
+          "originalStart": 249,
+          "originalEnd": 253.55
+        },
+        {
+          "start": 12.58,
+          "end": 16.58,
+          "text": "Oh, you're both a couple of ruddy twits. That's it.",
+          "originalStart": 253.58,
+          "originalEnd": 257.58
+        },
+        {
+          "start": 19.08,
+          "end": 24.05,
+          "text": "You kids! Good luck tonight and remember, have fun with it!",
+          "originalStart": 260.08,
+          "originalEnd": 265.05
+        },
+        {
+          "start": 25.42,
+          "end": 28.93,
+          "text": "Wait a minute. Sheen, Carl, what are we doing?",
+          "originalStart": 266.42,
+          "originalEnd": 269.93
+        },
+        {
+          "start": 28.94,
+          "end": 33.95,
+          "text": "Well, I was about to strangle Carl. Yeah, and I was gonna slap Sheen in the back of the head.",
+          "originalStart": 269.94,
+          "originalEnd": 274.95
+        },
+        {
+          "start": 33.96,
+          "end": 40.91,
+          "text": "Look at us. We're best friends and ever since we started this band, we've been arguing and fighting.",
+          "originalStart": 274.96,
+          "originalEnd": 281.91
+        },
+        {
+          "start": 40.92,
+          "end": 46.54,
+          "text": "We're so obsessed with becoming rock stars that we've forgotten the real reason we did this.",
+          "originalStart": 281.92,
+          "originalEnd": 287.54
+        },
+        {
+          "start": 47.26,
+          "end": 51.87,
+          "text": "To beat Cindy and Libby! Yeah!",
+          "originalStart": 288.26,
+          "originalEnd": 292.87
+        }
+      ],
+      "mediaUrl": "/media/jimmy-band-b1.mp4",
+      "duration": 51.926875,
+      "bundleSha256": "40451aab44f842561abdff98be7d40d99e013a7a90bb3bc286c3eac9b9d4c1aa"
+    },
+    {
+      "id": "cc-kenan-kel-splitting-winnings-b1",
+      "title": "Kenan & Kel · Splitting the Winnings",
+      "level": "B1",
+      "category": "popular",
+      "source": "https://www.youtube.com/watch?v=8HJwJdCe-Vg",
+      "rightsMode": "bundled",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "attribution": "Nicktoons / Nickelodeon (official NickRewind compilation), Kenan & Kel, lottery scene. Dialogue reference: the timed English captions on the licensed source. Original source 190.10–240.10 s excerpted and re-encoded to H.264/AAC; fragment boundaries and punctuation supplied. Original audio and framing retained.",
+      "captionAttribution": "English SK timed transcription from the same licensed audio. Selected passages and punctuation adapted for dictation.",
+      "mediaRightsSource": "https://commons.wikimedia.org/wiki/File:Top_5_Friendships_from_Your_Childhood!_Rugrats,_Kenan_%26_Kel,_Jimmy_Neutron_%26_More_-_NickRewind.webm",
+      "transcriptRightsSource": "https://commons.wikimedia.org/wiki/File:Top_5_Friendships_from_Your_Childhood!_Rugrats,_Kenan_%26_Kel,_Jimmy_Neutron_%26_More_-_NickRewind.webm",
+      "transcriptLicense": "CC BY 3.0",
+      "transcriptLicenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "segments": [
+        {
+          "start": 0.14,
+          "end": 3.22,
+          "text": "When do I get my money?",
+          "originalStart": 190.24,
+          "originalEnd": 193.32
+        },
+        {
+          "start": 3.22,
+          "end": 6.27,
+          "text": "Okay, let me see the ticket.",
+          "originalStart": 193.32,
+          "originalEnd": 196.37
+        },
+        {
+          "start": 6.28,
+          "end": 10.3,
+          "text": "Okay, it says here to redeem all winning tickets within twenty-four hours",
+          "originalStart": 196.38,
+          "originalEnd": 200.4
+        },
+        {
+          "start": 10.3,
+          "end": 13.76,
+          "text": "at the local Illinois Lottery Center. Cool, we'll go after school tomorrow.",
+          "originalStart": 200.4,
+          "originalEnd": 203.86
+        },
+        {
+          "start": 13.76,
+          "end": 17.1,
+          "text": "I'll take you! I have a radio in my car!",
+          "originalStart": 203.86,
+          "originalEnd": 207.2
+        },
+        {
+          "start": 21.86,
+          "end": 25.12,
+          "text": "Tomorrow, you become a millionaire!",
+          "originalStart": 211.96,
+          "originalEnd": 215.22
+        },
+        {
+          "start": 29.75,
+          "end": 34.26,
+          "text": "You too. Huh? Well, I'm gonna split the money with you.",
+          "originalStart": 219.85,
+          "originalEnd": 224.36
+        },
+        {
+          "start": 34.26,
+          "end": 38.2,
+          "text": "What? Kel, you mean it, man? Yeah, I mean, you're my best friend.",
+          "originalStart": 224.36,
+          "originalEnd": 228.3
+        },
+        {
+          "start": 38.2,
+          "end": 41.27,
+          "text": "I wouldn't want to be a millionaire without you.",
+          "originalStart": 228.3,
+          "originalEnd": 231.37
+        },
+        {
+          "start": 44.92,
+          "end": 49.69,
+          "text": "Kel... Yeah, yeah. I love you, baby.",
+          "originalStart": 235.02,
+          "originalEnd": 239.79
+        }
+      ],
+      "mediaUrl": "/media/kenan-kel-lottery-b1.mp4",
+      "duration": 50.008292,
+      "bundleSha256": "13d0ea97bcea8e4c9008c1d2947a972dd3b1ba89fe352597da37854d984c76ac"
+    },
+    {
+      "id": "cc-muppets-food-fight-judging-b1",
+      "title": "The Muppets · Judging the Food Fight",
+      "level": "B1",
+      "category": "popular",
+      "source": "https://www.youtube.com/watch?v=3KtIBPwaRkk",
+      "rightsMode": "bundled",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "attribution": "The Muppets (official channel), Food Fight! (Extended Version), released 18 December 2013. Excerpt, re-encode and timed English transcription by English SK. Original source 279.50–354.50 s excerpted and re-encoded to H.264/AAC; fragment boundaries and punctuation supplied. Original audio and framing retained. English captions are a verification reference, not embedded in the video.",
+      "captionAttribution": "English SK timed transcription from the same licensed audio. Selected passages and punctuation adapted for dictation.",
+      "mediaRightsSource": "https://commons.wikimedia.org/wiki/File:Food_Fight!_(Extended_Version)_-_with_The_Swedish_Chef_-_Muppisode_-_The_Muppets.webm",
+      "transcriptRightsSource": "https://commons.wikimedia.org/wiki/File:Food_Fight!_(Extended_Version)_-_with_The_Swedish_Chef_-_Muppisode_-_The_Muppets.webm",
+      "transcriptLicense": "CC BY 3.0",
+      "transcriptLicenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "segments": [
+        {
+          "start": 0.18,
+          "end": 4.88,
+          "text": "Good luck, Gordon! Ooh, this is a mess.",
+          "originalStart": 279.68,
+          "originalEnd": 284.38
+        },
+        {
+          "start": 4.9,
+          "end": 10.28,
+          "text": "Gordon, our favorite thing about your dish is the heaping helping of insults you served along with it.",
+          "originalStart": 284.4,
+          "originalEnd": 289.78
+        },
+        {
+          "start": 14.44,
+          "end": 18.5,
+          "text": "The best part of your dish is the little pattern of flowers around the edge.",
+          "originalStart": 293.94,
+          "originalEnd": 298
+        },
+        {
+          "start": 18.64,
+          "end": 21.7,
+          "text": "Yeah, it's not the food.",
+          "originalStart": 298.14,
+          "originalEnd": 301.2
+        },
+        {
+          "start": 21.72,
+          "end": 29.31,
+          "text": "What I discovered was that by combining both of your dishes, I was able to form the perfect fusion cuisine.",
+          "originalStart": 301.22,
+          "originalEnd": 308.81
+        },
+        {
+          "start": 29.31,
+          "end": 33.83,
+          "text": "Unfortunately, it is cold fusion. And now it is going to explode.",
+          "originalStart": 308.81,
+          "originalEnd": 313.33
+        },
+        {
+          "start": 38.26,
+          "end": 46.26,
+          "text": "And the winner of this food fight is, on a technicality, the Swedish Chef!",
+          "originalStart": 317.76,
+          "originalEnd": 325.76
+        },
+        {
+          "start": 49.23,
+          "end": 54.65,
+          "text": "The technicality being the enormous amount of what appears to be brown fur in Chef Ramsay's dish.",
+          "originalStart": 328.73,
+          "originalEnd": 334.15
+        },
+        {
+          "start": 66.43,
+          "end": 71.39,
+          "text": "Hey, you know, Gordon, you're really a good sport. And you're almost not as grouchy as you seem on TV.",
+          "originalStart": 345.93,
+          "originalEnd": 350.89
+        },
+        {
+          "start": 71.47,
+          "end": 74.6,
+          "text": "It was fair play. Now get out of here, you Muppets.",
+          "originalStart": 350.97,
+          "originalEnd": 354.1
+        }
+      ],
+      "mediaUrl": "/media/muppets-food-fight-judging-b1.mp4",
+      "duration": 75,
+      "bundleSha256": "864ef7db925042b0d3f9d282d57e9849478d5e4f33141668855d632cdf9d202a"
+    },
+    {
+      "id": "popular-avatar-katara-breaks-the-ice-ten",
+      "title": "Avatar: The Last Airbender · Katara Breaks the Ice",
+      "level": "B2",
+      "category": "popular",
+      "source": "https://www.youtube.com/watch?v=CJ_ZBodUuHA",
+      "rightsMode": "https",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "attribution": "Avatar: The Last Airbender, The Boy in the Iceberg. Avatar Legends (Nickelodeon), CC BY 3.0. Selected time windows; English dialogue punctuated for dictation.",
+      "captionAttribution": "English SK timed transcription from the same licensed audio. Selected passages and punctuation adapted for dictation.",
+      "mediaRightsSource": "https://commons.wikimedia.org/wiki/File:First_5_Minutes_from_Avatar%27s_FIRST_Episode_-_Full_Scene_-_Avatar-_The_Last_Airbender.webm",
+      "transcriptRightsSource": "https://commons.wikimedia.org/wiki/File:First_5_Minutes_from_Avatar%27s_FIRST_Episode_-_Full_Scene_-_Avatar-_The_Last_Airbender.webm",
+      "transcriptLicense": "CC BY 3.0",
+      "transcriptLicenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "segments": [
+        {
+          "start": 65.402,
+          "end": 70.306,
+          "text": "Why is it that every time you play with magic water, I get soaked?"
+        },
+        {
+          "start": 78.874,
+          "end": 82.735,
+          "text": "Look, I'm just saying that if I had your powers, I'd keep my weirdness to myself."
+        },
+        {
+          "start": 82.753,
+          "end": 89.45,
+          "text": "You're calling me weird? I'm not the one who makes muscles at myself every time I see my reflection in the water."
+        },
+        {
+          "start": 122.084,
+          "end": 128.28,
+          "text": "You call that left? You don't like my steering? Well, maybe you should have water bended us out of the ice."
+        },
+        {
+          "start": 128.299,
+          "end": 133.41,
+          "text": "So it's my fault? I knew I should have left you home! Leave it to a girl to screw things up!"
+        },
+        {
+          "start": 135.347,
+          "end": 143.087,
+          "text": "You are the most sexist, immature, nut-brained... I'm embarrassed to be related to you!"
+        },
+        {
+          "start": 145.232,
+          "end": 150.219,
+          "text": "Ever since Mom died, I've been doing all the work around camp, while you've been off playing soldier!"
+        },
+        {
+          "start": 154.366,
+          "end": 159.687,
+          "text": "Have you ever smelled your dirty socks? Let me tell you, not pleasant!"
+        },
+        {
+          "start": 159.705,
+          "end": 164.441,
+          "text": "Katara, settle down! No, that's it, I'm done helping you!"
+        },
+        {
+          "start": 164.622,
+          "end": 167.731,
+          "text": "From now on, you're on your own!"
+        }
+      ],
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4b/First_5_Minutes_from_Avatar%27s_FIRST_Episode_-_Full_Scene_-_Avatar-_The_Last_Airbender.webm/First_5_Minutes_from_Avatar%27s_FIRST_Episode_-_Full_Scene_-_Avatar-_The_Last_Airbender.webm.240p.vp9.webm"
+    },
+    {
+      "id": "popular-doctor-who-hell-bent-b2",
+      "title": "Doctor Who: Hell Bent",
+      "level": "B2",
+      "category": "popular",
+      "source": "https://www.youtube.com/watch?v=VvhVVWCAHA8",
+      "rightsMode": "bundled",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "attribution": "BBC, Doctor Who: Hell Bent. Written by Steven Moffat; via the official Doctor Who channel. Cropped to remove burned-in captions, resized and re-encoded to H.264/AAC; timing and spoken audio preserved.",
+      "captionAttribution": "English SK timed transcription from the same licensed audio. Selected passages and punctuation adapted for dictation.",
+      "mediaRightsSource": "https://commons.wikimedia.org/wiki/File:Doctor_Who_Hell_Bent_Clip.webm",
+      "transcriptRightsSource": "https://commons.wikimedia.org/wiki/File:Doctor_Who_Hell_Bent_Clip.webm",
+      "transcriptLicense": "CC BY 3.0",
+      "transcriptLicenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "segments": [
+        {
+          "start": 3.26,
+          "end": 6.26,
+          "text": "Disappeared for four days.",
+          "originalStart": 3.26,
+          "originalEnd": 6.26
+        },
+        {
+          "start": 6.26,
+          "end": 9.26,
+          "text": "Showed up in a completely different part of the city.",
+          "originalStart": 6.26,
+          "originalEnd": 9.26
+        },
+        {
+          "start": 9.47,
+          "end": 14.42,
+          "text": "The Sliders talked to him. They showed him the secret passage out.",
+          "originalStart": 9.47,
+          "originalEnd": 14.42
+        },
+        {
+          "start": 14.43,
+          "end": 18.28,
+          "text": "We just need the code. What, and the kid told you the secret?",
+          "originalStart": 14.43,
+          "originalEnd": 18.28
+        },
+        {
+          "start": 18.29,
+          "end": 23.07,
+          "text": "Ah, no. He didn't tell anyone anything. He went completely mad. Never right in the head again, so they say.",
+          "originalStart": 18.29,
+          "originalEnd": 23.07
+        },
+        {
+          "start": 23.08,
+          "end": 28.66,
+          "text": "Okay, that's encouraging. The last I heard, he stole the moon and the president's wife.",
+          "originalStart": 23.08,
+          "originalEnd": 28.66
+        },
+        {
+          "start": 29.9,
+          "end": 35.3,
+          "text": "Was she, um... Was she nice, the president's wife?",
+          "originalStart": 29.9,
+          "originalEnd": 35.3
+        },
+        {
+          "start": 35.3,
+          "end": 38.4,
+          "text": "Ah well, that was a lie put about by the Shabogans.",
+          "originalStart": 35.3,
+          "originalEnd": 38.4
+        },
+        {
+          "start": 38.41,
+          "end": 42.28,
+          "text": "It was the president's daughter. I didn't steal the moon, I lost...",
+          "originalStart": 38.41,
+          "originalEnd": 42.28
+        },
+        {
+          "start": 43.72,
+          "end": 46.85,
+          "text": "I'd know you anywhere.",
+          "originalStart": 43.72,
+          "originalEnd": 46.85
+        }
+      ],
+      "mediaUrl": "/media/doctor-who-hell-bent-b2.mp4",
+      "duration": 46.96,
+      "bundleSha256": "4f4b0135e2ca42f18f195174769c6a1d29948e19945cda2c837519ff724076e4"
+    },
+    {
+      "id": "popular-victorious-becks-big-break-b2",
+      "title": "Victorious: Beck’s Big Break",
+      "level": "B2",
+      "category": "popular",
+      "source": "https://www.youtube.com/watch?v=96ZMKsCN_eo",
+      "rightsMode": "bundled",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "attribution": "Victorious, Nickelodeon, via its official NickRewind channel (Tori messes up Beck's big break). Cropped to remove burned-in captions, resized, trimmed at the end and re-encoded to H.264/AAC.",
+      "captionAttribution": "English SK timed transcription from the same licensed audio. Selected passages and punctuation adapted for dictation.",
+      "mediaRightsSource": "https://commons.wikimedia.org/wiki/File:Tori_messes_up_Beck%27s_big_break_%F0%9F%98%94_Victorious.webm",
+      "transcriptRightsSource": "https://commons.wikimedia.org/wiki/File:Tori_messes_up_Beck%27s_big_break_%F0%9F%98%94_Victorious.webm",
+      "transcriptLicense": "CC BY 3.0",
+      "transcriptLicenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "segments": [
+        {
+          "start": 22.84,
+          "end": 27.36,
+          "text": "Why the disgusted look on your face? I'm having dinner with you.",
+          "originalStart": 22.84,
+          "originalEnd": 27.36
+        },
+        {
+          "start": 27.37,
+          "end": 31.79,
+          "text": "See, that's the kind of attitude that got you fired. I got fired because I was set up.",
+          "originalStart": 27.37,
+          "originalEnd": 31.79
+        },
+        {
+          "start": 31.8,
+          "end": 37.45,
+          "text": "Good luck proving that. I don't have to prove anything. All I needed was... I'm sorry, the chicken breast isn't available today.",
+          "originalStart": 31.8,
+          "originalEnd": 37.45
+        },
+        {
+          "start": 37.47,
+          "end": 42.65,
+          "text": "Wait. What did you just say? Cut! Can we cut so this guy can learn his line?",
+          "originalStart": 37.47,
+          "originalEnd": 42.65
+        },
+        {
+          "start": 42.66,
+          "end": 47.35,
+          "text": "Hold! Melinda, please. Only the director yells cut! He said his line wrong.",
+          "originalStart": 42.66,
+          "originalEnd": 47.35
+        },
+        {
+          "start": 47.36,
+          "end": 53.01,
+          "text": "He's supposed to say we're out of the chicken breast, not the chicken breast isn't available today.",
+          "originalStart": 47.36,
+          "originalEnd": 53.01
+        },
+        {
+          "start": 53.05,
+          "end": 59,
+          "text": "So let the script supervisor tell him. You know what? Um, she's right. It's, it's totally my fault. I'll get it right this time.",
+          "originalStart": 53.05,
+          "originalEnd": 59
+        },
+        {
+          "start": 59.01,
+          "end": 64.72,
+          "text": "Hope so. Great. All right, uh, let's do this again. Roll!",
+          "originalStart": 59.01,
+          "originalEnd": 64.72
+        },
+        {
+          "start": 64.95,
+          "end": 70.25,
+          "text": "Uh, wait. Excuse me. Um, actually, Beck got his line right.",
+          "originalStart": 64.95,
+          "originalEnd": 70.25
+        },
+        {
+          "start": 76.47,
+          "end": 81.47,
+          "text": "See, waiter number one's line is, I'm sorry, the chicken breast isn't available today.",
+          "originalStart": 76.47,
+          "originalEnd": 81.47
+        }
+      ],
+      "mediaUrl": "/media/victorious-becks-big-break-b2.mp4",
+      "duration": 82.415667,
+      "bundleSha256": "161b89da34b44802a8ab1442ba4af9b6034bcc6673c5aa27109e60d3992d85a2"
+    },
+    {
+      "id": "cc-rocko-suckomatic-b2",
+      "title": "Rocko’s Modern Life · A Sucker for the Suck-O-Matic",
+      "level": "B2",
+      "category": "popular",
+      "source": "https://www.youtube.com/watch?v=UVUatYPScjw",
+      "rightsMode": "bundled",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "attribution": "Nickelodeon / NickRewind, Rocko’s Modern Life, A Sucker for the Suck-O-Matic. Trimmed source to 174.00–299.80 s; scaled to 768px wide and re-encoded as H.264/AAC; ten excerpts use selected non-overlapping playback ranges.",
+      "captionAttribution": "English SK timed transcription from the same licensed audio. Selected passages and punctuation adapted for dictation.",
+      "mediaRightsSource": "https://web.archive.org/web/20240923175319/https://www.youtube.com/watch?v=UVUatYPScjw&feature=youtu.be",
+      "transcriptRightsSource": "https://commons.wikimedia.org/wiki/TimedText:Classic_Scenes_from_Rocko%27s_Modern_Life-_Season_1_-_NickRewind.webm.en.srt",
+      "transcriptLicense": "CC BY 3.0",
+      "transcriptLicenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "segments": [
+        {
+          "start": 0,
+          "end": 7.88,
+          "text": "Here, when used properly, Suck-O-Matic emits comparatively safe levels of radiation.",
+          "originalStart": 174,
+          "originalEnd": 181.88
+        },
+        {
+          "start": 11.85,
+          "end": 17.1,
+          "text": "Say, they wouldn't sell this stuff if it wasn't safe.",
+          "originalStart": 185.85,
+          "originalEnd": 191.1
+        },
+        {
+          "start": 21.9,
+          "end": 27.6,
+          "text": "I suppose you're right. I think I found it.",
+          "originalStart": 195.9,
+          "originalEnd": 201.6
+        },
+        {
+          "start": 30.5,
+          "end": 34.1,
+          "text": "Don't look like the one on TV, Heff.",
+          "originalStart": 204.5,
+          "originalEnd": 208.1
+        },
+        {
+          "start": 35.75,
+          "end": 41.8,
+          "text": "Oh boy! Where should we start? Let's start with the carpet.",
+          "originalStart": 209.75,
+          "originalEnd": 215.8
+        },
+        {
+          "start": 62.85,
+          "end": 67.15,
+          "text": "Let's try this dog-cleaning attachment. Hold still, Spunky.",
+          "originalStart": 236.85,
+          "originalEnd": 241.15
+        },
+        {
+          "start": 75.45,
+          "end": 80.3,
+          "text": "Gee, maybe we should try the neutering device later.",
+          "originalStart": 249.45,
+          "originalEnd": 254.3
+        },
+        {
+          "start": 98.1,
+          "end": 101.95,
+          "text": "Hey! It does fireplaces too!",
+          "originalStart": 272.1,
+          "originalEnd": 275.95
+        },
+        {
+          "start": 116.65,
+          "end": 120.3,
+          "text": "We are experiencing a little turbulence.",
+          "originalStart": 290.65,
+          "originalEnd": 294.3
+        },
+        {
+          "start": 121.1,
+          "end": 125.65,
+          "text": "What power! This is certainly not a toy.",
+          "originalStart": 295.1,
+          "originalEnd": 299.65
+        }
+      ],
+      "mediaUrl": "/media/rocko-suckomatic-final.mp4",
+      "duration": 125.815853,
+      "bundleSha256": "298a539f6880d39b55debcbb5034b0bd88ad948e0434a6d52139362e03f33a8b"
+    },
+    {
+      "id": "cc-neds-declassified-manly-advice-b2",
+      "title": "Ned’s Declassified School Survival Guide · Manly Advice",
+      "level": "B2",
+      "category": "popular",
+      "source": "https://www.youtube.com/watch?v=IM-TQHJKefA",
+      "rightsMode": "bundled",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "attribution": "Nickelodeon / NickRewind, Ned’s Declassified School Survival Guide: Funniest Moments! Excerpt from source time 230.00–284.00 seconds, re-encoded to H.264/AAC from Commons 480p transcode. Visual framing unchanged.",
+      "captionAttribution": "English SK timed transcription from the same licensed audio. Selected passages and punctuation adapted for dictation.",
+      "mediaRightsSource": "https://commons.wikimedia.org/w/index.php?title=File:Ned%27s_Declassified_-_Funniest_Moments.webm&oldid=1031771038",
+      "transcriptRightsSource": "https://commons.wikimedia.org/w/index.php?title=File:Ned%27s_Declassified_-_Funniest_Moments.webm&oldid=1031771038",
+      "transcriptLicense": "CC BY 3.0",
+      "transcriptLicenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "segments": [
+        {
+          "start": 3.3,
+          "end": 8.98,
+          "text": "Well, what you need is some manly advice, which I will demonstrate with these dolls.",
+          "originalStart": 233.3,
+          "originalEnd": 238.98
+        },
+        {
+          "start": 9.02,
+          "end": 12.53,
+          "text": "Now, every relationship and every woman is different.",
+          "originalStart": 239.02,
+          "originalEnd": 242.53
+        },
+        {
+          "start": 12.55,
+          "end": 16.38,
+          "text": "For instance, Suzie might be the kind of girl who likes a guy who takes charge.",
+          "originalStart": 242.55,
+          "originalEnd": 246.38
+        },
+        {
+          "start": 16.38,
+          "end": 20.45,
+          "text": "So if you grow even wimpier... Do you like my sweater?",
+          "originalStart": 246.38,
+          "originalEnd": 250.45
+        },
+        {
+          "start": 20.47,
+          "end": 25.64,
+          "text": "She'll grow tired of you and dump you. Oh, I want a real man. I'm dumping you!",
+          "originalStart": 250.47,
+          "originalEnd": 255.64
+        },
+        {
+          "start": 28.09,
+          "end": 32.38,
+          "text": "Or you could go back to your super bully ways. Hey, baby, what's shaking?",
+          "originalStart": 258.09,
+          "originalEnd": 262.38
+        },
+        {
+          "start": 32.42,
+          "end": 35.94,
+          "text": "And she could be repulsed by your leatheriness and dump you!",
+          "originalStart": 262.42,
+          "originalEnd": 265.94
+        },
+        {
+          "start": 35.94,
+          "end": 38.99,
+          "text": "I am repulsed by your leatheriness and hereby dump you!",
+          "originalStart": 265.94,
+          "originalEnd": 268.99
+        },
+        {
+          "start": 42.34,
+          "end": 46.62,
+          "text": "But which one should we do? Wimpy or bully? Hmm, tough choice.",
+          "originalStart": 272.34,
+          "originalEnd": 276.62
+        },
+        {
+          "start": 46.69,
+          "end": 51.2,
+          "text": "So we will do what all great men do when faced with a tough choice!",
+          "originalStart": 276.69,
+          "originalEnd": 281.2
+        }
+      ],
+      "mediaUrl": "/media/ned-declassified-manly-advice.mp4",
+      "duration": 54.012291,
+      "bundleSha256": "d502002cd3b7d1dd5ba913acd0edaa2a5aac9dc0e68afb68a157a68a0b7ca147"
     }
   ]
 }

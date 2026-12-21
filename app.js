@@ -12,7 +12,7 @@ const safeStore={get(k,d){try{return JSON.parse(localStorage.getItem('english-sk
 let videos=[],shortCollections=new Map(),video=null,active=null,group=[],level='',category='popular',index=0,drafts=new Map(),cleared=new Set(safeStore.get('done',[])),checked=false;
 let spell=null,yt=null,ready=false,playing=false,captionReset=false,watchTimer=0,controlsTimer=0,apiTimer=0,initTime=0,spanEnded=false;
 let sound=safeStore.get('sound',true),audioCtx=null,notes=0,gradeSound=null;
-const key=c=>[c.level,c.id,c.start,c.end].join(':');
+const key=c=>[c.level,c.id,c.originalStart??c.start,c.originalEnd??c.end].join(':');
 const sec=n=>Math.floor(Math.max(0,n)/60)+':'+String(Math.floor(Math.max(0,n)%60)).padStart(2,'0');
 const wordsText=n=>n+' '+((n%100>=11&&n%100<=14)?'слов':n%10===1?'слово':n%10>=2&&n%10<=4?'слова':'слов');
 const btn=(label,cls)=>{let b=document.createElement('button');b.type='button';b.textContent=label;if(cls)b.className=cls;return b};
@@ -224,7 +224,29 @@ function isExpansion(short,first,second){
   const pair=fullForms.get(short.v);
   return pair&&first?.v===pair[0]&&second?.joined&&second.v===pair[1];
 }
-function referenceWords(clip){
+function elephantSpeechVariant(clip,got,words){
+  if(clip.sourceVideo?.id!=='elephants-dream-escape'||
+     (clip.originalStart??clip.start)!==15||(clip.originalEnd??clip.end)!==21.98||
+     words.map(word=>word.v).join(' ')!=='at the left we can see at the right we can see the head snarlers')return words;
+  const left=words.slice(0,6),right=words.slice(6);
+  if(!left.every((word,i)=>word.v===got[i]?.v))return words;
+  let cursor=left.length;
+  const filler=/^(?:a+h+|u+h+)$/.test(got[cursor]?.v??'')?got[cursor++].v:'';
+  let restart='';
+  if(['we','can','see'].every((word,i)=>word===got[cursor+i]?.v)){
+    cursor+=3;
+    restart='we can see';
+    if(got[cursor]?.v==='the'){restart+=' the';cursor++;}
+  }
+  if(cursor===left.length||got.length!==cursor+right.length||
+     !right.every((word,i)=>word.v===got[cursor+i]?.v))return words;
+  const spoken=[filler,restart].filter(Boolean).join(', ');
+  const second=clip.text.slice(words[6].at);
+  const reference=tokenize(clip.text.slice(0,words[5].to)+'… '+spoken+'… '+second);
+  reference.spokenText=clip.text.slice(0,words[5].to)+'… '+spoken+'… '+second;
+  return reference;
+}
+function referenceWords(clip,got){
   const words=tokenize(clip.text);
   if(clip.sourceVideo?.id==='popular-c1-coriolanus-banished'&&clip.start===4.67&&clip.end===9.03&&
      normalize(clip.text)==="whose breath i hate as reek o' the rotten fens,"){
@@ -232,7 +254,7 @@ function referenceWords(clip){
     word.raw=clip.text.slice(word.at,++word.to);
     word.accept='of';
   }
-  return words;
+  return got?elephantSpeechVariant(clip,got,words):words;
 }
 function distance(a,b){let rows=Array.from({length:a.length+1},(_,i)=>[i]);rows[0]=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++)for(let j=1;j<=b.length;j++){let v=Math.min(rows[i-1][j]+1,rows[i][j-1]+1,rows[i-1][j-1]+(a[i-1]!==b[j-1]));if(i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])v=Math.min(v,rows[i-2][j-2]+1);rows[i][j]=v}return rows[a.length][b.length]}
 function near(a,b){if(a===b||Math.min(a.length,b.length)<2||Math.max(a.length,b.length)>45)return false;let limit=Math.max(a.length,b.length)>=7?2:1;return Math.abs(a.length-b.length)<=limit&&distance(a,b)<=limit}
@@ -340,7 +362,7 @@ function scheduleSpell(){
   },spellDelay);
 }
 function showSpelling(s,clip,caret){
-  const got=tokenize(s),ref=referenceWords(clip),marks=[];
+  const got=tokenize(s),ref=referenceWords(clip,got),marks=[];
   for(const edit of align(got,ref,true)){
     if(edit.kind!=='wrong'&&edit.kind!=='extra')continue;
     const g=got[edit.i],r=ref[edit.j];
@@ -621,13 +643,13 @@ function matchVocabulary(text,rows,level,withOffsets=false){
   }
   return chosen.sort((a,b)=>a.i-b.i).map(x=>withOffsets?{entry:x.entry,start:words[x.i].at,end:words[x.end-1].to}:x.entry);
 }
-async function showVocabulary(clip,original,missing){
+async function showVocabulary(clip,original,missing,referenceText=clip.text){
   const category=clip.sourceVideo.category;
   const sources=category==='custom'?['misc','cinema']:[category==='misc'?'misc':'cinema'];
   const rows=(await Promise.all(sources.map(vocabularyFor))).flat();
   if(clip!==active||!checked||!original.isConnected)return;
   const entries=matchVocabulary(clip.text,rows,clip.level,true);
-  if(entries.length)renderReference(original,clip.text,missing,entries);
+  if(entries.length)renderReference(original,referenceText,missing,entries);
 }
 function gradeIcon(name,viewBox){
   const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
@@ -646,13 +668,14 @@ function gradeCheck(){
 function check(){
   if(!active)return;resetFeedback();clearSpelling();
   gradeSound?.pause();
-  const result=$('result'),s=$('answer').value,got=tokenize(s),ref=referenceWords(active);
+  const result=$('result'),s=$('answer').value,got=tokenize(s),ref=referenceWords(active,got);
   if(!got.length){result.textContent='Сначала запиши хотя бы одно слово.';$('answer').focus();return;}
   checked=true;const edits=align(got,ref),n=edits.reduce((score,e)=>score+(e.kind==='ok'?(e.credit??1):0),0);
   paintGrade(s,got,edits);
   const ok=edits.every(e=>e.kind==='ok'),missing=edits.filter(e=>e.kind==='missing').map(e=>ref[e.j]);
   const original=node('p',undefined,'correct-answer');original.lang='en';
-  renderReference(original,active.text,missing);
+  const referenceText=ref.spokenText??active.text;
+  renderReference(original,referenceText,missing);
   result.className=ok?'good':'compared';
   const summary=ok?'Всё совпало':('Совпало: '+n+' из '+ref.length+(missing.length?' · Пропущено: '+missing.length:''));
   const passed = n * 100 > ref.length * 30;
@@ -670,7 +693,7 @@ function check(){
   if(issues.length)result.append(node('span','. '+issues.join('; '),'sr'));
   result.append(node('div','В оригинале','answer-label'),original);
   showNextKeyHint(!!group[index+1]);
-  void showVocabulary(active,original,missing);
+  void showVocabulary(active,original,missing,referenceText);
   if(n>0)playGradeSound();
   if(passed && !cleared.has(key(active))){
     cleared.add(key(active));safeStore.set('done',Array.from(cleared));renderList();renderParts();
@@ -701,7 +724,7 @@ const inView=()=>listedAt(level,category);
 const firstIn=rows=>rows.find(v=>v.segments.length>=10&&!v.sources)||rows[0];
 const hasParts=v=>v.segments.length>0;
 const sceneId=v=>v.mediaUrl&&!v.retainYouTubeProgress?v.id:v.videoId||v.id;
-const partKey=(v,s)=>key({level:v.level||'custom',id:sceneId(s.sourceVideo||v),start:s.start,end:s.end});
+const partKey=(v,s)=>key({...s,level:v.level||'custom',id:sceneId(s.sourceVideo||v)});
 const completed=v=>v.segments.reduce((n,s)=>n+Number(cleared.has(partKey(v,s))),0);
 const vidKey=v=>v.sources?JSON.stringify([v.category,v.level,'single-fragments',true]):JSON.stringify([v.category,v.level,v.id]);
 function renderLevels(){
@@ -843,7 +866,7 @@ function ensureYouTubeApi(){
 function updateSourceLink(){
   const link=$('open-source'),credit=$('source-credit'),source=active.sourceVideo;
   credit.replaceChildren();
-  if(active.mediaUrl){
+  if(active.mediaUrl||source.attribution){
     if(source.attribution)credit.append(document.createTextNode(source.attribution));
     if(source.license){
       if(credit.childNodes.length)credit.append(document.createTextNode(' · '));
@@ -911,7 +934,7 @@ function installNativePlayer(frame,file,mediaUrl){
     playWhenReady=null;ready=false;$('retry').hidden=false;
     $('player-status').textContent=file?'Браузер не может проиграть файл. Попробуй MP4 (H.264 + AAC) или WebM.':'Видео недоступно. Попробуй перезагрузить плеер или открыть источник.';
   });
-  media.src=objectURL||new URL('.'+mediaUrl,document.baseURI).href;
+  media.src=objectURL||(localCatalogMediaPath.test(mediaUrl)?new URL('.'+mediaUrl,document.baseURI).href:mediaUrl);
 }
 function attachPlayer(){
   if(!active||active.localFile||active.mediaUrl||yt||!window.YT?.Player)return;
@@ -1016,15 +1039,27 @@ function chooseClip(i,play=false){
   renderList();renderParts();switchPlayer(previous,play);
 }
 const localCatalogMediaPath=/^\/media\/[a-z0-9][a-z0-9-]{0,80}\.(?:webm|mp4)$/;
-function trustedMediaURL(value){return typeof value==='string'&&localCatalogMediaPath.test(value)?value:''}
+const catalogMediaHosts=new Set(["upload.wikimedia.org"]);
+function trustedMediaURL(value){
+ if(typeof value!=='string')return '';
+ if(localCatalogMediaPath.test(value))return value;
+ try { const u=new URL(value);return u.protocol==='https:'&&!u.username&&!u.password&&!u.port&&catalogMediaHosts.has(u.hostname)&&u.pathname.startsWith('/wikipedia/commons/')&&/\.(?:webm|mp4)$/i.test(u.pathname)&&!u.search&&!u.hash?u.href:''; }
+ catch{return '';}
+}
 function trustedHttpsLink(value){
   if(typeof value!=='string')return '';
   try{const u=new URL(value);return u.protocol==='https:'&&!u.username&&!u.password?u.href:''}catch{return ''}
 }
+const catalogRightsModes=new Set(['bundled','https','youtube']);
+const catalogMediaLicenses=new Set(["CC BY 1.0","CC BY 2.0","CC BY 2.5","CC BY 3.0","CC BY 4.0","CC BY-SA 2.0","CC BY-SA 2.5","CC BY-SA 3.0","CC BY-SA 4.0","CC0 1.0","Public domain","Permission","VOA Learning English reuse permission (public domain; attribution requested)","CC BY-NC-SA 4.0"]);
 function normalizeVideo(x,custom=false){
   if(!x||typeof x.title!=='string'||!x.title.trim()||!Array.isArray(x.segments))return null;
   const mediaUrl=custom?'':trustedMediaURL(x.mediaUrl),videoId=typeof x.videoId==="string"&&/^[\w-]{11}$/.test(x.videoId)?x.videoId:null;
-  if(custom?!videoId:!mediaUrl||typeof x.id!=='string'||!/^[\w-]{1,96}$/.test(x.id)||!trustedHttpsLink(x.source)||!trustedHttpsLink(x.licenseUrl)||typeof x.attribution!=='string'||!x.attribution.trim()||!['CC BY 1.0','CC BY 2.5','CC BY 3.0','CC BY 4.0','CC BY-SA 3.0','CC BY-SA 4.0','CC0 1.0','Public domain'].includes(x.license))return null;
+  if(custom&&!videoId)return null;
+  if(!custom){
+    if(typeof x.id!=='string'||!/^[\w-]{1,96}$/.test(x.id)||!catalogRightsModes.has(x.rightsMode)||!trustedHttpsLink(x.source)||!trustedHttpsLink(x.licenseUrl)||typeof x.attribution!=='string'||!x.attribution.trim()||!trustedHttpsLink(x.transcriptLicenseUrl)||!trustedHttpsLink(x.transcriptRightsSource)||!catalogMediaLicenses.has(x.transcriptLicense))return null;
+    if(x.rightsMode==='youtube'?(!videoId||!!mediaUrl||x.license!=='YouTube embed'||x.youtubeTranscriptReuse!==true):(!mediaUrl||!catalogMediaLicenses.has(x.license)||((x.rightsMode==='bundled')!==localCatalogMediaPath.test(mediaUrl))))return null;
+  }
   if(!custom&&(!levels.includes(x.level)||!['misc','cinema','popular'].includes(x.category)))return null;
   const segments=x.segments.filter(s=>s&&Number.isFinite(s.start)&&s.start>=0&&Number.isFinite(s.end)&&s.end>s.start&&typeof s.text==='string'&&s.text.trim());
   if(!segments.length)return null;
