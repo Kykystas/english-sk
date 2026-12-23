@@ -21,7 +21,7 @@ function fitTrainerFrame(){
   let scheduled=false;
   const measure=()=>{
     scheduled=false;
-    if(!matchMedia('(min-width:1000px)').matches){frame.style.removeProperty('--frame-space');return}
+    if(!matchMedia('(min-width:1000px) and (max-height:899px), (min-width:1000px) and (max-width:1999px)').matches){frame.style.removeProperty('--frame-space');return}
     const bottomPadding=parseFloat(getComputedStyle(shell).paddingBottom)||0;
     const available=document.documentElement.clientHeight-exercise.getBoundingClientRect().bottom+frame.getBoundingClientRect().height-footer.getBoundingClientRect().height-bottomPadding-4;
     const size=Math.max(210,Math.floor(available))+'px';
@@ -799,6 +799,15 @@ function sourceKind(v){
   if(v.mediaUrl)return localCatalogMediaPath.test(v.mediaUrl)?'Видео из репозитория':'Внешний видеофайл';
   return 'YouTube';
 }
+function sceneSourceBadge(source){
+  const paths=source==='YouTube'?'M9 6.5 14 9l-5 2.5z':source==='Видео из репозитория'?'M5 6h3l1.5 1.5H16v5H5z':source==='Несколько источников'?'M4 5h9v6H4z M7 13h9V8':'M6 4.5h5.5L15 8v5.5H6z';
+  const badge=node('span',undefined,'source-badge'),svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
+  badge.title=source;badge.setAttribute('aria-hidden','true');svg.setAttribute('viewBox','0 0 20 18');svg.setAttribute('focusable','false');
+  if(source==='YouTube'){const body=document.createElementNS(svg.namespaceURI,'rect');body.setAttribute('x','1');body.setAttribute('y','3');body.setAttribute('width','18');body.setAttribute('height','12');body.setAttribute('rx','3');body.setAttribute('fill','currentColor');svg.append(body)}
+  const path=document.createElementNS(svg.namespaceURI,'path');path.setAttribute('d',paths);
+  if(source==='YouTube')path.setAttribute('fill','var(--badge-cutout, var(--field))');else{path.setAttribute('stroke','currentColor');path.setAttribute('stroke-width','1.6');path.setAttribute('fill','none')}
+  svg.append(path);badge.append(svg);return badge;
+}
 function renderList(){
   $('delete-custom-video').hidden=category!=='custom'||video?.category!=='custom';
   const tabs=$('categories');tabs.replaceChildren();
@@ -816,9 +825,8 @@ function renderList(){
     const b=btn('','cliprow');b.setAttribute('aria-current',String(video===v));b.classList.toggle('scene-complete',finished);
     b.setAttribute('aria-label',ix+'. '+v.title+'. '+source+'. '+(finished?'Сцена пройдена. ':'')+'Засчитано: '+done+' из '+n+(v.onScreenText?'. В видео встречается текст на экране.':''));
     if(v.onScreenText)b.title='В видео встречается текст на экране';
-    const name=node('span',v.title,'name'),badge=node('span',source==='YouTube'?'YT':source==='Видео из репозитория'?'▣':source==='Несколько источников'?'◫':'↗','source-badge');
-    badge.title=source;badge.setAttribute('aria-hidden','true');const caption=node('span');caption.append(name,' ',badge);
-    b.append(node('span',ix,'ix'),caption,node('span',(finished?'✓ ':'')+done+'/'+n,'flag'));
+    const marker=node('span',undefined,'scene-index');marker.append(node('span',ix,'ix'),sceneSourceBadge(source));
+    b.append(marker,node('span',v.title,'name'),node('span',(finished?'✓ ':'')+done+'/'+n,'flag'));
     b.onclick=()=>{selectVideo(v,firstOpen(v));$('library').open=false;$('library-toggle').focus()};
     list.append(b);let op=new Option(ix+' · '+v.title+' · '+source+' ('+done+'/'+n+')'+(finished?' ✓':''),String(i));
     op.selected=v===video;select.add(op);

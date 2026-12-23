@@ -6,9 +6,9 @@
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>English SK · Диктант по видео</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='20' fill='%23aab6ff'/%3E%3Cpath d='M13 25v15m9-23v30m10-37v44m10-35v26m9-20v15' stroke='%23111619' stroke-width='5'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="./style.css?v=trainer-20261223-2">
-  <script defer src="./public-import.js?v=trainer-20261223-2"></script>
-  <script defer src="./app.js?v=trainer-20261223-2"></script>
+  <link rel="stylesheet" href="./style.css?v=trainer-local-20261223-4">
+  <script defer src="./public-import.js?v=trainer-local-20261223-4"></script>
+  <script defer src="./app.js?v=trainer-local-20261223-4"></script>
 </head>
 <body>
   <div class="page">
@@ -63,6 +63,7 @@
                 </div>
                 <div class="frame"><div id="player"></div></div>
               </div>
+              <div class="sequence-meta" id="fragment-position" hidden><label class="jump-part" title="Перейти к другой части"><span aria-hidden="true">Фрагмент <span id="part-count"></span> ⌄</span><select id="jump-part" aria-label="Перейти к фрагменту"></select></label><div id="parts" role="group" aria-label="Выбрать часть видео" class="part-strip"></div><progress id="scene-progress" class="sr" max="1" value="0" aria-label="Пройдено частей текущего видео"></progress></div>
               <div class="media-notes"><p class="status" id="player-status" role="status"></p><button type="button" class="secondary" id="retry" hidden>Перезагрузить плеер</button><a id="open-source" class="source" target="_blank" rel="noopener" hidden>Открыть на YouTube ↗</a><span id="source-credit" class="source-credit" hidden></span></div>
               <p class="status" id="local-session-warning" role="status" hidden>Не удалось сохранить файл в браузере. Это упражнение доступно до обновления страницы.</p>
             </div>
@@ -73,7 +74,6 @@
               <span class="sr" id="hint-desc">Наведи курсор на подчёркнутое слово, коснись его или нажми Alt и стрелку вниз, чтобы посмотреть подсказку. Enter проверяет, Shift и Enter переносят строку.</span>
               <div id="suggest" aria-live="polite" hidden></div>
               <div class="actions"><button id="check" title="Часть засчитывается при совпадении более 30% слов. Проверяется порядок слов, без учёта регистра и знаков препинания." class="primary" type="button" disabled>Проверить <span aria-hidden="true">↵</span></button><button id="step-prev" type="button" class="secondary step-back" title="Предыдущий фрагмент" aria-label="Предыдущий фрагмент" disabled>←</button><button id="step-next" type="button" class="secondary step-forward" disabled>Следующий фрагмент <span aria-hidden="true">→</span></button></div>
-              <div class="sequence-meta" id="fragment-position" hidden><label class="jump-part" title="Перейти к другой части"><span aria-hidden="true">Фрагмент <span id="part-count"></span> ⌄</span><select id="jump-part" aria-label="Перейти к фрагменту"></select></label><div id="parts" role="group" aria-label="Выбрать часть видео" class="part-strip"></div><progress id="scene-progress" class="sr" max="1" value="0" aria-label="Пройдено частей текущего видео"></progress></div>
               <div id="result" aria-live="polite"></div>
             </div>
           </div>
