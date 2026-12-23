@@ -278,8 +278,11 @@ progress::-moz-progress-bar { background:var(--ink) }
 }
 
 
-.sound-corner { position:fixed; z-index:4; inset:auto max(14px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom)) auto; }
+.sound-corner { display:flex; align-items:center; gap:10px; flex-shrink:0; position:fixed; z-index:4; inset:auto max(14px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom)) auto; }
 .sound-corner .soundbtn { display:grid; place-items:center; box-sizing:border-box; width:44px; height:44px; min-height:0; padding:0; gap:0; border:1px solid var(--line); border-radius:50%; color:var(--ink); background:var(--sky); line-height:1; }
+.feedback-link { display:inline-flex; align-items:center; min-height:44px; color:var(--muted); font:500 12px/1.35 var(--sans); text-decoration:underline; text-underline-offset:3px; white-space:nowrap; }
+.feedback-link:hover,.feedback-link:focus-visible { color:var(--ink); }
+.feedback-link:focus-visible { outline:2px solid var(--focus); outline-offset:3px; }
 .sound-corner svg { display:block; width:21px; height:21px; }
 .sound-corner .soundbtn:hover { border-color:var(--ink); background:var(--field); }
 .sound-corner .soundbtn[aria-pressed=false] { color:var(--muted); }
