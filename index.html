@@ -8,7 +8,7 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='20' fill='%23aab6ff'/%3E%3Cpath d='M13 25v15m9-23v30m10-37v44m10-35v26m9-20v15' stroke='%23111619' stroke-width='5'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="./style.css">
   <script defer src="./public-import.js?v=full-20261221"></script>
-  <script defer src="./app.js?v=full-20261221"></script>
+  <script defer src="./app.js?v=guide-20261223"></script>
 </head>
 <body>
   <div class="page">
@@ -136,6 +136,30 @@
       </div>
       <p class="public-import-note">Субтитры и прогресс остаются в этом браузере. English SK не показывает рекламу. При загрузке ролика или названия YouTube получает обычные данные соединения и может показать свою рекламу.</p>
       <p id="import-status" role="status" aria-live="polite"></p>
+      <button id="public-guide-toggle" class="secondary" type="button" aria-expanded="false" aria-controls="public-transcript-guide">Показать инструкцию</button>
+      <section id="public-transcript-guide" class="transcript-guide" aria-labelledby="transcript-guide-title" hidden>
+        <h3 id="transcript-guide-title">Как взять текст из YouTube</h3>
+        <ol id="guide-steps">
+          <li class="guide-step">
+            <h4><span class="guide-number" aria-hidden="true">1</span>Открой расшифровку</h4>
+            <button class="guide-frame" type="button" aria-haspopup="dialog" aria-label="Открыть крупно: Как открыть расшифровку"><img src="./guides/youtube-transcript-1.png" data-guide-step="1" alt="" loading="lazy"></button>
+            <p>Разверни «Ещё» под видео и нажми «Показать текст видео» или «Показать расшифровку».</p>
+            <a id="guide-youtube-transcript" class="source" target="_blank" rel="noopener noreferrer" hidden>Открыть ролик на YouTube ↗</a>
+          </li>
+          <li class="guide-step">
+            <h4><span class="guide-number" aria-hidden="true">2</span>Скопируй английские реплики</h4>
+            <button class="guide-frame" type="button" aria-haspopup="dialog" aria-label="Открыть крупно: Как скопировать расшифровку"><img src="./guides/youtube-transcript-2.png" data-guide-step="2" alt="" loading="lazy"></button>
+            <p>Выбери English и скопируй расшифровку с таймкодами. Можно целиком: тренажёр сам возьмёт нужный отрывок.</p>
+          </li>
+          <li class="guide-step">
+            <h4><span class="guide-number" aria-hidden="true">3</span>Вставь в English SK</h4>
+            <button class="guide-frame" type="button" aria-haspopup="dialog" aria-label="Открыть крупно: Как вставить расшифровку"><img src="./guides/youtube-transcript-3.png" data-guide-step="3" alt="" loading="lazy"></button>
+            <p>Нажми «Вставить и добавить». Если автоматическая вставка не сработает, вставь текст в поле ниже и нажми «Добавить для тренировки».</p>
+            <button type="button" class="primary" id="paste-youtube-transcript" aria-controls="import-manual">Вставить и добавить</button>
+          </li>
+        </ol>
+        <p class="guide-limit">Если у ролика нет английской расшифровки, этот способ не подойдёт.</p>
+      </section>
       <div class="import-manual" id="import-manual">
         <label for="import-transcript">Расшифровка с таймкодами</label>
         <textarea id="import-transcript" rows="4" spellcheck="false" placeholder="0:12&#10;Hello!&#10;0:16&#10;How are you?"></textarea>
@@ -146,5 +170,13 @@
       </div>
       <button id="import-submit" type="submit" class="primary">Добавить для тренировки</button>
     </form>
+  </dialog>
+  <dialog id="guide-preview" aria-labelledby="guide-preview-title">
+    <div class="guide-preview-heading">
+      <h2 id="guide-preview-title">Шаг инструкции</h2>
+      <button id="guide-preview-scale" type="button" aria-pressed="false">Приближение 2×</button>
+      <button id="guide-preview-close" type="button" class="close-import" aria-label="Закрыть просмотр" autofocus>×</button>
+    </div>
+    <div id="guide-preview-viewport" class="guide-preview-viewport" tabindex="0" aria-label="Область просмотра"><img id="guide-preview-image" alt=""></div>
   </dialog>
 </body></html>

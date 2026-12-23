@@ -1167,8 +1167,41 @@ function saveLinkVideo(data){
   catch{throw Error('Не удалось сохранить упражнение в этом браузере. Проверь доступность локального хранилища.')}
   videos=next;library.open=false;dialog.close();selectVideo(v,firstOpen(v));
 }
+
+const publicGuide=$('public-transcript-guide'),guideToggle=$('public-guide-toggle'),guidePreview=$('guide-preview'),guidePreviewImage=$('guide-preview-image'),guideScale=$('guide-preview-scale'),guideViewport=$('guide-preview-viewport');
+let guideTrigger=null;
+function setPublicGuide(open){
+  if(!open&&guidePreview.open)guidePreview.close();
+  publicGuide.hidden=!open;guideToggle.setAttribute('aria-expanded',String(open));
+  guideToggle.textContent=open?'Скрыть инструкцию':'Показать инструкцию';
+  if(open)dialog.dataset.guide='true';else delete dialog.dataset.guide;
+}
+guideToggle.onclick=()=>setPublicGuide(publicGuide.hidden);
+const guideTitles=['Открой расшифровку','Скопируй английские реплики','Вставь в English SK'];
+function resetGuideZoom(){delete guidePreview.dataset.zoom;guideScale.setAttribute('aria-pressed','false');guideViewport.scrollTo(0,0)}
+for(const img of publicGuide.querySelectorAll('img[data-guide-step]')){
+  const trigger=img.closest('button');
+  trigger.onclick=()=>{if(!dialog.open||publicGuide.hidden||guidePreview.open)return;
+    guideTrigger=trigger;const title=guideTitles[Number(img.dataset.guideStep)-1];
+    $('guide-preview-title').textContent=img.dataset.guideStep+'. '+title;
+    guidePreviewImage.alt=title;guidePreviewImage.src=img.src;resetGuideZoom();guidePreview.showModal();
+  };
+}
+guideScale.onclick=()=>{if(guideScale.getAttribute('aria-pressed')==='true'){resetGuideZoom();return}guidePreview.dataset.zoom='true';guideScale.setAttribute('aria-pressed','true');guideViewport.scrollLeft=Math.round(guideViewport.clientWidth/2)};
+$('guide-preview-close').onclick=()=>guidePreview.close();
+guidePreview.addEventListener('close',()=>{guidePreviewImage.removeAttribute('src');resetGuideZoom();const trigger=guideTrigger;guideTrigger=null;if(dialog.open&&!publicGuide.hidden)trigger?.focus()});
+$('paste-youtube-transcript').onclick=async()=>{
+  if(!dialog.open||importing)return;
+  if(!youtubeLink(urlInput.value.trim())){feedback.textContent='Сначала вставь ссылку на YouTube.';urlInput.focus();return}
+  const linkBefore=urlInput.value;let pasted='';
+  try{pasted=(await navigator.clipboard.readText()).trim()}catch{}
+  if(!dialog.open||urlInput.value!==linkBefore)return;
+  if(!pasted){feedback.textContent='Вставь скопированные реплики с таймкодами в поле ниже.';transcriptInput.focus();return}
+  transcriptInput.value=pasted;transcriptInput.dispatchEvent(new Event('input',{bubbles:true}));form.requestSubmit();
+};
+
 function openImport(url='',trigger=$('add-video'),end=null){
-  form.reset();feedback.textContent='';resetNameLookup();
+  form.reset();setPublicGuide(false);feedback.textContent='';resetNameLookup();
   importTrigger=trigger;urlInput.value=url;if(end!==null)$('import-end').value=String(end);dialog.showModal();updateImportLink();urlInput.focus();
 }
 function updateImportLink(){
@@ -1176,6 +1209,7 @@ function updateImportLink(){
   openTranscript.hidden=!link;
   if(link)openTranscript.href='https://www.youtube.com/watch?v='+link.id+'&t='+Math.floor(link.start||0)+'s';
   else openTranscript.removeAttribute('href');
+  const guideLink=$('guide-youtube-transcript');guideLink.hidden=!link;if(link)guideLink.href=openTranscript.href;else guideLink.removeAttribute('href');
   updateNameLookup();
 }
 $('add-video').onclick=()=>openImport();
@@ -1184,6 +1218,7 @@ urlInput.addEventListener('input',()=>{importing?.abort();importing=null;importS
 transcriptInput.addEventListener('input',()=>{if(transcriptInput.value.trim())subtitleInput.value='';feedback.textContent=''});
 subtitleInput.addEventListener('change',()=>{if(subtitleInput.files.length)transcriptInput.value='';feedback.textContent=''});
 dialog.addEventListener('close',()=>{
+  setPublicGuide(false);
   importing?.abort();importing=null;resetNameLookup();importSubmit.disabled=false;
   const trigger=importTrigger;importTrigger=null;
   (trigger?.isConnected&&trigger.getClientRects().length?trigger:$('add-video')).focus();
