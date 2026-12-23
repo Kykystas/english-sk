@@ -673,3 +673,26 @@ progress::-moz-progress-bar { background:var(--ink) }
 
 .library-panel .cliplist { display:flex; flex-direction:column; align-items:stretch; }
 .library-panel .cliprow { flex:0 0 auto; height:auto; }
+
+/* On touch-sized screens the page itself scrolls, so the list cannot trap a swipe. */
+@media (max-width:999px), (pointer:coarse) and (max-width:1200px) {
+  .desk > .library[open] > .library-panel {
+    max-height:none;
+    overflow:visible;
+    overscroll-behavior:auto;
+  }
+  .library-panel .cliplist {
+    overflow:visible;
+    overscroll-behavior:auto;
+    scrollbar-gutter:auto;
+    touch-action:pan-y pinch-zoom;
+  }
+  .library-panel .cliprow { touch-action:pan-y pinch-zoom; min-height:48px; }
+  .library > summary { touch-action:pan-y pinch-zoom; }
+}
+@media (max-width:740px) {
+  .sequence-meta { flex-wrap:wrap; }
+  .part-strip { flex:1 1 100%; }
+  .part-strip.long-sequence { flex:1 1 100%; grid-template-columns:repeat(var(--parts),minmax(36px,1fr)); touch-action:pan-x pan-y pinch-zoom; }
+  .part-tick { height:38px; }
+}

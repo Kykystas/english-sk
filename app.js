@@ -836,7 +836,7 @@ function renderList(){
     if(v.onScreenText)b.title='В видео встречается текст на экране';
     const marker=node('span',undefined,'scene-index');marker.append(node('span',ix,'ix'),sceneSourceBadge(source));
     b.append(marker,node('span',v.title,'name'),node('span',(finished?'✓ ':'')+done+'/'+n,'flag'));
-    b.onclick=()=>{selectVideo(v,firstOpen(v));$('library').open=false;$('library-toggle').focus()};
+    b.onclick=()=>{selectVideo(v,firstOpen(v));closeLibraryAfterSelection()};
     list.append(b);let op=new Option(ix+' · '+v.title+' · '+source+' ('+done+'/'+n+')'+(finished?' ✓':''),String(i));
     op.selected=v===video;select.add(op);
   });
@@ -848,7 +848,7 @@ function renderList(){
         const jump=btn('Кино на уровне '+nearest,'secondary');
         jump.onclick=()=>{
           const first=firstIn(listedAt(nearest,category));
-          if(first){selectVideo(first,firstOpen(first));$('library').open=false;$('library-toggle').focus()}
+          if(first){selectVideo(first,firstOpen(first));closeLibraryAfterSelection()}
         };
         list.append(jump);
       }
@@ -885,11 +885,19 @@ function step(by){
   const origin=document.activeElement;chooseClip(i);
   if(origin?.disabled)$(by>0?'step-prev':'step-next').focus({preventScroll:true});
 }
-$('mobile-clips').onchange=e=>{const v=inView()[Number(e.target.value)];if(v)selectVideo(v,firstOpen(v));$('library').open=false;$('library-toggle').focus()};
+$('mobile-clips').onchange=e=>{const v=inView()[Number(e.target.value)];if(v)selectVideo(v,firstOpen(v));closeLibraryAfterSelection()};
 $('jump-part').onchange=e=>chooseClip(Number(e.target.value));
 $('step-prev').onclick=()=>step(-1);$('step-next').onclick=()=>step(1);
 const library=$('library');
-document.addEventListener('pointerdown',e=>{if(library.open&&!library.contains(e.target))library.open=false});
+const pageScrollLibrary=()=>matchMedia('(max-width:999px), (pointer:coarse) and (max-width:1200px)').matches;
+function closeLibraryAfterSelection(){
+  library.open=false;
+  if(pageScrollLibrary()){
+    $('main').focus({preventScroll:true});window.scrollTo(0,0);
+  }else $('library-toggle').focus();
+}
+
+document.addEventListener('pointerdown',e=>{if(library.open&&!pageScrollLibrary()&&!library.contains(e.target))library.open=false});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&library.open&&!$('import-dialog').open){library.open=false;if(library.contains(document.activeElement))$('library-toggle').focus()}});
 $('levels').addEventListener('click',()=>{if(library.open)library.open=false});
 function enableTransport(){if(!ready)return;clearTimeout(controlsTimer);$('play').disabled=false;$('repeat').disabled=false;$('clip-seek').disabled=false}function watchStart(){clearTimeout(watchTimer);let before=Number(yt?.getCurrentTime?.());watchTimer=setTimeout(()=>{if(!ready||spanEnded)return;let now=Number(yt?.getCurrentTime?.());if(!playing||!Number.isFinite(now)||Math.abs(now-before)<.05){$('player-status').textContent=(active.localFile||active.mediaUrl)?'Видео не продвигается. Попробуй перезагрузить плеер.':'Видео не продвигается. Можно подождать, перезагрузить плеер или открыть фрагмент на YouTube.';$('retry').hidden=false}},8500)}$('retry').onclick=()=>{if(active)resetPlayer()};
