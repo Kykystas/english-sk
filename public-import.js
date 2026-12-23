@@ -68,27 +68,34 @@ function parsePasted(raw,endHint,fileOnly=false) {
   if(!cues.length)bad(fileOnly?'В файле нет таймкодов начала и конца. Экспортируй дорожку как SRT, WebVTT или SBV.':'В тексте не нашлись реплики с таймкодами. Оставь время включённым при копировании. Подойдут и английские субтитры VTT/SRT/SBV.');
   return cues;
 }
-function pickSegments(cues,start,end) {
-  const output=[];let pending=null,lastEnd=null;
-  const flush=()=>{if(pending){output.push(pending);pending=null}};
-  for(const c of cues){
-    if(output.length>=10)break;
-    if(!Number.isFinite(c.start)||!Number.isFinite(c.end)||c.end<=c.start||c.start<start-0.001||end!=null&&c.end>end+0.001)continue;
-    const text=clean(c.text); if(!/[A-Za-z]/.test(text))continue;
-    if(lastEnd!==null&&c.start<lastEnd-0.01)continue;
-    if(pending&&(c.start-lastEnd>1.3||c.end-pending.start>13||pending.text.length+text.length>140))flush();
-    if(output.length>=10)break;
-    if(!pending)pending={start:c.start,end:c.end,text};
-    else { pending.end=c.end;pending.text+=' '+text; }
-    lastEnd=c.end;
-    if(/[.!?][“”"'’)]*$/.test(text)||pending.text.length>=100||pending.end-pending.start>=9)flush();
+function customClipLimit(value=10){
+  const n=Number(value); if(!Number.isInteger(n)||n<1||n>100) bad('Выбери от 1 до 100 фрагментов.');
+  return n;
+}
+function stripSoundCues(text){
+  const sound=/\b(?:music|musical|instrumental|song|theme|singing|applause|clapping|laughter|laughs?|laughing|chuckles?|cheering|sighs?|gasps?|sobs?|crying|whispers?|whispering|coughs?|screams?|screaming|grunts?|groans?|sniffs?|sneezes?|breathing|panting|silence|inaudible|unintelligible|indistinct|noise|sounds?|buzzing|buzzes|rings?|ringing|beeping|beeps|knocks?|knocking|opens|closes|slams?|creaks?|footsteps|thunder|explosion|crashes|barking|rustling|squeaks?|rumbling|rumbles?|squealing|howling|chirping|splashing|whistling|static|gunshots?|clicks?|tapping|clangs?|clatters?|slurping|snoring)\b|музык|аплодисмент|смех|шум|звон|вздох/i;
+  return String(text).replace(/\[([^\[\]]*)\]|\(([^()]*)\)/g,(_,a,b)=>{
+    const part=(a??b).trim();
+    // Brackets conventionally mark SDH cues; keep spoken parenthetical asides.
+    return (!/^(?:I|we|you|they|he|she|it)\s/i.test(part)&&(sound.test(part)||/^(?:SFX|FX)\s*:/i.test(part)))?' ':' '+part+' ';
+  }).replace(/[♪♫♬🎵🎶]/gu,' ').replace(/\s+/g,' ').trim();
+}
+function pickSegments(cues,start,end,limit=10){
+  limit=customClipLimit(limit);const rows=[];let lastEnd=-1;
+  for(const cue of cues){
+    const a=cue.start,b=cue.end;
+    if(!Number.isFinite(a)||!Number.isFinite(b)||a<start-.001||(end!=null&&b>end+.001)||a<lastEnd-.01||b-a<3-.001)continue;
+    const text=stripSoundCues(clean(cue.text));
+    if((text.match(/[A-Za-z]+(?:['’\u002d][A-Za-z]+)*/g)||[]).length<4)continue;
+    rows.push({start:a,end:b,text});lastEnd=b;
+    if(rows.length===limit)break;
   }
-  if(output.length<10)flush();
-  if(!output.length)throw new ImportError(422,'NO_SEGMENTS','В этом интервале нет полной английской реплики. Сдвинь начало к таймкоду субтитров или увеличь интервал.');
-  return output;
+  if(!rows.length)throw new ImportError(422,'NO_SEGMENTS','Нет подходящих реплик: нужны хотя бы четыре английских слова и не меньше 3 секунд в пределах интервала. Увеличь интервал или сдвинь начало.');
+  return rows;
 }
 
-async function publicSubtitleSegments(transcript,file,start,end){
+
+async function publicSubtitleSegments(transcript,file,start,end,limit=10){
   let raw=transcript;
   if(file){
     if(!/\.(?:srt|vtt|sbv)$/i.test(file.name)||file.size<1||file.size>MAX_CAPTION_BYTES)bad('Выбери текстовый файл субтитров .srt, .vtt или .sbv до 475 КБ.');
@@ -97,5 +104,5 @@ async function publicSubtitleSegments(transcript,file,start,end){
     if(raw.includes('\u0000'))bad('Нужен текстовый файл субтитров, а не видео или аудио.');
   }
   if(raw.length>MAX_CAPTION_BYTES||new TextEncoder().encode(raw).length>MAX_CAPTION_BYTES)bad('Размер расшифровки не должен превышать 475 КБ.');
-  return pickSegments(parsePasted(raw,end,!!file),start,end);
+  return pickSegments(parsePasted(raw,end,!!file),start,end,limit);
 }
