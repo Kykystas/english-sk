@@ -703,6 +703,7 @@ function check(){
   gradeSound?.pause();
   const result=$('result'),s=$('answer').value,got=tokenize(s),ref=referenceWords(active,got);
   if(!got.length){result.textContent='Сначала запиши хотя бы одно слово.';$('answer').focus();return;}
+  measureScene('scene_started',video);
   checked=true;const edits=align(got,ref),n=edits.reduce((score,e)=>score+(e.kind==='ok'?(e.credit??1):0),0);
   paintGrade(s,got,edits);
   const ok=edits.every(e=>e.kind==='ok'),missing=edits.filter(e=>e.kind==='missing').map(e=>ref[e.j]);
@@ -730,6 +731,7 @@ function check(){
   if(n>0)playGradeSound();
   if(passed && !cleared.has(key(active))){
     cleared.add(key(active));safeStore.set('done',Array.from(cleared));renderList();renderParts();
+    if(video&&completed(video)===video.segments.length)measureScene('scene_completed',video);
   }
 }
 $('check').onclick=check;
@@ -760,6 +762,13 @@ const sceneId=v=>v.mediaUrl&&!v.retainYouTubeProgress?v.id:v.videoId||v.id;
 const partKey=(v,s)=>key({...s,level:v.level||'custom',id:sceneId(s.sourceVideo||v)});
 const completed=v=>v.segments.reduce((n,s)=>n+Number(cleared.has(partKey(v,s))),0);
 const vidKey=v=>v.sources?JSON.stringify([v.category,v.level,'single-fragments',true]):JSON.stringify([v.category,v.level,v.id]);
+const measuredStarts=new Set(),measuredFinishes=new Set();
+function measureScene(goal,scene){
+  if(!scene||scene.sources||scene.segments.length<10||scene.category==='custom'||typeof window.ym!=='function')return;
+  const seen=goal==='scene_started'?measuredStarts:measuredFinishes,id=vidKey(scene);
+  if(seen.has(id))return;
+  try{window.ym(115424269,'reachGoal',goal);seen.add(id)}catch{}
+}
 function renderLevels(){
   const row=$('levels');row.replaceChildren();
   for(const l of levels){
@@ -981,7 +990,7 @@ function installNativePlayer(frame,file,mediaUrl){
   },{once:true});
   media.addEventListener('playing',()=>{
     if(!isCurrent())return;
-    heardCurrent=true;state=1;playing=true;spanEnded=false;clearTimeout(watchTimer);$('player-status').textContent='';setLabel();
+    heardCurrent=true;measureScene('scene_started',video);state=1;playing=true;spanEnded=false;clearTimeout(watchTimer);$('player-status').textContent='';setLabel();
   });
   media.addEventListener('pause',()=>{
     if(!isCurrent()||media.paused===false||state===5)return;
@@ -1027,7 +1036,7 @@ function attachPlayer(){
         if(e.data===3)watchStart();
         if(e.data===2||e.data===0)clearTimeout(watchTimer);
         if(playing&&!pendingCue){
-          heardCurrent=true;clearTimeout(watchTimer);$('retry').hidden=true;$('player-status').textContent='';spanEnded=false;
+          heardCurrent=true;measureScene('scene_started',video);clearTimeout(watchTimer);$('retry').hidden=true;$('player-status').textContent='';spanEnded=false;
           if(!initTime){initTime=performance.now();disableCaptions(e.target,true);for(const d of [150,650])setTimeout(()=>{if(isCurrent(e))disableCaptions(e.target,true)},d)}
         }
         if(e.data===0){spanEnded=heardCurrent&&!pendingCue;playing=false}

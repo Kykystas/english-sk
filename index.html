@@ -8,7 +8,13 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='20' fill='%23aab6ff'/%3E%3Cpath d='M13 25v15m9-23v30m10-37v44m10-35v26m9-20v15' stroke='%23111619' stroke-width='5'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="./style.css?v=trainer-local-20261223-4">
   <script defer src="./public-import.js?v=trainer-local-20261223-4"></script>
-  <script defer src="./app.js?v=trainer-local-20261223-4"></script>
+  <script>
+    if (location.protocol === 'https:' && ['englishsk.ru','www.englishsk.ru'].includes(location.hostname)) {
+      (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();k=e.createElement(t);a=e.getElementsByTagName(t)[0];k.async=1;k.src=r;a.parentNode.insertBefore(k,a)})(window,document,'script','https://mc.yandex.ru/metrika/tag.js','ym');
+      ym(115424269,'init',{webvisor:false,clickmap:false,trackLinks:false,accurateTrackBounce:true});
+    }
+  </script>
+  <script defer src="./app.js?v=trainer-metrika-20261223"></script>
 </head>
 <body>
   <div class="page">
@@ -67,9 +73,9 @@
               <div class="media-notes"><p class="status" id="player-status" role="status"></p><button type="button" class="secondary" id="retry" hidden>Перезагрузить плеер</button><a id="open-source" class="source" target="_blank" rel="noopener" hidden>Открыть на YouTube ↗</a><span id="source-credit" class="source-credit" hidden></span></div>
               <p class="status" id="local-session-warning" role="status" hidden>Не удалось сохранить файл в браузере. Это упражнение доступно до обновления страницы.</p>
             </div>
-            <div class="writing">
+            <div class="writing ym-hide-content">
               <div class="writing-title"><label for="answer">Твоя запись</label><span id="counter">0 слов</span></div>
-              <div class="input-shell"><div id="marked" aria-hidden="true"></div><textarea id="answer" aria-describedby="hint-desc" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" lang="en" maxlength="1600" placeholder="Напиши, что услышал…" disabled></textarea><p class="next-key-hint" id="next-key-hint" hidden><kbd>Enter</kbd> — следующий фрагмент</p></div>
+              <div class="input-shell"><div id="marked" aria-hidden="true"></div><textarea class="ym-disable-keys" id="answer" aria-describedby="hint-desc" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" lang="en" maxlength="1600" placeholder="Напиши, что услышал…" disabled></textarea><p class="next-key-hint" id="next-key-hint" hidden><kbd>Enter</kbd> — следующий фрагмент</p></div>
               <div class="hint-toggle"><label><input id="hints" type="checkbox" checked> Подчёркивать ошибки</label></div>
               <span class="sr" id="hint-desc">Наведи курсор на подчёркнутое слово, коснись его или нажми Alt и стрелку вниз, чтобы посмотреть подсказку. Enter проверяет, Shift и Enter переносят строку.</span>
               <div id="suggest" aria-live="polite" hidden></div>
@@ -117,28 +123,28 @@
       <div class="sound-corner"><a class="feedback-link" href="https://docs.google.com/forms/d/e/1FAIpQLScg40SGQFqfgmdXSLlQ8v7Qe_XuWlsqO4SIBokGzZZ_CtIniA/viewform?hl=ru" target="_blank" rel="noopener noreferrer" aria-label="Фидбек (Google Forms)">Фидбек</a><button type="button" class="soundbtn" id="sound" aria-label="Звук клавиш" aria-pressed="true" title="Выключить звук клавиш"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z"/><g id="sound-waves"><path d="M15.5 8.5a5 5 0 0 1 0 7m2.8-9.5a8.6 8.6 0 0 1 0 12"/></g><g id="sound-off" hidden><path d="m16.5 9.5 5 5m0-5-5 5"/></g></svg></button></div>
     </footer>
   </div>
-<dialog id="import-dialog" aria-labelledby="import-title">
+<dialog class="ym-hide-content" id="import-dialog" aria-labelledby="import-title">
     <form id="import-form" class="import-form">
       <div class="import-heading"><h2 id="import-title">Своё видео</h2><button id="import-close" type="button" class="close-import" aria-label="Закрыть">×</button></div>
       <div class="import-fields">
         <div class="import-field">
           <label for="import-url">Ссылка на видео</label>
-          <input id="import-url" name="url" required type="url" inputmode="url" autocomplete="off" placeholder="https://youtu.be/ID?t=90" maxlength="2048">
+          <input class="ym-disable-keys" id="import-url" name="url" required type="url" inputmode="url" autocomplete="off" placeholder="https://youtu.be/ID?t=90" maxlength="2048">
         </div>
         <div class="import-field">
           <label for="import-start">Начало отрывка <span>необязательно</span></label>
-          <input id="import-start" name="start" type="text" autocomplete="off" placeholder="Из ссылки или 0:00">
+          <input class="ym-disable-keys" id="import-start" name="start" type="text" autocomplete="off" placeholder="Из ссылки или 0:00">
         </div><div class="import-field">
           <label for="import-limit">Сколько фрагментов</label>
-          <input id="import-limit" name="limit" type="number" min="1" max="100" step="1" value="10" required>
+          <input class="ym-disable-keys" id="import-limit" name="limit" type="number" min="1" max="100" step="1" value="10" required>
         </div><div class="import-field">
           <label for="import-end">Конец отрывка <span>необязательно</span></label>
-          <input id="import-end" name="end" type="text" autocomplete="off" placeholder="Например, 2:45">
+          <input class="ym-disable-keys" id="import-end" name="end" type="text" autocomplete="off" placeholder="Например, 2:45">
         </div>
       </div>
       <div id="import-name-field" class="import-field" hidden>
         <label for="import-name">Название упражнения <span>необязательно</span></label>
-        <input id="import-name" name="title" type="text" maxlength="200" autocomplete="off" aria-describedby="import-name-status">
+        <input class="ym-disable-keys" id="import-name" name="title" type="text" maxlength="200" autocomplete="off" aria-describedby="import-name-status">
         <span id="import-name-status" aria-live="polite"></span>
       </div>
       <p class="public-import-note">Субтитры и прогресс остаются в этом браузере. English SK не показывает рекламу. При загрузке ролика или названия YouTube получает обычные данные соединения и может показать свою рекламу.</p>
@@ -169,9 +175,9 @@
       </section>
       <div class="import-manual" id="import-manual">
         <label for="import-transcript">Расшифровка с таймкодами</label>
-        <textarea id="import-transcript" rows="4" spellcheck="false" placeholder="0:12&#10;Hello!&#10;0:16&#10;How are you?"></textarea>
+        <textarea class="ym-disable-keys" id="import-transcript" rows="4" spellcheck="false" placeholder="0:12&#10;Hello!&#10;0:16&#10;How are you?"></textarea>
         <label for="import-subtitle">Или файл субтитров (.srt, .vtt, .sbv)</label>
-        <input id="import-subtitle" name="subtitle" type="file" accept=".srt,.vtt,.sbv" aria-describedby="public-caption-help">
+        <input class="ym-disable-keys" id="import-subtitle" name="subtitle" type="file" accept=".srt,.vtt,.sbv" aria-describedby="public-caption-help">
         <p id="public-caption-help" class="public-import-note">Для ролика вне каталога добавь собственные субтитры или вставь английскую расшифровку из меню «Показать расшифровку» на YouTube. Для последней строки без конечного таймкода укажи конец отрывка.</p>
         <a id="open-youtube-transcript" class="source" target="_blank" rel="noopener noreferrer" hidden>Открыть ролик на YouTube ↗</a>
       </div>
