@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>English SK · Диктант по видео</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='20' fill='%23aab6ff'/%3E%3Cpath d='M13 25v15m9-23v30m10-37v44m10-35v26m9-20v15' stroke='%23111619' stroke-width='5'/%3E%3C/svg%3E">
+  <meta name="description" content="English SK — бесплатный тренажёр аудирования: слушай фрагменты фильмов и сериалов, записывай услышанное и проверяй себя. Уровни A1–C1.">
+  <link rel="icon" type="image/png" sizes="192x192" href="./favicon.png">
   <link rel="stylesheet" href="./style.css?v=trainer-touch-20261223">
   <script defer src="./public-import.js?v=trainer-local-20261223-4"></script>
   <script>
@@ -91,7 +92,7 @@
           <div id="categories" class="categories" role="group" aria-label="Раздел библиотеки"></div>
           <label class="sr" for="mobile-clips">Выбрать фрагмент</label><select id="mobile-clips"></select>
           <button id="delete-custom-video" type="button" class="secondary" hidden>Удалить выбранное своё видео</button>
-          <div id="cliplist" class="cliplist" aria-label="Выбрать фрагмент"></div>
+          <div data-nosnippet id="cliplist" class="cliplist" aria-label="Выбрать фрагмент"></div>
           <div class="progress-label"><span>Пройдено частей в разделе</span><b id="progress">0 / 0</b></div><progress id="progress-bar" value="0" max="1">0</progress>
           </aside>
         </details>
