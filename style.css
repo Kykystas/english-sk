@@ -696,3 +696,21 @@ progress::-moz-progress-bar { background:var(--ink) }
   .part-strip.long-sequence { flex:1 1 100%; grid-template-columns:repeat(var(--parts),minmax(36px,1fr)); touch-action:pan-x pan-y pinch-zoom; }
   .part-tick { height:38px; }
 }
+
+#site-tour-help{border:0;background:transparent;color:var(--muted);font:500 12px/1.35 var(--sans);text-decoration:underline;text-underline-offset:3px;padding:0;min-height:44px;white-space:nowrap;cursor:pointer}
+#site-tour-help:hover{color:var(--ink)}
+#site-tour-card{position:fixed;z-index:60;width:min(310px,calc(100vw - 24px));box-sizing:border-box;padding:15px 16px 13px;border:1px solid var(--focus);border-radius:14px;background:var(--field);color:var(--ink);box-shadow:0 10px 24px #231f4220;font:400 14px/1.45 var(--sans);max-height:calc(100dvh - 24px);overflow:auto}
+#site-tour-card[hidden],#site-tour-ring[hidden],#site-tour-back[hidden]{display:none}
+#site-tour-card h2{margin:8px 0 5px;font:650 20px/1.15 var(--serif);letter-spacing:-.02em}
+#site-tour-copy{margin:0 0 12px}
+.tour-top,.tour-actions{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#site-tour-count{font:600 11px/1.2 var(--mono);color:var(--focus)}
+#site-tour-skip{border:0;background:none;color:var(--muted);font:500 12px/1.2 var(--sans);cursor:pointer;padding:7px 0;min-height:32px;text-decoration:underline;text-underline-offset:3px}
+.tour-actions{justify-content:flex-end}
+.tour-actions button{min-height:40px;padding:0 15px;border-radius:22px;font:600 13px/1 var(--sans);cursor:pointer}
+#site-tour-next{background:var(--focus);color:var(--field)}
+#site-tour-ring{position:fixed;z-index:59;box-sizing:border-box;border:2px solid var(--focus);border-radius:9px;box-shadow:0 0 0 3px #45369624;pointer-events:none}
+@media(max-width:380px){.sound-corner{gap:7px}#site-tour-card{padding:12px 13px}}
+@media(forced-colors:active){#site-tour-ring{border-color:Highlight;box-shadow:none}}
+
+#site-tour-card.tour-invitation{pointer-events:none}#site-tour-card.tour-invitation button{pointer-events:auto}

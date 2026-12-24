@@ -1362,4 +1362,63 @@ async function boot(){ soundUI();
     $('player-status').textContent=location.protocol==='file:'?'Открой сайт по HTTPS или через локальный сервер, не как HTML-файл.':'Не удалось прочитать библиотеку. Проверь локальную сборку и обнови страницу.';renderLevels();
   }
 }
-bindPlayerControls();boot();
+const tourFirstVisit=!safeStore.get("scene",null);bindPlayerControls();boot().then(()=>installSiteTour(tourFirstVisit));
+
+function installSiteTour(firstVisit){
+ const help=$('site-tour-help');if(!help)return;
+
+ const steps=[
+ ['#levels','Выбери уровень и сцену','Уровни A1–C1 идут от простого к сложному. В меню «Фрагменты» выбери сцену для занятия.'],
+ ['.transport','Послушай фрагмент','«Слушать» запускает видео, «Повторить» возвращает к началу. Перематывай ползунком; скорость и громкость регулируются рядом с видео.'],
+ ['#fragment-position','Следи за прогрессом','Нажми на любую отметку или номер, чтобы перейти к фрагменту. Пройденные части выделяются цветом.'],
+ ['.actions','Напиши и проверь','Введи услышанное и нажми Enter для проверки. Ещё раз Enter — следующий фрагмент. Ошибки подсвечиваются, сложные слова можно открыть в словаре.'],
+ ['#add-video','Тренируйся на своём видео','Вставь ссылку YouTube, выбери нужный отрывок и число фрагментов. Если нужно, воспользуйся инструкцией по расшифровке.']
+ ];
+ const card=document.createElement('section'),ring=document.createElement('div');
+ card.id='site-tour-card';card.hidden=true;card.setAttribute('role','dialog');card.setAttribute('aria-modal','false');card.setAttribute('aria-labelledby','site-tour-title');card.setAttribute('aria-describedby','site-tour-copy');
+ card.innerHTML='<div class="tour-top"><span id="site-tour-count"></span><button type="button" id="site-tour-skip">Пропустить</button></div><h2 id="site-tour-title"></h2><p id="site-tour-copy"></p><div class="tour-actions"><button type="button" id="site-tour-back" class="secondary">Назад</button><button type="button" id="site-tour-next" class="primary">Далее</button></div>';
+ ring.id='site-tour-ring';ring.hidden=true;ring.setAttribute('aria-hidden','true');document.body.append(ring,card);
+ const title=$('site-tour-title'),copy=$('site-tour-copy'),count=$('site-tour-count'),back=$('site-tour-back'),next=$('site-tour-next'),skip=$('site-tour-skip');
+ let step=-1,target=null,frame=0,welcomeY=0;
+ const clamp=(n,min,max)=>Math.max(min,Math.min(n,Math.max(min,max)));
+ function arrange(){
+  if(card.hidden)return;
+  const w=document.documentElement.clientWidth,h=innerHeight,pad=12,gap=12,cw=card.offsetWidth,ch=card.offsetHeight;
+  if(!target){ring.hidden=true;card.style.left=(w<741?Math.max(pad,(w-cw)/2):14)+'px';card.style.top=Math.max(pad,h-ch-pad)+'px';return}
+  const r=target.getBoundingClientRect(),l=clamp(r.left-4,2,w-2),t=clamp(r.top-4,2,h-2),right=clamp(r.right+4,2,w-2),bottom=clamp(r.bottom+4,2,h-2);
+  ring.hidden=right-l<2||bottom-t<2;
+  Object.assign(ring.style,{left:l+'px',top:t+'px',width:(right-l)+'px',height:(bottom-t)+'px'});
+  const options=[[r.right+gap,r.top],[r.left-cw-gap,r.top],[r.left,r.bottom+gap],[r.left,r.top-ch-gap]].map(([x,y])=>[clamp(x,pad,w-cw-pad),clamp(y,pad,h-ch-pad)]);
+  const overlap=([x,y])=>Math.max(0,Math.min(x+cw,right+gap)-Math.max(x,l-gap))*Math.max(0,Math.min(y+ch,bottom+gap)-Math.max(y,t-gap));
+  options.sort((a,b)=>overlap(a)-overlap(b));
+  const [x,y]=options[0];card.style.left=x+'px';card.style.top=y+'px';
+ }
+ function queue(){cancelAnimationFrame(frame);frame=requestAnimationFrame(arrange)}
+ function show(n){
+  step=n;target=null;card.classList.toggle('tour-invitation',n<0);
+  if(n>=0){
+   const [selector,name,description]=steps[n];
+   target=document.querySelector(selector);
+   if(!target||target.hidden||!target.getClientRects().length){if(n===steps.length-1)return finish(true);return show(n+1)}
+   title.textContent=name;copy.textContent=description;count.textContent=(n+1)+' / '+steps.length;
+   const r=target.getBoundingClientRect();if(r.top<12||r.bottom>innerHeight-12)target.scrollIntoView({block:'center',inline:'nearest',behavior:'instant'});
+  }else{
+   title.textContent='Первый раз в English SK?';copy.textContent='Пять коротких подсказок помогут начать. Можно пропустить и снова открыть «Гид» внизу страницы.';count.textContent='Быстрый старт';
+  }
+  back.hidden=n<=0;next.textContent=n<0?'Начать':n===steps.length-1?'Готово':'Далее';card.hidden=false;arrange();queue();
+ }
+ function finish(focus=false){
+  if(card.hidden)return;
+  safeStore.set('site-tour-seen',true);card.hidden=true;ring.hidden=true;target=null;
+  if(focus)help.focus({preventScroll:true});
+ }
+ help.addEventListener('click',()=>{show(0);next.focus({preventScroll:true})});
+ next.addEventListener('click',()=>{if(step===steps.length-1)finish(true);else{show(step+1);next.focus({preventScroll:true})}});
+ back.addEventListener('click',()=>{if(step>0)show(step-1);next.focus({preventScroll:true})});
+ skip.addEventListener('click',()=>finish(true));
+ card.addEventListener('pointerdown',e=>e.stopPropagation());
+ document.addEventListener('pointerdown',e=>{if(!card.hidden&&!card.contains(e.target)&&!help.contains(e.target))finish()},true);
+ document.addEventListener('keydown',e=>{if(!card.hidden&&e.key==='Escape'){e.preventDefault();e.stopImmediatePropagation();finish(true)}},true);
+ window.addEventListener('resize',queue);window.addEventListener('scroll',()=>{if(!card.hidden&&step<0&&Math.abs(scrollY-welcomeY)>16)finish();else queue()},{passive:true,capture:true});
+ if(firstVisit&&!safeStore.get('site-tour-seen',false)&&active){welcomeY=scrollY;show(-1)}
+}
