@@ -827,6 +827,7 @@ function renderList(){
     tabs.append(b);
   }
   const visible=inView(),list=$('cliplist'),select=$('mobile-clips'),offset=list.scrollTop;
+  for(const el of [list,select]){el.classList.toggle('ym-hide-content',category==='custom');el.classList.toggle('ym-disable-clickmap',category==='custom')}
   list.replaceChildren();select.replaceChildren();
   visible.forEach((v,i)=>{
     const ix=String(i+1).padStart(2,'0'),done=completed(v),n=v.segments.length;
@@ -1106,6 +1107,8 @@ function switchPlayer(previous,play){
 function chooseClip(i,play=false){
   if(!group[i])return;
   const previous=active;heardCurrent=false;index=i;active=group[i];safeStore.set('level',level);safeStore.set('clip',key(active));safeStore.set('scene',vidKey(video));
+  const privateScene=active.sourceVideo.category==='custom'||video.category==='custom';
+  for(const el of [$('clip-title'),document.querySelector('.media-notes')]){el.classList.toggle('ym-hide-content',privateScene);el.classList.toggle('ym-disable-clickmap',privateScene)}
   $('clip-title').textContent=active.title;$('local-session-warning').hidden=!active.sourceVideo.sessionOnly;
   $('onscreen-note').hidden=!active.sourceVideo.onScreenText;
   $('answer').disabled=$('check').disabled=false;

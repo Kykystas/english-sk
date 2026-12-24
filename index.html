@@ -23,15 +23,15 @@
   <meta name="twitter:image" content="https://englishsk.ru/social-preview-sk.png">
   <meta name="twitter:image:alt" content="English SK — уровни A1–C1, фирменная фиолетовая аудиоволна.">
   <link rel="icon" type="image/png" sizes="192x192" href="./favicon.png">
-  <link rel="stylesheet" href="./style.css?v=trainer-tour-20261224-6">
+  <link rel="stylesheet" href="./style.css?v=trainer-analytics-20261224-1">
   <script defer src="./public-import.js?v=trainer-local-20261223-4"></script>
   <script>
     if (location.protocol === 'https:' && ['englishsk.ru','www.englishsk.ru'].includes(location.hostname)) {
       (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();k=e.createElement(t);a=e.getElementsByTagName(t)[0];k.async=1;k.src=r;a.parentNode.insertBefore(k,a)})(window,document,'script','https://mc.yandex.ru/metrika/tag.js','ym');
-      ym(115424269,'init',{webvisor:false,clickmap:false,trackLinks:false,accurateTrackBounce:true});
+      ym(115424269,'init',{webvisor:true,clickmap:true,trackLinks:false,accurateTrackBounce:true});
     }
   </script>
-  <script defer src="./app.js?v=trainer-tour-20261224-6"></script>
+  <script defer src="./app.js?v=trainer-analytics-20261224-1"></script>
 </head>
 <body>
   <div class="page">
@@ -84,7 +84,7 @@
                     <span class="video-dial-value" id="clip-volume-value" aria-hidden="true">100%</span>
                   </div>
                 </div>
-                <div class="frame"><div id="player"></div></div>
+                <div class="frame ym-hide-content ym-disable-clickmap"><div id="player"></div></div>
               </div>
               <div class="sequence-meta" id="fragment-position" hidden><label class="jump-part" title="Перейти к другой части"><span aria-hidden="true">Фрагмент <span id="part-count"></span> ⌄</span><select id="jump-part" aria-label="Перейти к фрагменту"></select></label><div id="parts" role="group" aria-label="Выбрать часть видео" class="part-strip"></div><progress id="scene-progress" class="sr" max="1" value="0" aria-label="Пройдено частей текущего видео"></progress></div>
               <div class="media-notes"><p class="status" id="player-status" role="status"></p><button type="button" class="secondary" id="retry" hidden>Перезагрузить плеер</button><a id="open-source" class="source" target="_blank" rel="noopener" hidden>Открыть на YouTube ↗</a><span id="source-credit" class="source-credit" hidden></span></div>
@@ -92,11 +92,11 @@
             </div>
             <div class="writing ym-hide-content">
               <div class="writing-title"><label for="answer">Твоя запись</label><span id="counter">0 слов</span></div>
-              <div class="input-shell"><div id="marked" aria-hidden="true"></div><textarea class="ym-disable-keys" id="answer" aria-describedby="hint-desc" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" lang="en" maxlength="1600" placeholder="Напиши, что услышал…" disabled></textarea><p class="next-key-hint" id="next-key-hint" hidden><kbd>Enter</kbd> — следующий фрагмент</p></div>
+              <div class="input-shell ym-disable-clickmap"><div id="marked" aria-hidden="true"></div><textarea class="ym-disable-keys" id="answer" aria-describedby="hint-desc" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" lang="en" maxlength="1600" placeholder="Напиши, что услышал…" disabled></textarea><p class="next-key-hint" id="next-key-hint" hidden><kbd>Enter</kbd> — следующий фрагмент</p></div>
               <div class="hint-toggle"><label><input id="hints" type="checkbox" checked> Подчёркивать ошибки</label></div>
               <span class="sr" id="hint-desc">Наведи курсор на подчёркнутое слово, коснись его или нажми Alt и стрелку вниз, чтобы посмотреть подсказку. Enter проверяет, Shift и Enter переносят строку.</span>
-              <div id="suggest" aria-live="polite" hidden></div>
-              <div class="actions"><button id="check" title="Часть засчитывается при совпадении более 30% слов. Проверяется порядок слов, без учёта регистра и знаков препинания." class="primary" type="button" disabled>Проверить <span aria-hidden="true">↵</span></button><button id="step-prev" type="button" class="secondary step-back" title="Предыдущий фрагмент" aria-label="Предыдущий фрагмент" disabled>←</button><button id="step-next" type="button" class="secondary step-forward" disabled>Следующий фрагмент <span aria-hidden="true">→</span></button></div>
+              <div id="suggest" class="ym-disable-clickmap" aria-live="polite" hidden></div>
+              <div class="actions ym-show-content"><button id="check" title="Часть засчитывается при совпадении более 30% слов. Проверяется порядок слов, без учёта регистра и знаков препинания." class="primary" type="button" disabled>Проверить <span aria-hidden="true">↵</span></button><button id="step-prev" type="button" class="secondary step-back" title="Предыдущий фрагмент" aria-label="Предыдущий фрагмент" disabled>←</button><button id="step-next" type="button" class="secondary step-forward" disabled>Следующий фрагмент <span aria-hidden="true">→</span></button></div>
               <div id="result" aria-live="polite"></div>
             </div>
           </div>
@@ -140,8 +140,8 @@
       <div class="sound-corner"><button type="button" id="site-tour-help" aria-label="Гид по English SK" title="Гид по English SK">Гид</button><a class="feedback-link" href="https://docs.google.com/forms/d/e/1FAIpQLScg40SGQFqfgmdXSLlQ8v7Qe_XuWlsqO4SIBokGzZZ_CtIniA/viewform?hl=ru" target="_blank" rel="noopener noreferrer" aria-label="Фидбек (Google Forms)">Фидбек</a><button type="button" class="soundbtn" id="sound" aria-label="Звук клавиш" aria-pressed="true" title="Выключить звук клавиш"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z"/><g id="sound-waves"><path d="M15.5 8.5a5 5 0 0 1 0 7m2.8-9.5a8.6 8.6 0 0 1 0 12"/></g><g id="sound-off" hidden><path d="m16.5 9.5 5 5m0-5-5 5"/></g></svg></button></div>
     </footer>
   </div>
-<dialog class="ym-hide-content" id="import-dialog" aria-labelledby="import-title">
-    <form id="import-form" class="import-form">
+<dialog class="ym-hide-content ym-disable-clickmap" id="import-dialog" aria-labelledby="import-title">
+    <form id="import-form" class="import-form ym-disable-submit">
       <div class="import-heading"><h2 id="import-title">Своё видео</h2><button id="import-close" type="button" class="close-import" aria-label="Закрыть">×</button></div>
       <div class="import-fields">
         <div class="import-field">
