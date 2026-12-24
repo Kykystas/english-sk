@@ -764,7 +764,7 @@ const completed=v=>v.segments.reduce((n,s)=>n+Number(cleared.has(partKey(v,s))),
 const vidKey=v=>v.sources?JSON.stringify([v.category,v.level,'single-fragments',true]):JSON.stringify([v.category,v.level,v.id]);
 const measuredStarts=new Set(),measuredFinishes=new Set();
 function measureScene(goal,scene){
-  if(!scene||scene.sources||scene.segments.length<10||scene.category==='custom'||typeof window.ym!=='function')return;
+  if(!scene||scene.sources||scene.segments.length<10||scene.category==='custom'||!window.englishSKAnalytics?.allowed()||typeof window.ym!=='function')return;
   const seen=goal==='scene_started'?measuredStarts:measuredFinishes,id=vidKey(scene);
   if(seen.has(id))return;
   try{window.ym(115424269,'reachGoal',goal);seen.add(id)}catch{}
@@ -1365,7 +1365,21 @@ async function boot(){ soundUI();
     $('player-status').textContent=location.protocol==='file:'?'Открой сайт по HTTPS или через локальный сервер, не как HTML-файл.':'Не удалось прочитать библиотеку. Проверь локальную сборку и обнови страницу.';renderLevels();
   }
 }
-bindPlayerControls();installSiteTour();boot();
+bindPlayerControls();installCookieConsent();installSiteTour();boot();
+
+function installCookieConsent(){
+ const consent=window.englishSKAnalytics,panel=$('cookie-consent'),settings=$('cookie-settings');if(!panel||!settings||!consent)return;
+ panel.hidden=!consent.pending();
+ function open(){panel.hidden=false;window.dispatchEvent(new Event('englishsk-cookie-open'))}
+ settings.addEventListener('click',()=>{open();panel.setAttribute('tabindex','-1');panel.focus({preventScroll:true})});
+ $('cookie-allow').addEventListener('click',()=>consent.choose('allow'));
+ $('cookie-necessary').addEventListener('click',()=>consent.choose('necessary'));
+ window.addEventListener('englishsk-consent-choice',()=>{panel.hidden=!consent.pending()});
+ document.addEventListener('input',e=>{if(consent.pending()&&e.target===$('answer'))panel.hidden=true},true);
+ $('play').addEventListener('click',()=>{if(consent.pending())panel.hidden=true});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!panel.hidden){panel.hidden=true;e.preventDefault();e.stopImmediatePropagation()}},true);
+}
+
 
 function installSiteTour(){
  const help=$('site-tour-help');if(!help)return;
@@ -1415,7 +1429,7 @@ function installSiteTour(){
   if(focus)safeStore.set('site-tour-choice-v2',true);card.hidden=true;ring.hidden=true;target=null;
   if(focus)help.focus({preventScroll:true});
  }
- help.addEventListener('click',()=>{show(0);next.focus({preventScroll:true})});
+ help.addEventListener('click',()=>{if($('cookie-consent'))$('cookie-consent').hidden=true;show(0);next.focus({preventScroll:true})});
  next.addEventListener('click',()=>{if(step===steps.length-1)finish(true);else{show(step+1);next.focus({preventScroll:true})}});
  back.addEventListener('click',()=>{if(step>0)show(step-1);next.focus({preventScroll:true})});
  skip.addEventListener('click',()=>finish(true));
@@ -1425,5 +1439,8 @@ function installSiteTour(){
  document.addEventListener('pointerdown',e=>{if(step>=0&&!card.hidden&&!card.contains(e.target)&&!help.contains(e.target))finish()},true);
  document.addEventListener('keydown',e=>{if(!card.hidden&&e.key==='Escape'){e.preventDefault();e.stopImmediatePropagation();finish(true)}},true);
  window.addEventListener('resize',queue);window.addEventListener('scroll',queue,{passive:true,capture:true});
- if(!safeStore.get('site-tour-choice-v2',false))show(-1)
+ function invite(){if(!safeStore.get('site-tour-choice-v2',false)&&!window.englishSKAnalytics?.pending()&&card.hidden)show(-1)}
+ window.addEventListener('englishsk-consent-choice',invite);
+ window.addEventListener('englishsk-cookie-open',()=>finish());
+ invite()
 }

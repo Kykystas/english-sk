@@ -23,15 +23,37 @@
   <meta name="twitter:image" content="https://englishsk.ru/social-preview-sk.png">
   <meta name="twitter:image:alt" content="English SK — уровни A1–C1, фирменная фиолетовая аудиоволна.">
   <link rel="icon" type="image/png" sizes="192x192" href="./favicon.png">
-  <link rel="stylesheet" href="./style.css?v=trainer-analytics-20261224-1">
+  <link rel="stylesheet" href="./style.css?v=trainer-cookie-20261224-1">
   <script defer src="./public-import.js?v=trainer-local-20261223-4"></script>
   <script>
-    if (location.protocol === 'https:' && ['englishsk.ru','www.englishsk.ru'].includes(location.hostname)) {
-      (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();k=e.createElement(t);a=e.getElementsByTagName(t)[0];k.async=1;k.src=r;a.parentNode.insertBefore(k,a)})(window,document,'script','https://mc.yandex.ru/metrika/tag.js','ym');
-      ym(115424269,'init',{webvisor:true,clickmap:true,trackLinks:false,accurateTrackBounce:true});
-    }
+    (()=>{
+      const key='english-sk.analytics-consent.v1',counter=115424269,production=location.protocol==='https:'&&['englishsk.ru','www.englishsk.ru'].includes(location.hostname);
+      let choice=null,started=false,loading=false;
+      function read(){try{const v=JSON.parse(localStorage.getItem(key));return v?.version===1&&['allow','necessary'].includes(v.choice)?v.choice:null}catch{return null}}
+      choice=read();
+      function sync(){
+        window.disableYaCounter115424269=choice!=='allow';
+        if(!production)return;
+        if(choice==='allow'&&!started){
+          if(typeof window.ym!=='function'){
+            window.ym=function(){(window.ym.a=window.ym.a||[]).push(arguments)};window.ym.l=1*new Date();
+            const script=document.createElement('script');script.async=true;script.src='https://mc.yandex.ru/metrika/tag.js';loading=true;
+            script.onload=()=>{loading=false};script.onerror=()=>{loading=false;started=false;delete window.ym;script.remove()};document.head.append(script);
+          }
+          window.ym(counter,'init',{webvisor:true,clickmap:true,trackLinks:false,accurateTrackBounce:true});started=true;
+        }else if(choice!=='allow'&&started){
+          if(loading&&Array.isArray(window.ym.a))window.ym.a=window.ym.a.filter(a=>a[0]!==counter);else try{window.ym(counter,'destruct')}catch{}
+          started=false;
+        }
+      }
+      function clearAnalyticsStorage(){try{for(const entry of document.cookie.split(';')){const name=entry.trim().split('=')[0];if(/^_ym(?:_|\d)/.test(name)){for(const domain of ['', ';domain=englishsk.ru', ';domain='+location.hostname])document.cookie=name+'=;Max-Age=0;path=/'+domain}}for(let i=localStorage.length-1;i>=0;i--){const name=localStorage.key(i);if(/^_ym(?:_|\d)/.test(name))localStorage.removeItem(name)}}catch{}}
+      function choose(value){if(!['allow','necessary'].includes(value))return;choice=value;try{localStorage.setItem(key,JSON.stringify({version:1,choice,at:new Date().toISOString()}))}catch{}sync();if(choice==='necessary')clearAnalyticsStorage();window.dispatchEvent(new Event('englishsk-consent-choice'))}
+      window.englishSKAnalytics={pending:()=>choice===null,allowed:()=>choice==='allow',choose};
+      window.addEventListener('storage',e=>{if(e.key===key||e.key===null){choice=read();sync();window.dispatchEvent(new Event('englishsk-consent-choice'))}});
+      sync();
+    })();
   </script>
-  <script defer src="./app.js?v=trainer-analytics-20261224-1"></script>
+  <script defer src="./app.js?v=trainer-cookie-20261224-1"></script>
 </head>
 <body>
   <div class="page">
@@ -135,7 +157,7 @@
   *%@@@@@@@%=+;;;;+#*+*+*+**;;;=+#@@@@@=#
   .@@@@@@@%#;:..:;==*@@%#*=;;;:;::*@@@@%=*</pre>
         <p>Made by <button type="button" class="site-credit-toggle" id="site-credit-toggle" aria-expanded="false" aria-controls="site-credit-art">Stanislav Kosolapov</button></p>
-        <nav lang="ru" aria-label="Информация о сайте"><a href="./credits.html">Источники и лицензии</a> <span aria-hidden="true">·</span> <a href="./terms.html">Условия использования</a></nav>
+        <nav lang="ru" aria-label="Информация о сайте"><a href="./credits.html">Источники и лицензии</a> <span aria-hidden="true">·</span> <a href="./terms.html">Условия использования</a> <span aria-hidden="true">·</span> <button type="button" id="cookie-settings">Cookies</button></nav>
       </div>
       <div class="sound-corner"><button type="button" id="site-tour-help" aria-label="Гид по English SK" title="Гид по English SK">Гид</button><a class="feedback-link" href="https://docs.google.com/forms/d/e/1FAIpQLScg40SGQFqfgmdXSLlQ8v7Qe_XuWlsqO4SIBokGzZZ_CtIniA/viewform?hl=ru" target="_blank" rel="noopener noreferrer" aria-label="Фидбек (Google Forms)">Фидбек</a><button type="button" class="soundbtn" id="sound" aria-label="Звук клавиш" aria-pressed="true" title="Выключить звук клавиш"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z"/><g id="sound-waves"><path d="M15.5 8.5a5 5 0 0 1 0 7m2.8-9.5a8.6 8.6 0 0 1 0 12"/></g><g id="sound-off" hidden><path d="m16.5 9.5 5 5m0-5-5 5"/></g></svg></button></div>
     </footer>
@@ -209,4 +231,9 @@
     </div>
     <div id="guide-preview-viewport" class="guide-preview-viewport" tabindex="0" aria-label="Область просмотра"><img id="guide-preview-image" alt=""></div>
   </dialog>
+  <section id="cookie-consent" role="dialog" aria-modal="false" aria-labelledby="cookie-consent-title" aria-describedby="cookie-consent-copy" hidden>
+    <h2 id="cookie-consent-title">Настройки cookies</h2>
+    <p id="cookie-consent-copy">Мы используем аналитические cookies, чтобы улучшать сайт. Тренироваться можно и без них. <a href="./privacy.html" target="_blank" rel="noopener">Подробнее</a></p>
+    <div class="cookie-choices"><button type="button" id="cookie-allow">Разрешить аналитику</button><button type="button" id="cookie-necessary">Только необходимые</button></div>
+  </section>
 </body></html>

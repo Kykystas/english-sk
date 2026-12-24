@@ -714,3 +714,14 @@ progress::-moz-progress-bar { background:var(--ink) }
 @media(forced-colors:active){#site-tour-ring{border-color:Highlight;box-shadow:none}}
 
 #site-tour-card.tour-invitation{pointer-events:none}#site-tour-card.tour-invitation button{pointer-events:auto}
+
+#cookie-consent{position:fixed;left:50%;transform:translateX(-50%);bottom:max(16px,env(safe-area-inset-bottom));z-index:61;width:min(410px,calc(100vw - 24px));padding:15px 16px 16px;box-sizing:border-box;border:1px solid var(--focus);border-radius:14px;background:var(--field);color:var(--ink);box-shadow:0 10px 24px #231f421a;font:400 14px/1.45 var(--sans);max-height:calc(100dvh - 24px);overflow:auto;pointer-events:none}
+#cookie-consent[hidden]{display:none}
+#cookie-consent h2{margin:0 0 5px;font:650 20px/1.2 var(--serif);letter-spacing:-.02em}
+#cookie-consent p{margin:0 0 12px;color:var(--ink)}
+#cookie-consent a{font-size:12px;color:var(--focus);white-space:nowrap;pointer-events:auto}
+#cookie-consent .cookie-choices{display:flex;gap:8px}
+#cookie-consent button{flex:1;min-width:0;padding:9px 10px;min-height:44px;border:1px solid var(--focus);border-radius:99px;background:transparent;color:var(--focus);font:600 12px/1.2 var(--sans);cursor:pointer;pointer-events:auto}
+#cookie-consent button:hover,#cookie-consent button:focus-visible{background:#45369612}
+#cookie-settings{padding:0;border:0;background:none;color:inherit;font:inherit;text-decoration:underline;text-underline-offset:2px;cursor:pointer}
+@media(max-width:740px){#cookie-consent{bottom:max(12px,env(safe-area-inset-bottom));padding:13px 14px}#cookie-consent button{padding:9px 4px}}
