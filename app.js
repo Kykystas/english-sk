@@ -1362,9 +1362,9 @@ async function boot(){ soundUI();
     $('player-status').textContent=location.protocol==='file:'?'Открой сайт по HTTPS или через локальный сервер, не как HTML-файл.':'Не удалось прочитать библиотеку. Проверь локальную сборку и обнови страницу.';renderLevels();
   }
 }
-const tourFirstVisit=!safeStore.get("scene",null);bindPlayerControls();boot().then(()=>installSiteTour(tourFirstVisit));
+bindPlayerControls();installSiteTour();boot();
 
-function installSiteTour(firstVisit){
+function installSiteTour(){
  const help=$('site-tour-help');if(!help)return;
 
  const steps=[
@@ -1379,7 +1379,7 @@ function installSiteTour(firstVisit){
  card.innerHTML='<div class="tour-top"><span id="site-tour-count"></span><button type="button" id="site-tour-skip">Пропустить</button></div><h2 id="site-tour-title"></h2><p id="site-tour-copy"></p><div class="tour-actions"><button type="button" id="site-tour-back" class="secondary">Назад</button><button type="button" id="site-tour-next" class="primary">Далее</button></div>';
  ring.id='site-tour-ring';ring.hidden=true;ring.setAttribute('aria-hidden','true');document.body.append(ring,card);
  const title=$('site-tour-title'),copy=$('site-tour-copy'),count=$('site-tour-count'),back=$('site-tour-back'),next=$('site-tour-next'),skip=$('site-tour-skip');
- let step=-1,target=null,frame=0,welcomeY=0;
+ let step=-1,target=null,frame=0;
  const clamp=(n,min,max)=>Math.max(min,Math.min(n,Math.max(min,max)));
  function arrange(){
   if(card.hidden)return;
@@ -1399,7 +1399,7 @@ function installSiteTour(firstVisit){
   if(n>=0){
    const [selector,name,description]=steps[n];
    target=document.querySelector(selector);
-   if(!target||target.hidden||!target.getClientRects().length){if(n===steps.length-1)return finish(true);return show(n+1)}
+   if(!target||target.hidden||!target.getClientRects().length){if(n===steps.length-1)return finish();return show(n+1)}
    title.textContent=name;copy.textContent=description;count.textContent=(n+1)+' / '+steps.length;
    const r=target.getBoundingClientRect();if(r.top<12||r.bottom>innerHeight-12)target.scrollIntoView({block:'center',inline:'nearest',behavior:'instant'});
   }else{
@@ -1409,7 +1409,7 @@ function installSiteTour(firstVisit){
  }
  function finish(focus=false){
   if(card.hidden)return;
-  safeStore.set('site-tour-seen',true);card.hidden=true;ring.hidden=true;target=null;
+  if(focus)safeStore.set('site-tour-choice-v2',true);card.hidden=true;ring.hidden=true;target=null;
   if(focus)help.focus({preventScroll:true});
  }
  help.addEventListener('click',()=>{show(0);next.focus({preventScroll:true})});
@@ -1417,8 +1417,10 @@ function installSiteTour(firstVisit){
  back.addEventListener('click',()=>{if(step>0)show(step-1);next.focus({preventScroll:true})});
  skip.addEventListener('click',()=>finish(true));
  card.addEventListener('pointerdown',e=>e.stopPropagation());
- document.addEventListener('pointerdown',e=>{if(!card.hidden&&!card.contains(e.target)&&!help.contains(e.target))finish()},true);
+ document.addEventListener('input',e=>{if(step<0&&!card.hidden&&e.target===$('answer'))finish()},true);
+ $('play').addEventListener('click',()=>{if(step<0&&!card.hidden)finish()});
+ document.addEventListener('pointerdown',e=>{if(step>=0&&!card.hidden&&!card.contains(e.target)&&!help.contains(e.target))finish()},true);
  document.addEventListener('keydown',e=>{if(!card.hidden&&e.key==='Escape'){e.preventDefault();e.stopImmediatePropagation();finish(true)}},true);
- window.addEventListener('resize',queue);window.addEventListener('scroll',()=>{if(!card.hidden&&step<0&&Math.abs(scrollY-welcomeY)>16)finish();else queue()},{passive:true,capture:true});
- if(firstVisit&&!safeStore.get('site-tour-seen',false)&&active){welcomeY=scrollY;show(-1)}
+ window.addEventListener('resize',queue);window.addEventListener('scroll',queue,{passive:true,capture:true});
+ if(!safeStore.get('site-tour-choice-v2',false))show(-1)
 }
