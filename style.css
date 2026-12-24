@@ -511,7 +511,8 @@ progress::-moz-progress-bar { background:var(--ink) }
 .import-form {display:grid;gap:8px}
 .import-heading {justify-content:space-between;margin-bottom:8px}
 .import-heading h2 {margin:0;font:500 32px/1 var(--serif);letter-spacing:-.045em}
-.close-import {border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:50%;width:32px;height:32px;line-height:1;font-size:23px}
+.close-import {display:inline-grid;place-items:center;box-sizing:border-box;flex:0 0 32px;width:32px;height:32px;padding:0;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:50%;line-height:1}
+.close-import svg {display:block;flex:none}
 .import-form label {font:600 14px/1.4 var(--sans)}
 .import-form label span {font-weight:400}
 .import-form input,.import-form textarea {box-sizing:border-box;min-width:0;width:100%;border-radius:10px;background:var(--sky);border:1px solid var(--line);padding:9px 11px;color:var(--ink);font:400 15px/1.35 var(--sans)}
