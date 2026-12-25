@@ -15,24 +15,44 @@ brand?.addEventListener('click',e=>{
   const main=$('main');main.focus({preventScroll:true});window.scrollTo(0,0);
 });
 
-function fitTrainerFrame(){
-  const shell=document.querySelector('.page'),exercise=document.querySelector('.exercise'),frame=document.querySelector('.video-stage .frame'),footer=document.querySelector('.page-footer');
-  if(!shell||!exercise||!frame||!footer||!window.ResizeObserver)return;
-  let scheduled=false;
-  const measure=()=>{
-    scheduled=false;
-    if(!matchMedia('(min-width:1000px) and (max-height:899px), (min-width:1000px) and (max-width:1999px)').matches){frame.style.removeProperty('--frame-space');return}
-    const bottomPadding=parseFloat(getComputedStyle(shell).paddingBottom)||0;
-    const available=document.documentElement.clientHeight-exercise.getBoundingClientRect().bottom+frame.getBoundingClientRect().height-footer.getBoundingClientRect().height-bottomPadding-4;
-    const size=Math.max(210,Math.floor(available))+'px';
-    if(frame.style.getPropertyValue('--frame-space')!==size)frame.style.setProperty('--frame-space',size);
-  };
-  const enqueue=()=>{if(!scheduled){scheduled=true;requestAnimationFrame(measure)}};
-  const observer=new ResizeObserver(enqueue);
-  for(const el of [exercise,footer,document.querySelector('.top'),document.querySelector('.desk')])observer.observe(el);
-  window.addEventListener('resize',enqueue);enqueue();
+function fitSceneTitle(){
+  const title=$('clip-title');if(!title)return;
+  title.style.fontSize='';title.style.minHeight='';
+  if(!matchMedia('(min-width:1000px)').matches||!title.clientWidth)return;
+  const computed=getComputedStyle(title),base=parseFloat(computed.fontSize);
+  title.style.minHeight=computed.lineHeight;
+  title.style.whiteSpace='nowrap';
+  const required=title.scrollWidth;
+  title.style.whiteSpace='';
+  if(required>title.clientWidth){
+    const size=Math.max(24,Math.floor(base*(title.clientWidth-4)/required));
+    title.style.fontSize=size+'px';
+  }
 }
-fitTrainerFrame();
+const sourceCredit=$('source-credit'),sourceMore=$('source-credit-more'),sourceCreditWrap=$('source-credit-wrap');
+function refreshSourceCredit(reset=false){
+  if(!sourceCredit||!sourceMore||!sourceCreditWrap)return;
+  sourceCreditWrap.hidden=sourceCredit.hidden;
+  const wide=matchMedia('(min-width:1000px)').matches;
+  if(reset||!wide||sourceCredit.hidden){sourceCreditWrap.classList.remove('expanded');sourceMore.setAttribute('aria-expanded','false');sourceMore.textContent='Подробнее';}
+  if(!wide||sourceCredit.hidden){sourceMore.hidden=true;return;}
+  if(sourceCreditWrap.classList.contains('expanded')){sourceMore.hidden=false;return;}
+  sourceMore.hidden=true;
+  if(sourceCredit.scrollWidth>sourceCredit.clientWidth+1)sourceMore.hidden=false;
+}
+sourceMore?.addEventListener('click',()=>{
+  const expanded=sourceCreditWrap.classList.toggle('expanded');sourceMore.setAttribute('aria-expanded',String(expanded));sourceMore.textContent=expanded?'Свернуть':'Подробнее';
+  if(!expanded)refreshSourceCredit();
+});
+sourceCredit?.addEventListener('focusin',()=>{
+  if(!sourceMore.hidden&&!sourceCreditWrap.classList.contains('expanded')){
+    sourceCreditWrap.classList.add('expanded');sourceMore.setAttribute('aria-expanded','true');sourceMore.textContent='Свернуть';
+  }
+});
+let compactRaf=0;
+function refreshTrainerText(){if(compactRaf)return;compactRaf=requestAnimationFrame(()=>{compactRaf=0;fitSceneTitle();refreshSourceCredit();});}
+new MutationObserver(refreshTrainerText).observe($('clip-title'),{childList:true,characterData:true,subtree:true});
+window.addEventListener('resize',refreshTrainerText);document.fonts?.ready.then(refreshTrainerText);refreshTrainerText();
 
 const levels=['A1','A2','B1','B2','C1'];
 const safeStore={get(k,d){try{return JSON.parse(localStorage.getItem('english-sk.public.1.'+k))??d}catch{return d}},set(k,v){try{localStorage.setItem('english-sk.public.1.'+k,JSON.stringify(v))}catch{}}};
@@ -794,7 +814,6 @@ function renderParts(){
     const current=strip.children[index],s=strip.scrollLeft,left=current.offsetLeft,right=left+current.offsetWidth;
     if(left<s)strip.scrollLeft=left;else if(right>s+strip.clientWidth)strip.scrollLeft=right-strip.clientWidth;
   }
-  const jump=$('jump-part');jump.replaceChildren(...group.map((s,i)=>new Option('Фрагмент '+(i+1)+(video.sources?' · '+s.title:'')+' · '+sec(s.start)+(cleared.has(key(s))?' · засчитан':''),String(i))));jump.value=String(index);
   const count=$('part-count');count.textContent=(index+1)+' / '+n;count.title='Часть '+(index+1)+' из '+n+' · Засчитано: '+done;
   bar.max=n;bar.value=done;bar.setAttribute('aria-valuetext',done+' из '+n);
   $('step-prev').disabled=index===0;$('step-next').disabled=index===n-1;
@@ -887,7 +906,6 @@ function step(by){
   if(origin?.disabled)$(by>0?'step-prev':'step-next').focus({preventScroll:true});
 }
 $('mobile-clips').onchange=e=>{const v=inView()[Number(e.target.value)];if(v)selectVideo(v,firstOpen(v));closeLibraryAfterSelection()};
-$('jump-part').onchange=e=>chooseClip(Number(e.target.value));
 $('step-prev').onclick=()=>step(-1);$('step-next').onclick=()=>step(1);
 const library=$('library');
 const pageScrollLibrary=()=>matchMedia('(max-width:999px), (pointer:coarse) and (max-width:1200px)').matches;
@@ -955,7 +973,7 @@ function updateSourceLink(){
     }
   }
   if(source.quoteSeconds>0){ credit.append(document.createTextNode(' · '+new Intl.NumberFormat('ru-RU',{maximumFractionDigits:2}).format(source.quoteSeconds)+' с')); }
-  credit.hidden=!credit.textContent;
+  credit.hidden=!credit.textContent;refreshSourceCredit(true);requestAnimationFrame(()=>refreshSourceCredit());
   link.hidden=!!active?.localFile;
   if(link.hidden){link.removeAttribute('href');return}
   link.textContent=active.mediaUrl?'Открыть источник ↗':'Открыть на YouTube ↗';
@@ -1387,7 +1405,7 @@ function installSiteTour(){
  const steps=[
  ['#levels','Выбери уровень и сцену','Уровни A1–C1 идут от простого к сложному. В меню «Фрагменты» выбери сцену для занятия.'],
  ['.transport','Послушай фрагмент','«Слушать» запускает видео, «Повторить» возвращает к началу. Перематывай ползунком; скорость и громкость регулируются рядом с видео.'],
- ['#fragment-position','Следи за прогрессом','Нажми на любую отметку или номер, чтобы перейти к фрагменту. Пройденные части выделяются цветом.'],
+ ['#fragment-position','Следи за прогрессом','Нажми на любую отметку полоски, чтобы перейти к фрагменту. Пройденные части выделяются цветом.'],
  ['.actions','Напиши и проверь','Введи услышанное и нажми «Показать ответ» или Enter. Ещё раз Enter — следующий фрагмент. Ошибки подсвечиваются, сложные слова можно открыть в словаре.'],
  ['#add-video','Тренируйся на своём видео','Вставь ссылку YouTube, выбери нужный отрывок и число фрагментов. Если нужно, воспользуйся инструкцией по расшифровке.']
  ];
