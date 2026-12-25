@@ -375,7 +375,7 @@ function paintMarks(marks){
   const ta=$('answer'),box=$('marked'),s=ta.value,frag=document.createDocumentFragment();let pos=0;
   displayedMarks=marks;
   for(const entry of marks){
-    const el=node('mark',s.slice(entry.at,entry.to),'under-miss');
+    const el=node('mark',s.slice(entry.at,entry.to),entry.replace?'under-miss under-near':'under-miss');
     frag.append(s.slice(pos,entry.at),el); entry.el=el;pos=entry.to;
   }
   frag.append(s.slice(pos)+(s.endsWith('\n')?'\u200b':''));box.replaceChildren(frag);syncMirror();
@@ -1388,7 +1388,7 @@ function installSiteTour(){
  ['#levels','Выбери уровень и сцену','Уровни A1–C1 идут от простого к сложному. В меню «Фрагменты» выбери сцену для занятия.'],
  ['.transport','Послушай фрагмент','«Слушать» запускает видео, «Повторить» возвращает к началу. Перематывай ползунком; скорость и громкость регулируются рядом с видео.'],
  ['#fragment-position','Следи за прогрессом','Нажми на любую отметку или номер, чтобы перейти к фрагменту. Пройденные части выделяются цветом.'],
- ['.actions','Напиши и проверь','Введи услышанное и нажми Enter для проверки. Ещё раз Enter — следующий фрагмент. Ошибки подсвечиваются, сложные слова можно открыть в словаре.'],
+ ['.actions','Напиши и проверь','Введи услышанное и нажми «Показать ответ» или Enter. Ещё раз Enter — следующий фрагмент. Ошибки подсвечиваются, сложные слова можно открыть в словаре.'],
  ['#add-video','Тренируйся на своём видео','Вставь ссылку YouTube, выбери нужный отрывок и число фрагментов. Если нужно, воспользуйся инструкцией по расшифровке.']
  ];
  const card=document.createElement('section'),ring=document.createElement('div');

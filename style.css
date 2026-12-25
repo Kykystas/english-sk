@@ -64,7 +64,8 @@ h1 { font-size:clamp(56px,6.1vw,98px); line-height:.98; font-weight:850; letter-
 .input-shell textarea::placeholder { color:#63767d }
 .input-shell textarea::-webkit-scrollbar,#marked::-webkit-scrollbar { display:none }
 #marked { pointer-events:none; position:absolute; inset:0; overflow:hidden; color:transparent }
-#marked mark,#marked .under-miss { background:transparent; color:transparent; text-decoration:underline wavy var(--bad); text-underline-offset:3px; text-decoration-thickness:1.5px; text-decoration-skip-ink:none }
+#marked mark,#marked .under-miss { background:transparent; color:transparent; text-decoration:underline solid var(--bad); text-underline-offset:3px; text-decoration-thickness:1.5px; text-decoration-skip-ink:none }
+#marked mark.under-near { text-decoration-style:wavy }
 .hint-toggle { grid-column:2;grid-row:1; font-size:12px; line-height:1.2; color:var(--muted) }
 .hint-toggle label { display:inline-flex; align-items:center; gap:6px; cursor:pointer; padding-block:7px }
 .hint-toggle input { accent-color:var(--ink); margin:0; width:14px; height:14px }
@@ -297,7 +298,7 @@ progress::-moz-progress-bar { background:var(--ink) }
   #marked.user-answer { color:CanvasText; }
   #marked.user-answer + #answer { caret-color:CanvasText; }
   #marked .word-ok { color:CanvasText; background:Canvas; text-decoration:underline double; }
-  #marked .word-wrong { color:MarkText; background:Mark; text-decoration:underline wavy; }
+  #marked .word-wrong { color:MarkText; background:Mark; text-decoration:underline solid; }
 }
 
 /* Compact, fragment-relative transport. */
