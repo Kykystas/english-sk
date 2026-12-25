@@ -17,17 +17,28 @@ brand?.addEventListener('click',e=>{
 
 function fitSceneTitle(){
   const title=$('clip-title');if(!title)return;
-  title.style.fontSize='';title.style.minHeight='';
-  if(!matchMedia('(min-width:1000px)').matches||!title.clientWidth)return;
-  const computed=getComputedStyle(title),base=parseFloat(computed.fontSize);
-  title.style.minHeight=computed.lineHeight;
-  title.style.whiteSpace='nowrap';
-  const required=title.scrollWidth;
-  title.style.whiteSpace='';
-  if(required>title.clientWidth){
-    const size=Math.max(24,Math.floor(base*(title.clientWidth-4)/required));
-    title.style.fontSize=size+'px';
-  }
+  titleObserver.disconnect();
+  try{
+    const text=title.textContent;
+    if(title.classList.contains('split-title'))title.replaceChildren(document.createTextNode(text));
+    title.classList.remove('split-title');title.style.fontSize='';title.style.minHeight='';
+    if(!title.clientWidth)return;
+    const wide=matchMedia('(min-width:1000px)').matches;
+    const computed=getComputedStyle(title),base=parseFloat(computed.fontSize),lineHeight=computed.lineHeight;
+    title.style.whiteSpace='nowrap';
+    const required=title.scrollWidth;
+    title.style.whiteSpace='';
+    const separator=text.indexOf(' · ');
+    if(separator>0&&separator<text.length-3&&required>title.clientWidth*1.18){
+      title.classList.add('split-title');
+      title.replaceChildren(node('span',text.slice(0,separator),'scene-work'),node('span',' · ','sr'),node('span',text.slice(separator+3),'scene-name'));
+      return;
+    }
+    if(wide){
+      title.style.minHeight=lineHeight;
+      if(required>title.clientWidth)title.style.fontSize=Math.max(24,Math.floor(base*(title.clientWidth-4)/required))+'px';
+    }
+  }finally{titleObserver.observe(title,{childList:true,characterData:true,subtree:true});}
 }
 const sourceCredit=$('source-credit'),sourceMore=$('source-credit-more'),sourceCreditWrap=$('source-credit-wrap');
 function refreshSourceCredit(reset=false){
@@ -51,7 +62,7 @@ sourceCredit?.addEventListener('focusin',()=>{
 });
 let compactRaf=0;
 function refreshTrainerText(){if(compactRaf)return;compactRaf=requestAnimationFrame(()=>{compactRaf=0;fitSceneTitle();refreshSourceCredit();});}
-new MutationObserver(refreshTrainerText).observe($('clip-title'),{childList:true,characterData:true,subtree:true});
+const titleObserver=new MutationObserver(refreshTrainerText);titleObserver.observe($('clip-title'),{childList:true,characterData:true,subtree:true});
 window.addEventListener('resize',refreshTrainerText);document.fonts?.ready.then(refreshTrainerText);refreshTrainerText();
 
 const levels=['A1','A2','B1','B2','C1'];
